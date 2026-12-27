@@ -17,6 +17,7 @@ named in the Lean file FusionLoops of FourSided).
 | `hyperbolic_no_competition.py` | Hand-built hyperbolic constellations without competition: the three orders agree. | seconds |
 | `colours_ab.py` | Library: staging by colours (links of colours C first, then D on the results) against all at once, with multiplicities; colour forms of (a) no lost partner and (b) no vanished partner. | |
 | `colours_ab_run.py` | Staging by colours on the seed-2026 draw, q first and p first: `none` for the cases without competition, `competition` for the rest. | expanded size up to 6, 60 s per run; seconds without competition, about 45 minutes with |
+| `symmetric_pieces.py` | Symmetric pieces: S = [+c(X), -c(X), +p(X)] closes into c-cycles (rotation symmetry), B = [-p(Y), +b(Y), -b(Y)] closes b-cycles; no competition, (a) and (b) hold. Up to six stars: 11 diagrams all at once, 15 staged (by stars or by colours), as predicted by hand; control B0 = [-p(Y)]: 3 and 3. The diagrams of the two runs do not match one to one when a piece has a symmetry. | about 30 s |
 | `loop_class.py` | Library: growth class from walks that enter and leave each star by different rays (spectral radius: 0 spherical, 1 flat, above 1 hyperbolic). | |
 
 `results/`: the draw (`fusion_rerun_draw.json`), the judgements (`fusion_rerun_results.json`), the
