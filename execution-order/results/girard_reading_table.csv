@@ -1,0 +1,6 @@
+girard_sets,girard_counts,girard_admissible,eng_reading_sets,runs
+girard too slow,,,,12
+sets same,counts same,adm,eng same,112
+sets same,counts same,non-adm,eng ?,102
+sets same,counts same,non-adm,eng differ,69
+sets same,counts same,non-adm,eng same,2705

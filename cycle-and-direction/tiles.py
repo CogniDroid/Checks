@@ -1,4 +1,4 @@
-# Refers to: not yet tied to a place; probably Four-Sided Calculus: First Draft or A Cycle and a Direction: Cyclic Linear Logic with Arrows, section 7 (the four-sided form).
+# Refers to: A Cycle and a Direction: Cyclic Linear Logic with Arrows, section 7, "A four-sided form" and "The four-sided form, written out" (library: the tile table, the prover with ties, τ).
 
 from functools import lru_cache
 from itertools import combinations, product

@@ -1,4 +1,4 @@
-# Refers to: not yet tied to a place; probably A Cycle and a Direction: Cyclic Linear Logic with Arrows (random checks of the two readings).
+# Refers to: A Cycle and a Direction: Cyclic Linear Logic with Arrows, section 7 (random checks on 6,000 sequents with four levels, seed 122; connectives t, dt, p, dp); the exact paragraph is not settled, possibly "The way round the ring" or section 5's count of crossings.
 
 import itertools, random
 def build(seq):
