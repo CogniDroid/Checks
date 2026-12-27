@@ -34,13 +34,6 @@ the code); to convert back: `def tup(x): return tuple(tup(a) for a in x) if isin
 
 No Stellogen code is included; checks run in Stellogen itself are kept elsewhere.
 
-## Checked after the move (27 December 2026)
-
-Each script was run from this folder and compared with its earlier output or saved file. All
-agree. Long runs were checked on samples: the seed-2026 draw regenerates exactly, and 12 condition
-runs and 10 four-star judgements match the saved results (apart from timing). The four-sided
-derivability run regenerates its 2,490 and 6,402 sequents exactly; its cut stage has never finished.
-
 ## License
 
 Apache License 2.0; see `LICENSE`.
