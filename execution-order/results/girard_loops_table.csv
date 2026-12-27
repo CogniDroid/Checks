@@ -1,0 +1,15 @@
+quantity,value
+cases,1500
+cases too slow (60 s for both orders),4
+runs finished (case x colour order),2992
+runs with the same result set staged and all at once,2992
+runs with the same multiset,2979
+runs whose multisets differ,13
+"  of these, with a piece that has a symmetry",13
+"  of these, same multiset up to the symmetries of the pieces",13
+runs with a non-empty normal form all at once,1672
+runs on Girard-admissible cases,112
+cases with a complete joint diagram that has a cycle,357
+complete joint diagrams with a cycle / in all,3325 / 3963
+runs on cases with cycles: same sets / same multisets / same up to symmetries / runs,714 / 701 / 714 / 714
+runs where Eng's reading gives different sets: same sets here / runs,69 / 69
