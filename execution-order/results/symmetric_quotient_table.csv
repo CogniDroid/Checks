@@ -1,0 +1,50 @@
+staging,competition,a_and_b,counts_as_before,counts_up_to_piece_symmetries,some_piece_has_symmetry,runs
+AM_then_B,none,no,differ,differ,no,1
+AM_then_B,none,yes,same,same,no,707
+AM_then_B,none,yes,same,same,yes,39
+A_then_MB,none,no,differ,differ,no,1
+A_then_MB,none,yes,same,same,no,706
+A_then_MB,none,yes,same,same,yes,40
+p_then_q,across,no,differ,differ,no,3
+p_then_q,across,no,differ,differ,yes,9
+p_then_q,across,no,same,same,no,3
+p_then_q,across,no,same,same,yes,4
+p_then_q,across,yes,differ,same,yes,3
+p_then_q,across,yes,same,same,no,308
+p_then_q,across,yes,same,same,yes,37
+p_then_q,none,no,differ,differ,no,3
+p_then_q,none,yes,same,same,no,708
+p_then_q,none,yes,same,same,yes,36
+p_then_q,other ray with two partners,no,differ,differ,no,4
+p_then_q,other ray with two partners,yes,differ,same,yes,1
+p_then_q,other ray with two partners,yes,same,same,no,109
+p_then_q,other ray with two partners,yes,same,same,yes,3
+p_then_q,with own copies only,no,differ,differ,no,12
+p_then_q,with own copies only,no,differ,differ,yes,7
+p_then_q,with own copies only,no,same,same,no,2
+p_then_q,with own copies only,no,same,same,yes,4
+p_then_q,with own copies only,yes,differ,same,yes,1
+p_then_q,with own copies only,yes,same,same,no,142
+p_then_q,with own copies only,yes,same,same,yes,45
+q_then_p,across,no,differ,differ,no,5
+q_then_p,across,no,differ,differ,yes,7
+q_then_p,across,no,same,same,no,6
+q_then_p,across,no,same,same,yes,4
+q_then_p,across,yes,differ,same,yes,1
+q_then_p,across,yes,same,same,no,297
+q_then_p,across,yes,same,same,yes,47
+q_then_p,none,no,differ,differ,no,2
+q_then_p,none,no,differ,differ,yes,1
+q_then_p,none,yes,same,same,no,720
+q_then_p,none,yes,same,same,yes,24
+q_then_p,other ray with two partners,no,differ,differ,no,4
+q_then_p,other ray with two partners,yes,differ,same,yes,1
+q_then_p,other ray with two partners,yes,same,same,no,107
+q_then_p,other ray with two partners,yes,same,same,yes,5
+q_then_p,with own copies only,no,differ,differ,no,8
+q_then_p,with own copies only,no,differ,differ,yes,4
+q_then_p,with own copies only,no,same,same,no,4
+q_then_p,with own copies only,no,same,same,yes,1
+q_then_p,with own copies only,yes,differ,same,yes,1
+q_then_p,with own copies only,yes,same,same,no,143
+q_then_p,with own copies only,yes,same,same,yes,50
