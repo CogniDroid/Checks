@@ -1,0 +1,880 @@
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 0.3132631778717041, "case": 3}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.3340911865234375, "case": 5}
+{"status": "settled", "fails6": [6, 6, 6], "fails_any": true, "plain_dict_same": true, "plain_keys_same": true, "verdict_same": true, "secs": 0.2629556655883789, "case": 9}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.1390058994293213, "case": 10}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 1.6746201515197754, "case": 2}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 3.4169609546661377, "case": 0}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.10239624977111816, "case": 14}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 30.366511344909668, "case": 13}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 2.775291919708252, "case": 16}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 1.8255252838134766, "case": 18}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.07632684707641602, "case": 19}
+{"status": "settled", "fails6": [6, 6, 6], "fails_any": true, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 33.69665479660034, "case": 15}
+{"status": "too slow", "secs": 60.00075888633728, "case": 7}
+{"status": "too slow", "secs": 60.00444436073303, "case": 11}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": true, "plain_keys_same": true, "verdict_same": true, "secs": 0.059630393981933594, "case": 26}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 2.7397096157073975, "case": 23}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": false, "secs": 1.4910695552825928, "case": 28}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 2.7510268688201904, "case": 30}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 2.051471471786499, "case": 32}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 10.982336044311523, "case": 34}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 5.648851633071899, "case": 36}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.08697938919067383, "case": 40}
+{"status": "too slow", "secs": 60.001936197280884, "case": 20}
+{"status": "too slow", "secs": 60.002010345458984, "case": 21}
+{"status": "too slow", "secs": 60.00389766693115, "case": 27}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.22056937217712402, "case": 46}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 35.44672393798828, "case": 41}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.864250659942627, "case": 49}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 9.3791983127594, "case": 51}
+{"status": "too slow", "secs": 60.00247812271118, "case": 44}
+{"status": "too slow", "secs": 60.00016164779663, "case": 45}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": true, "plain_keys_same": true, "verdict_same": true, "secs": 0.26172947883605957, "case": 57}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.2535698413848877, "case": 58}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": false, "secs": 2.413062572479248, "case": 55}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 2.4170825481414795, "case": 62}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 1.7830932140350342, "case": 63}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 2.3180172443389893, "case": 66}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 35.71704387664795, "case": 54}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": true, "plain_keys_same": true, "verdict_same": true, "secs": 17.876178741455078, "case": 64}
+{"status": "too slow", "secs": 60.03128170967102, "case": 50}
+{"status": "settled", "fails6": [6, 6, 6], "fails_any": true, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.1289196014404297, "case": 76}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 42.81530451774597, "case": 68}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 35.07992744445801, "case": 77}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 8.662288427352905, "case": 78}
+{"status": "too slow", "secs": 60.00023174285889, "case": 67}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 1.7392756938934326, "case": 83}
+{"status": "too slow", "secs": 60.000255823135376, "case": 75}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 37.12552309036255, "case": 85}
+{"status": "too slow", "secs": 60.003108978271484, "case": 80}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 0.06851029396057129, "case": 87}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 0.0663914680480957, "case": 89}
+{"status": "too slow", "secs": 60.00064206123352, "case": 82}
+{"status": "too slow", "secs": 60.02202916145325, "case": 84}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 27.965576648712158, "case": 91}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.1984703540802002, "case": 96}
+{"status": "too slow", "secs": 60.00179171562195, "case": 86}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.11987924575805664, "case": 98}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.19676971435546875, "case": 100}
+{"status": "too slow", "secs": 60.000961780548096, "case": 93}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.8415491580963135, "case": 105}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": false, "secs": 0.630073070526123, "case": 107}
+{"status": "settled", "fails6": [6, 6, 6], "fails_any": true, "plain_dict_same": true, "plain_keys_same": true, "verdict_same": true, "secs": 0.18598031997680664, "case": 115}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.1494581699371338, "case": 117}
+{"status": "too slow", "secs": 60.00074052810669, "case": 95}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 1.243429183959961, "case": 121}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 2.8661515712738037, "case": 122}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": false, "secs": 0.09449124336242676, "case": 124}
+{"status": "not settled", "fails6": [9, 0, 0], "fails_any": true, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 16.60901689529419, "case": 104}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.32338595390319824, "case": 126}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": false, "secs": 0.11006546020507812, "case": 128}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 1.142348289489746, "case": 129}
+{"status": "settled", "fails6": [3, 3, 3], "fails_any": true, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.11076617240905762, "case": 131}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 0.06918454170227051, "case": 132}
+{"status": "not settled", "fails6": [8, 2, 8], "fails_any": true, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 13.648517370223999, "case": 118}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.12589383125305176, "case": 134}
+{"status": "too slow", "secs": 60.00073313713074, "case": 97}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.10494875907897949, "case": 139}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 5.468238830566406, "case": 141}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 44.04290533065796, "case": 138}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.18715238571166992, "case": 143}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 1.215031385421753, "case": 144}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.24292922019958496, "case": 145}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 5.62768292427063, "case": 146}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 1.4778378009796143, "case": 147}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 2.039947271347046, "case": 150}
+{"status": "too slow", "secs": 60.00009727478027, "case": 125}
+{"status": "too slow", "secs": 60.00250482559204, "case": 135}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.15137338638305664, "case": 157}
+{"status": "too slow", "secs": 60.00093102455139, "case": 142}
+{"status": "settled", "fails6": [3, 3, 3], "fails_any": true, "plain_dict_same": true, "plain_keys_same": true, "verdict_same": true, "secs": 0.12167859077453613, "case": 167}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 2.5420567989349365, "case": 168}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": true, "plain_keys_same": true, "verdict_same": true, "secs": 35.14333772659302, "case": 163}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 2.6926074028015137, "case": 175}
+{"status": "too slow", "secs": 60.0008020401001, "case": 154}
+{"status": "too slow", "secs": 60.000524044036865, "case": 156}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": true, "plain_keys_same": true, "verdict_same": true, "secs": 1.1787352561950684, "case": 179}
+{"status": "not settled", "fails6": [28, 15, 0], "fails_any": true, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 22.14929747581482, "case": 176}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": false, "secs": 10.487632989883423, "case": 181}
+{"status": "too slow", "secs": 60.001060485839844, "case": 173}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 2.2690746784210205, "case": 185}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": false, "secs": 0.20276880264282227, "case": 186}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.22253108024597168, "case": 190}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": true, "plain_keys_same": true, "verdict_same": true, "secs": 34.45047998428345, "case": 183}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.14777660369873047, "case": 192}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.23283171653747559, "case": 193}
+{"status": "settled", "fails6": [6, 6, 6], "fails_any": true, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.09798884391784668, "case": 194}
+{"status": "too slow", "secs": 60.00172257423401, "case": 180}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 1.7936744689941406, "case": 196}
+{"status": "too slow", "secs": 60.000771045684814, "case": 184}
+{"status": "too slow", "secs": 60.00247621536255, "case": 191}
+{"status": "too slow", "secs": 60.00015687942505, "case": 195}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 20.114845275878906, "case": 202}
+{"status": "too slow", "secs": 60.001874923706055, "case": 197}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.07943463325500488, "case": 206}
+{"status": "too slow", "secs": 60.002267360687256, "case": 199}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.16784000396728516, "case": 211}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": true, "plain_keys_same": true, "verdict_same": true, "secs": 0.3000915050506592, "case": 212}
+{"status": "too slow", "secs": 60.00218200683594, "case": 200}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 0.2297346591949463, "case": 214}
+{"status": "too slow", "secs": 60.00103235244751, "case": 204}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 34.850337505340576, "case": 216}
+{"status": "too slow", "secs": 60.002711057662964, "case": 208}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.08863043785095215, "case": 219}
+{"status": "settled", "fails6": [6, 6, 6], "fails_any": true, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.09659385681152344, "case": 218}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.051155805587768555, "case": 221}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 0.05145978927612305, "case": 222}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.1704397201538086, "case": 220}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 1.7384533882141113, "case": 226}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 0.23566627502441406, "case": 227}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": false, "secs": 6.775257349014282, "case": 217}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 55.087766885757446, "case": 213}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 1.701960563659668, "case": 231}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": true, "plain_keys_same": true, "verdict_same": true, "secs": 7.913757801055908, "case": 223}
+{"status": "settled", "fails6": [6, 6, 6], "fails_any": true, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.16943955421447754, "case": 233}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 0.08648467063903809, "case": 236}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 2.5290329456329346, "case": 237}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": false, "secs": 4.303811550140381, "case": 238}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 10.595974445343018, "case": 229}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 0.9179854393005371, "case": 243}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": true, "plain_keys_same": true, "verdict_same": true, "secs": 33.29991269111633, "case": 228}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 6.0519421100616455, "case": 245}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 1.9750452041625977, "case": 246}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 1.4998736381530762, "case": 247}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 2.026409149169922, "case": 248}
+{"status": "settled", "fails6": [0, 0, 6], "fails_any": true, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 1.6560301780700684, "case": 250}
+{"status": "too slow", "secs": 60.002525806427, "case": 232}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 2.630410671234131, "case": 252}
+{"status": "too slow", "secs": 60.00226855278015, "case": 241}
+{"status": "too slow", "secs": 60.00144600868225, "case": 244}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.1764206886291504, "case": 257}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": true, "plain_keys_same": true, "verdict_same": true, "secs": 0.1471552848815918, "case": 260}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 2.439854383468628, "case": 261}
+{"status": "too slow", "secs": 60.01770043373108, "case": 251}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 2.855647325515747, "case": 265}
+{"status": "too slow", "secs": 60.00279402732849, "case": 255}
+{"status": "too slow", "secs": 60.02302098274231, "case": 256}
+{"status": "too slow", "secs": 60.00013208389282, "case": 262}
+{"status": "too slow", "secs": 60.000885248184204, "case": 266}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 1.6246349811553955, "case": 274}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.054854631423950195, "case": 276}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": true, "plain_keys_same": true, "verdict_same": true, "secs": 0.08400464057922363, "case": 277}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.09877347946166992, "case": 278}
+{"status": "too slow", "secs": 60.0019850730896, "case": 269}
+{"status": "too slow", "secs": 60.02074098587036, "case": 270}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.1389482021331787, "case": 282}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.07403421401977539, "case": 285}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": false, "secs": 9.312560319900513, "case": 281}
+{"status": "too slow", "secs": 60.000890016555786, "case": 272}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.10080194473266602, "case": 288}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": false, "secs": 3.9065918922424316, "case": 286}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 1.997744083404541, "case": 287}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 2.2766144275665283, "case": 291}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.11231422424316406, "case": 293}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": true, "plain_keys_same": true, "verdict_same": true, "secs": 0.007235527038574219, "case": 294}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 1.7214317321777344, "case": 295}
+{"status": "too slow", "secs": 60.02015733718872, "case": 279}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 2.4706711769104004, "case": 299}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 53.47911596298218, "case": 290}
+{"status": "too slow", "secs": 60.00470685958862, "case": 292}
+{"status": "too slow", "secs": 60.00064659118652, "case": 297}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": true, "plain_keys_same": true, "verdict_same": true, "secs": 34.05295753479004, "case": 300}
+{"status": "too slow", "secs": 60.01760745048523, "case": 301}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": false, "secs": 0.07480859756469727, "case": 309}
+{"status": "too slow", "secs": 60.000521183013916, "case": 302}
+{"status": "too slow", "secs": 60.00023293495178, "case": 303}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 0.059354543685913086, "case": 312}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 3.2583634853363037, "case": 311}
+{"status": "settled", "fails6": [6, 6, 6], "fails_any": true, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.23441600799560547, "case": 314}
+{"status": "too slow", "secs": 60.00234341621399, "case": 308}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 43.14175224304199, "case": 313}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": false, "secs": 0.051419734954833984, "case": 322}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 0.2672617435455322, "case": 323}
+{"status": "too slow", "secs": 60.00151205062866, "case": 310}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 2.002788543701172, "case": 327}
+{"status": "too slow", "secs": 60.00079703330994, "case": 316}
+{"status": "too slow", "secs": 60.00220346450806, "case": 317}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": false, "secs": 15.327670574188232, "case": 330}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 26.37096381187439, "case": 331}
+{"status": "too slow", "secs": 60.00083804130554, "case": 326}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 2.356254816055298, "case": 334}
+{"status": "settled", "fails6": [6, 6, 6], "fails_any": true, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.09519171714782715, "case": 335}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 0.11734724044799805, "case": 338}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.640202522277832, "case": 339}
+{"status": "too slow", "secs": 60.0051383972168, "case": 329}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 4.520383358001709, "case": 347}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.626213788986206, "case": 350}
+{"status": "too slow", "secs": 60.00301456451416, "case": 332}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 3.739084005355835, "case": 353}
+{"status": "too slow", "secs": 60.00009322166443, "case": 333}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 2.535621166229248, "case": 357}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 0.0594482421875, "case": 358}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 1.8144137859344482, "case": 361}
+{"status": "too slow", "secs": 60.00291919708252, "case": 342}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 2.2272088527679443, "case": 365}
+{"status": "too slow", "secs": 60.00149607658386, "case": 351}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 0.09259247779846191, "case": 367}
+{"status": "too slow", "secs": 60.00093483924866, "case": 354}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 0.3575327396392822, "case": 373}
+{"status": "too slow", "secs": 60.00199627876282, "case": 363}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.2109663486480713, "case": 375}
+{"status": "too slow", "secs": 60.0039849281311, "case": 366}
+{"status": "too slow", "secs": 60.00042128562927, "case": 372}
+{"status": "too slow", "secs": 60.00165557861328, "case": 374}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 1.7004776000976562, "case": 381}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 35.71986794471741, "case": 379}
+{"status": "too slow", "secs": 60.001442670822144, "case": 376}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 28.421096801757812, "case": 382}
+{"status": "too slow", "secs": 60.001752853393555, "case": 380}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.15648794174194336, "case": 389}
+{"status": "settled", "fails6": [6, 6, 6], "fails_any": true, "plain_dict_same": true, "plain_keys_same": true, "verdict_same": true, "secs": 0.05508279800415039, "case": 391}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.11047601699829102, "case": 392}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 35.40158152580261, "case": 386}
+{"status": "too slow", "secs": 60.00153827667236, "case": 384}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 36.43732404708862, "case": 393}
+{"status": "too slow", "secs": 60.00187110900879, "case": 388}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 56.008116245269775, "case": 399}
+{"status": "too slow", "secs": 60.00053858757019, "case": 401}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": false, "secs": 0.1385507583618164, "case": 408}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 37.78593397140503, "case": 405}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": true, "plain_keys_same": true, "verdict_same": true, "secs": 0.049121856689453125, "case": 411}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.5205421447753906, "case": 412}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 0.44895434379577637, "case": 413}
+{"status": "too slow", "secs": 60.0027072429657, "case": 403}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.9890589714050293, "case": 416}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 1.7113535404205322, "case": 417}
+{"status": "too slow", "secs": 60.0002806186676, "case": 407}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 33.06758117675781, "case": 418}
+{"status": "not settled", "fails6": [4, 4, 0], "fails_any": true, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 1.4914205074310303, "case": 423}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 0.06914877891540527, "case": 424}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 7.01183009147644, "case": 425}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.9697098731994629, "case": 431}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 1.4402048587799072, "case": 432}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 0.05763554573059082, "case": 438}
+{"status": "not settled", "fails6": [1, 0, 0], "fails_any": true, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.04061245918273926, "case": 439}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 0.09217691421508789, "case": 441}
+{"status": "too slow", "secs": 60.00073790550232, "case": 409}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": false, "secs": 5.585744619369507, "case": 443}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.08260273933410645, "case": 445}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 0.30551886558532715, "case": 447}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 2.352262496948242, "case": 444}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": true, "plain_keys_same": true, "verdict_same": true, "secs": 0.1185762882232666, "case": 453}
+{"status": "too slow", "secs": 60.00355935096741, "case": 414}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": true, "plain_keys_same": true, "verdict_same": true, "secs": 8.62420392036438, "case": 452}
+{"status": "too slow", "secs": 60.037593126297, "case": 422}
+{"status": "too slow", "secs": 60.00223255157471, "case": 455}
+{"status": "too slow", "secs": 60.00332999229431, "case": 457}
+{"status": "too slow", "secs": 60.00082302093506, "case": 459}
+{"status": "too slow", "secs": 60.001519441604614, "case": 460}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.06506562232971191, "case": 464}
+{"status": "settled", "fails6": [0, 6, 6], "fails_any": true, "plain_dict_same": true, "plain_keys_same": true, "verdict_same": true, "secs": 38.318766593933105, "case": 463}
+{"status": "settled", "fails6": [0, 0, 6], "fails_any": true, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 6.738589763641357, "case": 466}
+{"status": "too slow", "secs": 60.00066661834717, "case": 461}
+{"status": "too slow", "secs": 60.00076937675476, "case": 462}
+{"status": "settled", "fails6": [3, 3, 3], "fails_any": true, "plain_dict_same": true, "plain_keys_same": true, "verdict_same": true, "secs": 0.8561825752258301, "case": 472}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": false, "secs": 1.9080893993377686, "case": 474}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 2.2864644527435303, "case": 476}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 35.70489001274109, "case": 465}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.1788177490234375, "case": 480}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 17.51099467277527, "case": 478}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 0.0531010627746582, "case": 483}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.1316242218017578, "case": 484}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.17647886276245117, "case": 485}
+{"status": "not settled", "fails6": [1, 0, 0], "fails_any": true, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 16.16126251220703, "case": 481}
+{"status": "too slow", "secs": 60.005072593688965, "case": 468}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": true, "plain_keys_same": true, "verdict_same": true, "secs": 33.141345262527466, "case": 486}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.12187051773071289, "case": 491}
+{"status": "not settled", "fails6": [1, 0, 0], "fails_any": true, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.517059326171875, "case": 493}
+{"status": "too slow", "secs": 60.00048065185547, "case": 469}
+{"status": "too slow", "secs": 60.00062680244446, "case": 488}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 7.214475631713867, "case": 497}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 2.9555606842041016, "case": 499}
+{"status": "too slow", "secs": 60.00010681152344, "case": 489}
+{"status": "too slow", "secs": 60.00288772583008, "case": 495}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": true, "plain_keys_same": true, "verdict_same": true, "secs": 0.08835721015930176, "case": 502}
+{"status": "too slow", "secs": 60.002602100372314, "case": 496}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 9.103679895401001, "case": 505}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 19.035182237625122, "case": 506}
+{"status": "too slow", "secs": 60.00020742416382, "case": 500}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": true, "plain_keys_same": true, "verdict_same": true, "secs": 0.010504961013793945, "case": 509}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.4778115749359131, "case": 510}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 1.0809547901153564, "case": 512}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.20624065399169922, "case": 513}
+{"status": "too slow", "secs": 60.022791385650635, "case": 501}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 2.610682964324951, "case": 516}
+{"status": "too slow", "secs": 60.01913809776306, "case": 503}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 0.17914319038391113, "case": 518}
+{"status": "settled", "fails6": [6, 6, 6], "fails_any": true, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.07842350006103516, "case": 519}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": false, "secs": 3.2651784420013428, "case": 520}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 2.2506649494171143, "case": 522}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": true, "plain_keys_same": true, "verdict_same": true, "secs": 0.09174299240112305, "case": 523}
+{"status": "too slow", "secs": 60.0186333656311, "case": 507}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 2.1016530990600586, "case": 526}
+{"status": "too slow", "secs": 60.0026695728302, "case": 515}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.2754664421081543, "case": 530}
+{"status": "settled", "fails6": [6, 6, 6], "fails_any": true, "plain_dict_same": true, "plain_keys_same": true, "verdict_same": true, "secs": 0.4205131530761719, "case": 531}
+{"status": "too slow", "secs": 60.00201344490051, "case": 517}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 1.7744779586791992, "case": 538}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 3.3461761474609375, "case": 540}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 0.08812952041625977, "case": 542}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.10255289077758789, "case": 543}
+{"status": "too slow", "secs": 60.00026249885559, "case": 525}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 3.037726402282715, "case": 545}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 8.651496648788452, "case": 544}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 2.2953693866729736, "case": 546}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 2.278794527053833, "case": 548}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 2.579782485961914, "case": 552}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": false, "secs": 0.02808237075805664, "case": 553}
+{"status": "settled", "fails6": [3, 0, 3], "fails_any": true, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 13.135168075561523, "case": 550}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 11.87189531326294, "case": 555}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.13071608543395996, "case": 563}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.15806818008422852, "case": 566}
+{"status": "too slow", "secs": 60.00338625907898, "case": 528}
+{"status": "too slow", "secs": 60.00442147254944, "case": 536}
+{"status": "too slow", "secs": 60.00164747238159, "case": 562}
+{"status": "too slow", "secs": 60.0003125667572, "case": 568}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.05545783042907715, "case": 572}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 1.742189884185791, "case": 574}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": false, "secs": 0.12397480010986328, "case": 576}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.9935643672943115, "case": 578}
+{"status": "too slow", "secs": 60.00053286552429, "case": 569}
+{"status": "too slow", "secs": 60.0001859664917, "case": 570}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.18075180053710938, "case": 581}
+{"status": "too slow", "secs": 60.002983808517456, "case": 571}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.475039005279541, "case": 584}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 1.7583446502685547, "case": 585}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": false, "secs": 0.16420316696166992, "case": 586}
+{"status": "too slow", "secs": 60.00039005279541, "case": 579}
+{"status": "too slow", "secs": 60.001749992370605, "case": 580}
+{"status": "too slow", "secs": 60.004666805267334, "case": 582}
+{"status": "not settled", "fails6": [2, 0, 7], "fails_any": true, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 1.136986494064331, "case": 590}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": false, "secs": 55.1218376159668, "case": 588}
+{"status": "too slow", "secs": 60.00049829483032, "case": 587}
+{"status": "too slow", "secs": 60.00088310241699, "case": 589}
+{"status": "too slow", "secs": 60.00365900993347, "case": 591}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 16.62135148048401, "case": 597}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 1.8650100231170654, "case": 598}
+{"status": "too slow", "secs": 60.00072240829468, "case": 592}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": false, "secs": 0.18187808990478516, "case": 602}
+{"status": "too slow", "secs": 60.00156044960022, "case": 593}
+{"status": "too slow", "secs": 60.00017499923706, "case": 595}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 2.419182538986206, "case": 608}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 0.23769807815551758, "case": 609}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 56.88200092315674, "case": 600}
+{"status": "too slow", "secs": 60.01894211769104, "case": 603}
+{"status": "too slow", "secs": 60.00284457206726, "case": 606}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 2.428624391555786, "case": 615}
+{"status": "too slow", "secs": 60.001189947128296, "case": 612}
+{"status": "settled", "fails6": [6, 6, 6], "fails_any": true, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.16980695724487305, "case": 617}
+{"status": "too slow", "secs": 60.00066018104553, "case": 613}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 35.99935746192932, "case": 619}
+{"status": "not settled", "fails6": [6, 6, 6], "fails_any": true, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.3227043151855469, "case": 621}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 3.440761089324951, "case": 623}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 6.239158391952515, "case": 624}
+{"status": "too slow", "secs": 60.00041937828064, "case": 614}
+{"status": "too slow", "secs": 60.001277685165405, "case": 616}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 0.1060018539428711, "case": 628}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 39.90155911445618, "case": 620}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 1.8551051616668701, "case": 631}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.1983356475830078, "case": 632}
+{"status": "settled", "fails6": [6, 6, 6], "fails_any": true, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 2.3845436573028564, "case": 634}
+{"status": "not settled", "fails6": [6, 6, 6], "fails_any": true, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 3.7978947162628174, "case": 636}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 7.325985431671143, "case": 641}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.6017541885375977, "case": 642}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 0.8519306182861328, "case": 643}
+{"status": "too slow", "secs": 60.000447273254395, "case": 626}
+{"status": "not settled", "fails6": [3, 17, 2], "fails_any": true, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 1.2362878322601318, "case": 645}
+{"status": "too slow", "secs": 60.00309944152832, "case": 627}
+{"status": "too slow", "secs": 60.00074887275696, "case": 629}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 9.15546727180481, "case": 648}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 0.2690746784210205, "case": 654}
+{"status": "too slow", "secs": 60.00142240524292, "case": 644}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 48.21687960624695, "case": 657}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 1.011566162109375, "case": 659}
+{"status": "too slow", "secs": 60.00224685668945, "case": 649}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 2.1575112342834473, "case": 661}
+{"status": "too slow", "secs": 60.001667976379395, "case": 650}
+{"status": "too slow", "secs": 60.001917600631714, "case": 658}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.07255434989929199, "case": 673}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 39.81145191192627, "case": 670}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": true, "plain_keys_same": true, "verdict_same": true, "secs": 0.1236269474029541, "case": 676}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": true, "plain_keys_same": true, "verdict_same": true, "secs": 0.011281967163085938, "case": 679}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.14324331283569336, "case": 681}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.0905907154083252, "case": 682}
+{"status": "not settled", "fails6": [2, 0, 2], "fails_any": true, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.2330031394958496, "case": 683}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.16004180908203125, "case": 684}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 1.1217186450958252, "case": 685}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.9261910915374756, "case": 686}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 2.2998106479644775, "case": 687}
+{"status": "too slow", "secs": 60.00440549850464, "case": 660}
+{"status": "too slow", "secs": 60.00122046470642, "case": 662}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.09222912788391113, "case": 694}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 2.0847296714782715, "case": 695}
+{"status": "too slow", "secs": 60.002766370773315, "case": 675}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": true, "plain_keys_same": true, "verdict_same": true, "secs": 36.30104398727417, "case": 696}
+{"status": "too slow", "secs": 60.00224471092224, "case": 688}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 2.0695900917053223, "case": 700}
+{"status": "too slow", "secs": 60.00365686416626, "case": 693}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.11051011085510254, "case": 702}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": true, "plain_keys_same": true, "verdict_same": true, "secs": 0.06040477752685547, "case": 703}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 10.954787969589233, "case": 701}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 10.932925939559937, "case": 704}
+{"status": "too slow", "secs": 60.00147008895874, "case": 698}
+{"status": "too slow", "secs": 60.001770973205566, "case": 699}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": false, "secs": 2.6504709720611572, "case": 711}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": false, "secs": 0.1043086051940918, "case": 714}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": true, "plain_keys_same": true, "verdict_same": true, "secs": 0.04356265068054199, "case": 716}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 7.9725871086120605, "case": 709}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": true, "plain_keys_same": true, "verdict_same": true, "secs": 2.5646517276763916, "case": 719}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 3.2070114612579346, "case": 720}
+{"status": "too slow", "secs": 60.0006468296051, "case": 705}
+{"status": "too slow", "secs": 60.00044131278992, "case": 706}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 1.1431846618652344, "case": 728}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 11.52276349067688, "case": 727}
+{"status": "too slow", "secs": 60.001051902770996, "case": 723}
+{"status": "too slow", "secs": 60.001646280288696, "case": 725}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.1300976276397705, "case": 735}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 41.447983741760254, "case": 729}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.1136627197265625, "case": 738}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 17.159698963165283, "case": 740}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.12004542350769043, "case": 741}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 3.073303699493408, "case": 742}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.8179652690887451, "case": 745}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 1.6179256439208984, "case": 747}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.0729212760925293, "case": 749}
+{"status": "settled", "fails6": [0, 0, 6], "fails_any": true, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 1.5594985485076904, "case": 750}
+{"status": "too slow", "secs": 60.00196647644043, "case": 732}
+{"status": "too slow", "secs": 60.001882553100586, "case": 734}
+{"status": "too slow", "secs": 60.001673221588135, "case": 737}
+{"status": "too slow", "secs": 60.000749349594116, "case": 751}
+{"status": "too slow", "secs": 60.00072526931763, "case": 753}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": false, "secs": 2.108137369155884, "case": 762}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 22.040090322494507, "case": 764}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.3013339042663574, "case": 765}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 1.7176215648651123, "case": 767}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 2.921253204345703, "case": 769}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 1.6338300704956055, "case": 770}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 2.1902883052825928, "case": 771}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 0.06344223022460938, "case": 773}
+{"status": "too slow", "secs": 60.0025999546051, "case": 754}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": false, "secs": 0.22861528396606445, "case": 775}
+{"status": "too slow", "secs": 60.0005943775177, "case": 756}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 5.275708436965942, "case": 774}
+{"status": "too slow", "secs": 60.00186848640442, "case": 760}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 1.0101263523101807, "case": 780}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 1.8111975193023682, "case": 782}
+{"status": "too slow", "secs": 60.000303983688354, "case": 776}
+{"status": "too slow", "secs": 60.000261545181274, "case": 777}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.0713508129119873, "case": 787}
+{"status": "too slow", "secs": 60.03776812553406, "case": 778}
+{"status": "too slow", "secs": 60.016642332077026, "case": 784}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 30.76879119873047, "case": 788}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 8.011123418807983, "case": 790}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.11665892601013184, "case": 792}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": false, "secs": 0.21731209754943848, "case": 793}
+{"status": "too slow", "secs": 60.00246453285217, "case": 785}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 2.358832359313965, "case": 795}
+{"status": "too slow", "secs": 60.00197243690491, "case": 789}
+{"status": "too slow", "secs": 60.00325632095337, "case": 791}
+{"status": "too slow", "secs": 60.00011682510376, "case": 794}
+{"status": "too slow", "secs": 60.00298476219177, "case": 797}
+{"status": "not settled", "fails6": [2, 0, 2], "fails_any": true, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.25142979621887207, "case": 802}
+{"status": "too slow", "secs": 60.00076341629028, "case": 798}
+{"status": "too slow", "secs": 60.00167536735535, "case": 799}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 3.3144614696502686, "case": 806}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.21613121032714844, "case": 808}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 0.1365666389465332, "case": 816}
+{"status": "too slow", "secs": 60.00302505493164, "case": 800}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 3.231311798095703, "case": 820}
+{"status": "too slow", "secs": 60.00390434265137, "case": 803}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.5119733810424805, "case": 822}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.2807271480560303, "case": 824}
+{"status": "too slow", "secs": 60.00230097770691, "case": 805}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 8.594933986663818, "case": 827}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 3.576540946960449, "case": 830}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": true, "plain_keys_same": true, "verdict_same": true, "secs": 0.2526895999908447, "case": 831}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 2.4521119594573975, "case": 833}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 47.953582525253296, "case": 819}
+{"status": "settled", "fails6": [3, 3, 3], "fails_any": true, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.13411951065063477, "case": 837}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 1.9593605995178223, "case": 839}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 5.099121332168579, "case": 840}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.10115337371826172, "case": 841}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 17.692135334014893, "case": 835}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.16997385025024414, "case": 846}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.025321483612060547, "case": 847}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 1.297917127609253, "case": 848}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 0.1142270565032959, "case": 852}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.15616726875305176, "case": 855}
+{"status": "too slow", "secs": 60.0004780292511, "case": 821}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 8.713760614395142, "case": 859}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 0.05201220512390137, "case": 861}
+{"status": "too slow", "secs": 60.00403356552124, "case": 829}
+{"status": "too slow", "secs": 60.00281763076782, "case": 845}
+{"status": "too slow", "secs": 60.00307655334473, "case": 856}
+{"status": "too slow", "secs": 60.00129199028015, "case": 862}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 1.9728171825408936, "case": 871}
+{"status": "settled", "fails6": [6, 6, 6], "fails_any": true, "plain_dict_same": true, "plain_keys_same": true, "verdict_same": true, "secs": 0.0971064567565918, "case": 872}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 1.6088767051696777, "case": 874}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.27829551696777344, "case": 875}
+{"status": "too slow", "secs": 60.001136779785156, "case": 863}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": true, "plain_keys_same": true, "verdict_same": true, "secs": 36.742748975753784, "case": 865}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 10.077691555023193, "case": 880}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 12.91140341758728, "case": 878}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 0.9438965320587158, "case": 882}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 11.304333448410034, "case": 881}
+{"status": "too slow", "secs": 60.00143051147461, "case": 869}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 2.932422161102295, "case": 887}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.09003281593322754, "case": 889}
+{"status": "too slow", "secs": 60.00226831436157, "case": 877}
+{"status": "too slow", "secs": 60.00178289413452, "case": 883}
+{"status": "too slow", "secs": 60.00062870979309, "case": 885}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.16452407836914062, "case": 897}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": true, "plain_keys_same": true, "verdict_same": true, "secs": 0.32228660583496094, "case": 898}
+{"status": "not settled", "fails6": [10, 10, 0], "fails_any": true, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.6860761642456055, "case": 903}
+{"status": "too slow", "secs": 60.002421855926514, "case": 890}
+{"status": "too slow", "secs": 60.00038552284241, "case": 891}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 1.9147679805755615, "case": 910}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": false, "secs": 2.130932092666626, "case": 912}
+{"status": "too slow", "secs": 60.00347423553467, "case": 895}
+{"status": "too slow", "secs": 60.000834226608276, "case": 904}
+{"status": "not settled", "fails6": [6, 0, 0], "fails_any": true, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 11.57921314239502, "case": 917}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 2.520195484161377, "case": 918}
+{"status": "too slow", "secs": 60.00435972213745, "case": 906}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": true, "plain_keys_same": true, "verdict_same": true, "secs": 0.10048508644104004, "case": 922}
+{"status": "too slow", "secs": 60.00291156768799, "case": 913}
+{"status": "not settled", "fails6": [3, 0, 0], "fails_any": true, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 8.776322841644287, "case": 924}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 34.95925307273865, "case": 923}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 1.6945679187774658, "case": 928}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.16553616523742676, "case": 933}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 53.403016567230225, "case": 920}
+{"status": "too slow", "secs": 60.00621485710144, "case": 921}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 8.572596549987793, "case": 936}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": false, "secs": 3.106577157974243, "case": 941}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": false, "secs": 7.080289363861084, "case": 942}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": true, "plain_keys_same": true, "verdict_same": true, "secs": 36.76999354362488, "case": 934}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.22524714469909668, "case": 944}
+{"status": "too slow", "secs": 60.00092959403992, "case": 927}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 4.322542190551758, "case": 947}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 1.257702112197876, "case": 949}
+{"status": "too slow", "secs": 60.001527070999146, "case": 935}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 1.2951364517211914, "case": 953}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.34270501136779785, "case": 954}
+{"status": "settled", "fails6": [6, 6, 6], "fails_any": true, "plain_dict_same": true, "plain_keys_same": true, "verdict_same": true, "secs": 0.09546923637390137, "case": 955}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 16.62208390235901, "case": 952}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.17029547691345215, "case": 960}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 4.704862833023071, "case": 958}
+{"status": "too slow", "secs": 60.0112521648407, "case": 943}
+{"status": "settled", "fails6": [6, 6, 6], "fails_any": true, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.10981273651123047, "case": 966}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 0.07565999031066895, "case": 971}
+{"status": "too slow", "secs": 60.042141914367676, "case": 946}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.21859955787658691, "case": 974}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 9.398328065872192, "case": 977}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": false, "secs": 0.3613598346710205, "case": 978}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 39.76489615440369, "case": 964}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 2.2207727432250977, "case": 980}
+{"status": "too slow", "secs": 60.00045990943909, "case": 962}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 46.23920679092407, "case": 979}
+{"status": "too slow", "secs": 60.03247904777527, "case": 973}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.10819268226623535, "case": 987}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 1.0949394702911377, "case": 984}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.18426179885864258, "case": 990}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.6708128452301025, "case": 991}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 1.8387296199798584, "case": 989}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 2.359323501586914, "case": 995}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 4.0694732666015625, "case": 993}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 0.08592104911804199, "case": 997}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 2.250509262084961, "case": 999}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 2.286020040512085, "case": 1001}
+{"status": "too slow", "secs": 60.0042028427124, "case": 981}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 16.233657121658325, "case": 1002}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 23.558146238327026, "case": 996}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 1.9385669231414795, "case": 1004}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": true, "plain_keys_same": true, "verdict_same": true, "secs": 2.916860818862915, "case": 1007}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 0.06042170524597168, "case": 1013}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 3.1518473625183105, "case": 1010}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 2.861698865890503, "case": 1015}
+{"status": "too slow", "secs": 60.00195527076721, "case": 983}
+{"status": "not settled", "fails6": [6, 6, 6], "fails_any": true, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 31.858867406845093, "case": 1003}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": false, "secs": 0.17581892013549805, "case": 1029}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": true, "plain_keys_same": true, "verdict_same": true, "secs": 37.77150321006775, "case": 1019}
+{"status": "not settled", "fails6": [6, 6, 6], "fails_any": true, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.29154372215270996, "case": 1032}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 0.10647344589233398, "case": 1034}
+{"status": "too slow", "secs": 60.03083300590515, "case": 1017}
+{"status": "too slow", "secs": 60.00097036361694, "case": 1025}
+{"status": "too slow", "secs": 60.004446506500244, "case": 1031}
+{"status": "too slow", "secs": 60.00068688392639, "case": 1035}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 0.21470284461975098, "case": 1040}
+{"status": "too slow", "secs": 60.0058798789978, "case": 1036}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.09646463394165039, "case": 1042}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.13249635696411133, "case": 1043}
+{"status": "too slow", "secs": 60.00053310394287, "case": 1037}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 2.073322057723999, "case": 1051}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 0.0802922248840332, "case": 1052}
+{"status": "too slow", "secs": 60.00054168701172, "case": 1038}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 4.654971599578857, "case": 1060}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 38.70979714393616, "case": 1044}
+{"status": "too slow", "secs": 60.00225853919983, "case": 1041}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": false, "secs": 5.099015474319458, "case": 1063}
+{"status": "too slow", "secs": 60.00258827209473, "case": 1057}
+{"status": "too slow", "secs": 60.001585721969604, "case": 1062}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.18539643287658691, "case": 1068}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.5233824253082275, "case": 1069}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 0.20356178283691406, "case": 1070}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 1.051800012588501, "case": 1071}
+{"status": "too slow", "secs": 60.00238633155823, "case": 1064}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.15582537651062012, "case": 1074}
+{"status": "too slow", "secs": 60.00176930427551, "case": 1065}
+{"status": "too slow", "secs": 60.00081706047058, "case": 1066}
+{"status": "not settled", "fails6": [0, 0, 6], "fails_any": true, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 2.0378143787384033, "case": 1081}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.1801295280456543, "case": 1082}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 30.342620611190796, "case": 1080}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": false, "secs": 0.29762935638427734, "case": 1084}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": true, "plain_keys_same": true, "verdict_same": true, "secs": 0.15365266799926758, "case": 1087}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 0.42507147789001465, "case": 1091}
+{"status": "too slow", "secs": 60.00321865081787, "case": 1073}
+{"status": "not settled", "fails6": [6, 6, 6], "fails_any": true, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": false, "secs": 1.2770342826843262, "case": 1095}
+{"status": "too slow", "secs": 60.001386880874634, "case": 1078}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 33.68676447868347, "case": 1094}
+{"status": "settled", "fails6": [3, 6, 6], "fails_any": true, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.47434163093566895, "case": 1098}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 2.3223695755004883, "case": 1099}
+{"status": "too slow", "secs": 60.00418305397034, "case": 1083}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 11.398401975631714, "case": 1101}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.310244083404541, "case": 1102}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.4097788333892822, "case": 1103}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.06543207168579102, "case": 1104}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.12877655029296875, "case": 1105}
+{"status": "too slow", "secs": 60.0038845539093, "case": 1096}
+{"status": "settled", "fails6": [6, 0, 0], "fails_any": true, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.5857362747192383, "case": 1107}
+{"status": "too slow", "secs": 60.00182247161865, "case": 1097}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 3.175624132156372, "case": 1109}
+{"status": "too slow", "secs": 60.00226545333862, "case": 1100}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": true, "plain_keys_same": true, "verdict_same": true, "secs": 8.094429731369019, "case": 1112}
+{"status": "not settled", "fails6": [7, 0, 0], "fails_any": true, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 11.037700653076172, "case": 1114}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 3.3024423122406006, "case": 1118}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 0.18861865997314453, "case": 1119}
+{"status": "too slow", "secs": 60.00187659263611, "case": 1106}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.07141423225402832, "case": 1123}
+{"status": "too slow", "secs": 60.0002281665802, "case": 1108}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 1.7137131690979004, "case": 1127}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 58.19954514503479, "case": 1116}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": true, "plain_keys_same": true, "verdict_same": true, "secs": 39.2567458152771, "case": 1125}
+{"status": "too slow", "secs": 60.001402378082275, "case": 1120}
+{"status": "too slow", "secs": 60.00076866149902, "case": 1128}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 3.9912166595458984, "case": 1138}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 0.8753981590270996, "case": 1139}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.12767314910888672, "case": 1140}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 1.1480016708374023, "case": 1141}
+{"status": "too slow", "secs": 60.001821517944336, "case": 1132}
+{"status": "too slow", "secs": 60.00314736366272, "case": 1133}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": true, "plain_keys_same": true, "verdict_same": true, "secs": 3.518491506576538, "case": 1147}
+{"status": "too slow", "secs": 60.00305199623108, "case": 1134}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 2.328624963760376, "case": 1149}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 8.163574934005737, "case": 1151}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": true, "plain_keys_same": true, "verdict_same": true, "secs": 0.19758939743041992, "case": 1158}
+{"status": "too slow", "secs": 60.000131607055664, "case": 1144}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": false, "secs": 8.21011734008789, "case": 1163}
+{"status": "too slow", "secs": 60.00206398963928, "case": 1145}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.39753270149230957, "case": 1165}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 2.0215158462524414, "case": 1166}
+{"status": "too slow", "secs": 60.00059986114502, "case": 1157}
+{"status": "too slow", "secs": 60.00159549713135, "case": 1159}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 38.165050745010376, "case": 1164}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 30.058533906936646, "case": 1168}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.0524134635925293, "case": 1171}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": false, "secs": 16.236727952957153, "case": 1170}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.17233848571777344, "case": 1173}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 0.06621766090393066, "case": 1174}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": true, "plain_keys_same": true, "verdict_same": true, "secs": 0.11384153366088867, "case": 1175}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.12220644950866699, "case": 1177}
+{"status": "too slow", "secs": 60.00141358375549, "case": 1167}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 0.06309700012207031, "case": 1180}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": false, "secs": 17.124356031417847, "case": 1178}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.16665983200073242, "case": 1182}
+{"status": "settled", "fails6": [17, 17, 17], "fails_any": true, "plain_dict_same": true, "plain_keys_same": true, "verdict_same": true, "secs": 3.442225217819214, "case": 1183}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 3.2471089363098145, "case": 1184}
+{"status": "too slow", "secs": 60.000465393066406, "case": 1169}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.32436537742614746, "case": 1186}
+{"status": "too slow", "secs": 60.00325679779053, "case": 1172}
+{"status": "too slow", "secs": 60.00201225280762, "case": 1181}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.13796687126159668, "case": 1194}
+{"status": "not settled", "fails6": [6, 6, 6], "fails_any": true, "plain_dict_same": true, "plain_keys_same": true, "verdict_same": true, "secs": 1.7988195419311523, "case": 1196}
+{"status": "too slow", "secs": 60.024980306625366, "case": 1185}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 1.1849627494812012, "case": 1200}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 1.679457187652588, "case": 1202}
+{"status": "settled", "fails6": [6, 6, 6], "fails_any": true, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 2.064950942993164, "case": 1203}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.17536497116088867, "case": 1205}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.17719149589538574, "case": 1206}
+{"status": "too slow", "secs": 60.00368070602417, "case": 1190}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 2.5246658325195312, "case": 1209}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": true, "plain_keys_same": true, "verdict_same": true, "secs": 0.1283121109008789, "case": 1210}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.17184114456176758, "case": 1211}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": false, "secs": 0.26316285133361816, "case": 1212}
+{"status": "too slow", "secs": 60.029266119003296, "case": 1192}
+{"status": "too slow", "secs": 60.00251030921936, "case": 1198}
+{"status": "too slow", "secs": 60.00147342681885, "case": 1208}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.944542407989502, "case": 1217}
+{"status": "too slow", "secs": 60.00052046775818, "case": 1213}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": true, "plain_keys_same": true, "verdict_same": true, "secs": 37.6842303276062, "case": 1216}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.5006320476531982, "case": 1221}
+{"status": "too slow", "secs": 60.001574754714966, "case": 1214}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 2.0989644527435303, "case": 1226}
+{"status": "too slow", "secs": 60.0004665851593, "case": 1218}
+{"status": "too slow", "secs": 60.004388093948364, "case": 1220}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.08180618286132812, "case": 1231}
+{"status": "settled", "fails6": [6, 6, 6], "fails_any": true, "plain_dict_same": true, "plain_keys_same": true, "verdict_same": true, "secs": 0.07198238372802734, "case": 1232}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.21932005882263184, "case": 1234}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 42.503901720047, "case": 1227}
+{"status": "settled", "fails6": [2, 0, 10], "fails_any": true, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 1.945791482925415, "case": 1236}
+{"status": "too slow", "secs": 60.000370264053345, "case": 1225}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 14.482341527938843, "case": 1235}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 1.184858798980713, "case": 1244}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 1.619250774383545, "case": 1241}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": true, "plain_keys_same": true, "verdict_same": true, "secs": 0.21418118476867676, "case": 1245}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.08202958106994629, "case": 1246}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": true, "plain_keys_same": true, "verdict_same": true, "secs": 36.442906856536865, "case": 1247}
+{"status": "too slow", "secs": 60.00154781341553, "case": 1229}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.3591341972351074, "case": 1250}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": false, "secs": 0.013046741485595703, "case": 1254}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.1627027988433838, "case": 1255}
+{"status": "too slow", "secs": 60.00023818016052, "case": 1238}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.12547850608825684, "case": 1257}
+{"status": "too slow", "secs": 60.00016522407532, "case": 1248}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 2.6080660820007324, "case": 1260}
+{"status": "settled", "fails6": [0, 6, 0], "fails_any": true, "plain_dict_same": true, "plain_keys_same": true, "verdict_same": true, "secs": 33.256885290145874, "case": 1256}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 5.38485050201416, "case": 1268}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.12086653709411621, "case": 1269}
+{"status": "too slow", "secs": 60.000932931900024, "case": 1252}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.07813477516174316, "case": 1271}
+{"status": "too slow", "secs": 60.00013065338135, "case": 1259}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 2.838944435119629, "case": 1276}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 1.6326227188110352, "case": 1278}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 3.093144178390503, "case": 1279}
+{"status": "too slow", "secs": 60.017932653427124, "case": 1261}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.18499493598937988, "case": 1282}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": false, "secs": 0.0850667953491211, "case": 1283}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": true, "plain_keys_same": true, "verdict_same": true, "secs": 0.13824725151062012, "case": 1287}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.11501789093017578, "case": 1289}
+{"status": "settled", "fails6": [1, 1, 0], "fails_any": true, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.012423276901245117, "case": 1290}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": false, "secs": 0.10558557510375977, "case": 1291}
+{"status": "too slow", "secs": 60.00065875053406, "case": 1270}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 2.5491254329681396, "case": 1293}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 0.06537866592407227, "case": 1294}
+{"status": "too slow", "secs": 60.00011229515076, "case": 1275}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.22069454193115234, "case": 1299}
+{"status": "not settled", "fails6": [6, 6, 6], "fails_any": true, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 4.5035271644592285, "case": 1300}
+{"status": "too slow", "secs": 60.00284671783447, "case": 1281}
+{"status": "too slow", "secs": 60.00051140785217, "case": 1292}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 0.10378456115722656, "case": 1308}
+{"status": "too slow", "secs": 60.00139808654785, "case": 1297}
+{"status": "not settled", "fails6": [0, 6, 6], "fails_any": true, "plain_dict_same": true, "plain_keys_same": true, "verdict_same": true, "secs": 0.9614877700805664, "case": 1310}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.11089158058166504, "case": 1311}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 16.04157018661499, "case": 1309}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 1.7233915328979492, "case": 1314}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.20525360107421875, "case": 1316}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.3037583827972412, "case": 1321}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.14191269874572754, "case": 1322}
+{"status": "too slow", "secs": 60.000983238220215, "case": 1301}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 3.483292579650879, "case": 1325}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 8.462116956710815, "case": 1327}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.03629326820373535, "case": 1329}
+{"status": "too slow", "secs": 60.00244212150574, "case": 1306}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 42.60950040817261, "case": 1324}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.2501037120819092, "case": 1341}
+{"status": "too slow", "secs": 60.000572681427, "case": 1315}
+{"status": "too slow", "secs": 60.004112243652344, "case": 1331}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.22263646125793457, "case": 1347}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.27634549140930176, "case": 1352}
+{"status": "too slow", "secs": 60.00334286689758, "case": 1340}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 39.56097197532654, "case": 1346}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 1.8680365085601807, "case": 1354}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 2.628115177154541, "case": 1358}
+{"status": "too slow", "secs": 60.00010824203491, "case": 1342}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.21928620338439941, "case": 1364}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 26.33572006225586, "case": 1360}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 12.274959087371826, "case": 1369}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.42289137840270996, "case": 1370}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 0.08968091011047363, "case": 1371}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 0.49751925468444824, "case": 1372}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 45.00448679924011, "case": 1368}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.11090087890625, "case": 1378}
+{"status": "too slow", "secs": 60.0038366317749, "case": 1353}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.9205260276794434, "case": 1381}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.17053675651550293, "case": 1383}
+{"status": "too slow", "secs": 60.00116586685181, "case": 1363}
+{"status": "not settled", "fails6": [4, 0, 4], "fails_any": true, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 7.709881544113159, "case": 1385}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 1.0115649700164795, "case": 1390}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": true, "plain_keys_same": true, "verdict_same": true, "secs": 0.047841787338256836, "case": 1391}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 3.0600178241729736, "case": 1392}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 6.680680990219116, "case": 1387}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.23520135879516602, "case": 1395}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.33245158195495605, "case": 1396}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 0.2820265293121338, "case": 1398}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 0.09474349021911621, "case": 1399}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.8169152736663818, "case": 1400}
+{"status": "too slow", "secs": 60.00387382507324, "case": 1375}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 4.817316770553589, "case": 1403}
+{"status": "too slow", "secs": 60.00237059593201, "case": 1379}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 3.307915210723877, "case": 1406}
+{"status": "settled", "fails6": [6, 6, 6], "fails_any": true, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.09356236457824707, "case": 1409}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.09945130348205566, "case": 1410}
+{"status": "too slow", "secs": 60.00229096412659, "case": 1394}
+{"status": "too slow", "secs": 60.00459599494934, "case": 1401}
+{"status": "too slow", "secs": 60.000404834747314, "case": 1405}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": false, "secs": 0.04187464714050293, "case": 1414}
+{"status": "too slow", "secs": 60.0043158531189, "case": 1411}
+{"status": "too slow", "secs": 60.03091073036194, "case": 1412}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 0.11371421813964844, "case": 1417}
+{"status": "too slow", "secs": 60.00152134895325, "case": 1413}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 4.761700391769409, "case": 1418}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 41.05047583580017, "case": 1415}
+{"status": "not settled", "fails6": [8, 8, 0], "fails_any": true, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": false, "secs": 2.4429802894592285, "case": 1422}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 2.4211223125457764, "case": 1423}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": false, "secs": 0.5358531475067139, "case": 1426}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 41.512089252471924, "case": 1416}
+{"status": "not settled", "fails6": [4, 0, 4], "fails_any": true, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 8.995996475219727, "case": 1429}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.1447007656097412, "case": 1433}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": false, "secs": 32.4977650642395, "case": 1419}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.26409387588500977, "case": 1437}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 0.08092737197875977, "case": 1438}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 2.2094693183898926, "case": 1439}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 0.07259678840637207, "case": 1441}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.0877540111541748, "case": 1443}
+{"status": "settled", "fails6": [10, 2, 15], "fails_any": true, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 34.012879371643066, "case": 1421}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.7397310733795166, "case": 1446}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.1471574306488037, "case": 1448}
+{"status": "not settled", "fails6": [2, 2, 17], "fails_any": true, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 1.2917661666870117, "case": 1447}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.3592193126678467, "case": 1452}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 0.3187539577484131, "case": 1453}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 2.028041124343872, "case": 1455}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 18.936384916305542, "case": 1431}
+{"status": "too slow", "secs": 60.00375723838806, "case": 1435}
+{"status": "too slow", "secs": 60.00080060958862, "case": 1449}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.19826579093933105, "case": 1460}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 1.9554007053375244, "case": 1461}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": true, "plain_keys_same": true, "verdict_same": true, "secs": 0.11795186996459961, "case": 1462}
+{"status": "too slow", "secs": 60.00221228599548, "case": 1457}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 2.2267353534698486, "case": 1463}
+{"status": "too slow", "secs": 60.0005567073822, "case": 1458}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.2772541046142578, "case": 1467}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 1.3348724842071533, "case": 1469}
+{"status": "settled", "fails6": [6, 6, 6], "fails_any": true, "plain_dict_same": true, "plain_keys_same": true, "verdict_same": true, "secs": 0.1127173900604248, "case": 1472}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.056854248046875, "case": 1473}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 5.412311315536499, "case": 1474}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.5132842063903809, "case": 1476}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.14471673965454102, "case": 1479}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 27.78270983695984, "case": 1480}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": true, "plain_keys_same": true, "verdict_same": true, "secs": 40.54038453102112, "case": 1464}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 42.89459252357483, "case": 1465}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 3.2242136001586914, "case": 1485}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.08591628074645996, "case": 1487}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 2.5766100883483887, "case": 1489}
+{"status": "too slow", "secs": 60.00069999694824, "case": 1459}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": true, "verdict_same": true, "secs": 34.138354778289795, "case": 1492}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": true, "plain_keys_same": true, "verdict_same": true, "secs": 0.14799165725708008, "case": 1493}
+{"status": "settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.8274765014648438, "case": 1494}
+{"status": "too slow", "secs": 60.00068545341492, "case": 1483}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 0.041872501373291016, "case": 1497}
+{"status": "too slow", "secs": 60.000508546829224, "case": 1484}
+{"status": "not settled", "fails6": [0, 0, 0], "fails_any": false, "plain_dict_same": false, "plain_keys_same": false, "verdict_same": true, "secs": 1.8568594455718994, "case": 1498}
+{"status": "too slow", "secs": 60.0001266002655, "case": 1491}
+{"status": "too slow", "secs": 60.002639293670654, "case": 1496}

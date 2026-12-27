@@ -1,0 +1,881 @@
+case,cls,competition,mirrors,status,late_clash,order_same,verdict_same,comp
+4,flat,other ray with two partners,1,settled,False,True,True,competition
+6,hyperbolic,across,1,not settled,False,False,True,competition
+10,flat,with own copies only,2,settled,True,True,True,competition
+11,flat,across,0,settled,False,False,True,competition
+3,hyperbolic,other ray with two partners,1,not settled,False,False,True,competition
+1,hyperbolic,with own copies only,3,not settled,False,False,True,competition
+15,flat,across,0,settled,False,False,True,competition
+14,hyperbolic,with own copies only,2,settled,False,True,True,competition
+17,hyperbolic,with own copies only,3,not settled,False,False,True,competition
+19,hyperbolic,with own copies only,2,not settled,False,False,True,competition
+20,flat,with own copies only,0,settled,False,False,True,competition
+16,hyperbolic,with own copies only,0,settled,True,False,True,competition
+8,hyperbolic,with own copies only,1,too slow,,,,competition
+12,hyperbolic,across,0,too slow,,,,competition
+27,spherical,other ray with two partners,1,not settled,False,True,True,competition
+24,hyperbolic,with own copies only,3,not settled,False,True,True,competition
+29,spherical,other ray with two partners,1,not settled,False,False,False,competition
+31,hyperbolic,with own copies only,3,not settled,False,True,True,competition
+33,hyperbolic,with own copies only,2,not settled,False,False,True,competition
+35,hyperbolic,with own copies only,3,settled,False,True,True,competition
+37,hyperbolic,across,2,not settled,False,False,True,competition
+41,flat,with own copies only,0,settled,False,False,True,competition
+21,hyperbolic,across,2,too slow,,,,competition
+22,hyperbolic,across,3,too slow,,,,competition
+28,hyperbolic,with own copies only,1,too slow,,,,competition
+47,flat,across,1,not settled,False,False,True,competition
+42,hyperbolic,with own copies only,0,settled,False,False,True,competition
+50,hyperbolic,across,1,not settled,False,False,True,competition
+52,hyperbolic,across,4,not settled,False,False,True,competition
+45,hyperbolic,across,2,too slow,,,,competition
+46,hyperbolic,with own copies only,1,too slow,,,,competition
+58,flat,other ray with two partners,1,not settled,False,True,True,competition
+59,flat,with own copies only,1,not settled,False,False,True,competition
+56,hyperbolic,across,1,settled,False,False,False,competition
+63,hyperbolic,with own copies only,3,settled,False,True,True,competition
+64,hyperbolic,other ray with two partners,2,settled,False,True,True,competition
+67,hyperbolic,with own copies only,3,settled,False,False,True,competition
+55,hyperbolic,across,0,settled,False,False,True,competition
+65,hyperbolic,with own copies only,3,not settled,False,True,True,competition
+51,hyperbolic,with own copies only,3,too slow,,,,competition
+77,flat,across,0,settled,True,False,True,competition
+69,hyperbolic,across,5,not settled,False,True,True,competition
+78,hyperbolic,across,0,settled,False,False,True,competition
+79,hyperbolic,across,4,not settled,False,False,True,competition
+68,hyperbolic,with own copies only,1,too slow,,,,competition
+84,hyperbolic,across,1,not settled,False,False,True,competition
+76,hyperbolic,with own copies only,1,too slow,,,,competition
+86,hyperbolic,with own copies only,2,settled,False,False,True,competition
+81,hyperbolic,with own copies only,3,too slow,,,,competition
+88,flat,none,1,settled,False,True,True,none
+90,flat,none,1,settled,False,True,True,none
+83,hyperbolic,with own copies only,1,too slow,,,,competition
+85,hyperbolic,with own copies only,5,too slow,,,,competition
+92,hyperbolic,with own copies only,2,not settled,False,True,True,competition
+97,flat,with own copies only,2,settled,False,False,True,competition
+87,hyperbolic,across,1,too slow,,,,competition
+99,flat,with own copies only,2,not settled,False,False,True,competition
+101,flat,across,1,settled,False,False,True,competition
+94,hyperbolic,with own copies only,2,too slow,,,,competition
+106,hyperbolic,with own copies only,2,not settled,False,False,True,competition
+108,flat,across,0,not settled,False,False,False,competition
+116,flat,with own copies only,1,settled,True,True,True,competition
+118,flat,with own copies only,1,settled,False,False,True,competition
+96,hyperbolic,with own copies only,1,too slow,,,,competition
+122,flat,across,1,not settled,False,False,True,competition
+123,hyperbolic,across,4,settled,False,False,True,competition
+125,spherical,other ray with two partners,1,settled,False,False,False,competition
+105,hyperbolic,across,2,not settled,True,False,True,competition
+127,spherical,across,1,settled,False,False,True,competition
+129,spherical,other ray with two partners,0,settled,False,False,False,competition
+130,hyperbolic,with own copies only,1,not settled,False,True,True,competition
+132,flat,across,0,settled,True,False,True,competition
+133,flat,with own copies only,2,settled,False,True,True,competition
+119,hyperbolic,with own copies only,2,not settled,True,True,True,competition
+135,flat,with own copies only,1,settled,False,False,True,competition
+98,hyperbolic,with own copies only,2,too slow,,,,competition
+140,flat,with own copies only,0,settled,False,False,True,competition
+142,hyperbolic,across,1,not settled,False,False,True,competition
+139,hyperbolic,across,0,settled,False,False,True,competition
+144,flat,across,0,settled,False,False,True,competition
+145,hyperbolic,with own copies only,2,not settled,False,False,True,competition
+146,flat,across,1,not settled,False,False,True,competition
+147,flat,with own copies only,1,not settled,False,False,True,competition
+148,flat,across,0,not settled,False,False,True,competition
+151,hyperbolic,other ray with two partners,2,not settled,False,True,True,competition
+126,hyperbolic,with own copies only,2,too slow,,,,competition
+136,hyperbolic,with own copies only,0,too slow,,,,competition
+158,flat,with own copies only,1,not settled,False,False,True,competition
+143,hyperbolic,across,1,too slow,,,,competition
+168,flat,none,1,settled,True,True,True,none
+169,hyperbolic,with own copies only,3,not settled,False,False,True,competition
+164,hyperbolic,other ray with two partners,1,settled,False,True,True,competition
+176,hyperbolic,other ray with two partners,2,not settled,False,True,True,competition
+155,hyperbolic,with own copies only,1,too slow,,,,competition
+157,hyperbolic,with own copies only,2,too slow,,,,competition
+180,flat,with own copies only,1,not settled,False,True,True,competition
+177,hyperbolic,across,0,not settled,True,False,True,competition
+182,hyperbolic,across,1,not settled,False,False,False,competition
+174,hyperbolic,with own copies only,2,too slow,,,,competition
+186,hyperbolic,with own copies only,3,settled,False,True,True,competition
+187,flat,across,1,not settled,False,False,False,competition
+191,flat,across,1,settled,False,False,True,competition
+184,hyperbolic,other ray with two partners,1,settled,False,True,True,competition
+193,flat,with own copies only,1,not settled,False,False,True,competition
+194,flat,with own copies only,1,not settled,False,False,True,competition
+195,flat,with own copies only,0,settled,True,False,True,competition
+181,hyperbolic,across,2,too slow,,,,competition
+197,hyperbolic,other ray with two partners,2,settled,False,True,True,competition
+185,hyperbolic,with own copies only,2,too slow,,,,competition
+192,hyperbolic,across,1,too slow,,,,competition
+196,hyperbolic,with own copies only,1,too slow,,,,competition
+203,hyperbolic,across,2,not settled,False,False,True,competition
+198,hyperbolic,across,4,too slow,,,,competition
+207,flat,across,0,not settled,False,False,True,competition
+200,hyperbolic,across,2,too slow,,,,competition
+212,flat,with own copies only,2,settled,False,False,True,competition
+213,flat,with own copies only,2,not settled,False,True,True,competition
+201,hyperbolic,across,3,too slow,,,,competition
+215,flat,with own copies only,0,settled,False,True,True,competition
+205,hyperbolic,with own copies only,0,too slow,,,,competition
+217,hyperbolic,with own copies only,0,settled,False,False,True,competition
+209,hyperbolic,across,1,too slow,,,,competition
+220,flat,with own copies only,2,not settled,False,False,True,competition
+219,flat,across,0,settled,True,False,True,competition
+222,spherical,with own copies only,2,not settled,False,False,True,competition
+223,flat,none,1,settled,False,True,True,none
+221,flat,across,0,settled,False,False,True,competition
+227,hyperbolic,other ray with two partners,2,settled,False,True,True,competition
+228,flat,other ray with two partners,1,settled,False,True,True,competition
+218,hyperbolic,across,2,not settled,False,False,False,competition
+214,hyperbolic,across,2,settled,False,False,True,competition
+232,hyperbolic,other ray with two partners,2,settled,False,True,True,competition
+224,hyperbolic,with own copies only,1,settled,False,True,True,competition
+234,flat,with own copies only,0,settled,True,False,True,competition
+237,flat,none,1,settled,False,True,True,none
+238,hyperbolic,other ray with two partners,2,not settled,False,True,True,competition
+239,hyperbolic,across,1,not settled,False,False,False,competition
+230,hyperbolic,across,0,settled,False,False,True,competition
+244,flat,with own copies only,1,settled,False,True,True,competition
+229,hyperbolic,other ray with two partners,1,settled,False,True,True,competition
+246,hyperbolic,with own copies only,3,not settled,False,False,True,competition
+247,hyperbolic,other ray with two partners,2,not settled,False,True,True,competition
+248,flat,with own copies only,1,settled,False,False,True,competition
+249,hyperbolic,with own copies only,2,not settled,False,False,True,competition
+251,flat,with own copies only,1,settled,True,False,True,competition
+233,hyperbolic,with own copies only,2,too slow,,,,competition
+253,hyperbolic,other ray with two partners,2,not settled,False,True,True,competition
+242,hyperbolic,across,2,too slow,,,,competition
+245,hyperbolic,across,2,too slow,,,,competition
+258,flat,across,1,settled,False,False,True,competition
+261,flat,none,0,not settled,False,True,True,none
+262,hyperbolic,with own copies only,3,not settled,False,True,True,competition
+252,hyperbolic,other ray with two partners,3,too slow,,,,competition
+266,hyperbolic,with own copies only,3,not settled,False,True,True,competition
+256,hyperbolic,across,2,too slow,,,,competition
+257,hyperbolic,across,0,too slow,,,,competition
+263,hyperbolic,other ray with two partners,1,too slow,,,,competition
+267,hyperbolic,with own copies only,2,too slow,,,,competition
+275,hyperbolic,other ray with two partners,2,settled,False,True,True,competition
+277,spherical,across,1,not settled,False,False,True,competition
+278,flat,none,0,not settled,False,True,True,none
+279,flat,across,0,not settled,False,False,True,competition
+270,hyperbolic,across,2,too slow,,,,competition
+271,hyperbolic,across,4,too slow,,,,competition
+283,flat,with own copies only,1,not settled,False,False,True,competition
+286,flat,with own copies only,0,settled,False,False,True,competition
+282,hyperbolic,across,1,not settled,False,False,False,competition
+273,hyperbolic,with own copies only,1,too slow,,,,competition
+289,flat,across,0,settled,False,False,True,competition
+287,hyperbolic,across,1,not settled,False,False,False,competition
+288,hyperbolic,other ray with two partners,2,not settled,False,True,True,competition
+292,hyperbolic,with own copies only,3,not settled,False,True,True,competition
+294,flat,with own copies only,2,settled,False,False,True,competition
+295,spherical,other ray with two partners,0,not settled,False,True,True,competition
+296,hyperbolic,other ray with two partners,2,settled,False,True,True,competition
+280,hyperbolic,with own copies only,4,too slow,,,,competition
+300,hyperbolic,with own copies only,3,not settled,False,True,True,competition
+291,hyperbolic,across,1,not settled,False,False,True,competition
+293,hyperbolic,across,4,too slow,,,,competition
+298,hyperbolic,with own copies only,0,too slow,,,,competition
+301,hyperbolic,other ray with two partners,1,settled,False,True,True,competition
+302,hyperbolic,with own copies only,4,too slow,,,,competition
+310,flat,across,0,settled,False,False,False,competition
+303,hyperbolic,with own copies only,1,too slow,,,,competition
+304,hyperbolic,across,1,too slow,,,,competition
+313,flat,none,1,settled,False,True,True,none
+312,hyperbolic,across,4,settled,False,False,True,competition
+315,flat,across,1,settled,True,False,True,competition
+309,hyperbolic,across,1,too slow,,,,competition
+314,hyperbolic,across,2,settled,False,False,True,competition
+323,spherical,across,2,not settled,False,False,False,competition
+324,flat,with own copies only,1,settled,False,True,True,competition
+311,hyperbolic,across,2,too slow,,,,competition
+328,hyperbolic,with own copies only,2,not settled,False,True,True,competition
+317,hyperbolic,with own copies only,2,too slow,,,,competition
+318,hyperbolic,with own copies only,4,too slow,,,,competition
+331,hyperbolic,across,3,not settled,False,False,False,competition
+332,hyperbolic,across,0,not settled,False,False,True,competition
+327,hyperbolic,with own copies only,1,too slow,,,,competition
+335,hyperbolic,other ray with two partners,2,settled,False,True,True,competition
+336,flat,with own copies only,1,settled,True,False,True,competition
+339,flat,with own copies only,0,settled,False,True,True,competition
+340,hyperbolic,across,0,not settled,False,False,True,competition
+330,hyperbolic,across,0,too slow,,,,competition
+348,flat,with own copies only,0,settled,False,True,True,competition
+351,flat,across,0,not settled,False,False,True,competition
+333,hyperbolic,across,1,too slow,,,,competition
+354,hyperbolic,across,4,not settled,False,False,True,competition
+334,hyperbolic,across,1,too slow,,,,competition
+358,hyperbolic,other ray with two partners,2,not settled,False,True,True,competition
+359,flat,none,0,settled,False,True,True,none
+362,hyperbolic,other ray with two partners,2,settled,False,True,True,competition
+343,hyperbolic,across,2,too slow,,,,competition
+366,hyperbolic,across,0,not settled,False,False,True,competition
+352,hyperbolic,across,1,too slow,,,,competition
+368,flat,none,1,not settled,False,True,True,none
+355,hyperbolic,across,5,too slow,,,,competition
+374,hyperbolic,with own copies only,2,settled,False,True,True,competition
+364,hyperbolic,across,2,too slow,,,,competition
+376,flat,across,1,settled,False,False,True,competition
+367,hyperbolic,across,1,too slow,,,,competition
+373,hyperbolic,across,0,too slow,,,,competition
+375,hyperbolic,across,2,too slow,,,,competition
+382,hyperbolic,other ray with two partners,2,settled,False,True,True,competition
+380,hyperbolic,other ray with two partners,2,settled,False,True,True,competition
+377,hyperbolic,across,0,too slow,,,,competition
+383,hyperbolic,with own copies only,3,not settled,False,False,True,competition
+381,hyperbolic,across,0,too slow,,,,competition
+390,flat,across,1,settled,False,False,True,competition
+392,flat,none,1,settled,True,True,True,none
+393,flat,with own copies only,0,not settled,False,False,True,competition
+387,hyperbolic,with own copies only,0,settled,False,False,True,competition
+385,hyperbolic,across,1,too slow,,,,competition
+394,hyperbolic,with own copies only,0,settled,False,False,True,competition
+389,hyperbolic,with own copies only,3,too slow,,,,competition
+400,hyperbolic,other ray with two partners,2,not settled,False,False,True,competition
+402,hyperbolic,with own copies only,2,too slow,,,,competition
+409,flat,across,0,not settled,False,False,False,competition
+406,hyperbolic,across,1,not settled,False,False,True,competition
+412,spherical,other ray with two partners,1,not settled,False,True,True,competition
+413,hyperbolic,across,3,not settled,False,False,True,competition
+414,hyperbolic,with own copies only,2,settled,False,True,True,competition
+404,hyperbolic,across,1,too slow,,,,competition
+417,hyperbolic,with own copies only,2,not settled,False,False,True,competition
+418,hyperbolic,other ray with two partners,2,settled,False,True,True,competition
+408,hyperbolic,with own copies only,3,too slow,,,,competition
+419,hyperbolic,with own copies only,2,not settled,False,False,True,competition
+424,hyperbolic,across,3,not settled,True,False,True,competition
+425,flat,none,1,settled,False,True,True,none
+426,hyperbolic,across,1,not settled,False,True,True,competition
+432,hyperbolic,across,0,not settled,False,False,True,competition
+433,hyperbolic,across,0,settled,False,False,True,competition
+439,flat,none,1,settled,False,True,True,none
+440,spherical,across,2,not settled,True,False,True,competition
+442,flat,with own copies only,0,settled,False,True,True,competition
+410,hyperbolic,with own copies only,2,too slow,,,,competition
+444,hyperbolic,across,2,not settled,False,False,False,competition
+446,flat,with own copies only,0,settled,False,False,True,competition
+448,hyperbolic,other ray with two partners,1,not settled,False,True,True,competition
+445,hyperbolic,with own copies only,3,settled,False,True,True,competition
+454,flat,with own copies only,0,not settled,False,True,True,competition
+415,hyperbolic,with own copies only,1,too slow,,,,competition
+453,hyperbolic,with own copies only,1,settled,False,True,True,competition
+423,hyperbolic,other ray with two partners,0,too slow,,,,competition
+456,hyperbolic,with own copies only,2,too slow,,,,competition
+458,hyperbolic,across,3,too slow,,,,competition
+460,hyperbolic,with own copies only,2,too slow,,,,competition
+461,hyperbolic,with own copies only,1,too slow,,,,competition
+465,flat,with own copies only,2,settled,False,False,True,competition
+464,hyperbolic,across,0,settled,True,True,True,competition
+467,hyperbolic,across,1,settled,True,False,True,competition
+462,hyperbolic,with own copies only,2,too slow,,,,competition
+463,hyperbolic,with own copies only,2,too slow,,,,competition
+473,flat,none,1,settled,True,True,True,none
+475,hyperbolic,across,0,settled,False,False,False,competition
+477,hyperbolic,across,1,settled,False,False,True,competition
+466,hyperbolic,other ray with two partners,2,settled,False,True,True,competition
+481,flat,across,1,settled,False,False,True,competition
+479,hyperbolic,across,4,not settled,False,False,True,competition
+484,flat,none,1,settled,False,True,True,none
+485,flat,with own copies only,0,not settled,False,False,True,competition
+486,flat,with own copies only,0,not settled,False,False,True,competition
+482,hyperbolic,across,3,not settled,True,False,True,competition
+469,hyperbolic,across,4,too slow,,,,competition
+487,hyperbolic,other ray with two partners,1,settled,False,True,True,competition
+492,flat,across,0,settled,False,False,True,competition
+494,hyperbolic,across,2,not settled,True,False,True,competition
+470,hyperbolic,none,1,too slow,,,,none
+489,hyperbolic,with own copies only,0,too slow,,,,competition
+498,hyperbolic,across,1,settled,False,False,True,competition
+500,hyperbolic,across,4,settled,False,False,True,competition
+490,hyperbolic,across,1,too slow,,,,competition
+496,hyperbolic,across,2,too slow,,,,competition
+503,flat,none,1,not settled,False,True,True,none
+497,hyperbolic,across,2,too slow,,,,competition
+506,hyperbolic,with own copies only,3,not settled,False,False,True,competition
+507,hyperbolic,across,3,not settled,False,False,True,competition
+501,hyperbolic,none,1,too slow,,,,none
+510,spherical,none,1,not settled,False,True,True,none
+511,flat,with own copies only,1,not settled,False,False,True,competition
+513,hyperbolic,with own copies only,2,not settled,False,True,True,competition
+514,flat,with own copies only,2,not settled,False,False,True,competition
+502,hyperbolic,across,3,too slow,,,,competition
+517,hyperbolic,with own copies only,3,not settled,False,True,True,competition
+504,hyperbolic,with own copies only,4,too slow,,,,competition
+519,flat,with own copies only,2,settled,False,True,True,competition
+520,flat,with own copies only,0,settled,True,False,True,competition
+521,hyperbolic,across,1,not settled,False,False,False,competition
+523,hyperbolic,with own copies only,2,not settled,False,False,True,competition
+524,flat,none,1,not settled,False,True,True,none
+508,hyperbolic,other ray with two partners,3,too slow,,,,competition
+527,hyperbolic,other ray with two partners,2,settled,False,True,True,competition
+516,hyperbolic,across,2,too slow,,,,competition
+531,flat,with own copies only,1,not settled,False,False,True,competition
+532,flat,with own copies only,0,settled,True,True,True,competition
+518,hyperbolic,across,3,too slow,,,,competition
+539,hyperbolic,across,2,not settled,False,False,True,competition
+541,hyperbolic,across,4,not settled,False,False,True,competition
+543,flat,with own copies only,1,settled,False,True,True,competition
+544,flat,across,0,settled,False,False,True,competition
+526,hyperbolic,none,1,too slow,,,,none
+546,hyperbolic,across,4,settled,False,False,True,competition
+545,hyperbolic,with own copies only,2,not settled,False,False,True,competition
+547,hyperbolic,with own copies only,3,not settled,False,True,True,competition
+549,hyperbolic,with own copies only,3,settled,False,True,True,competition
+553,hyperbolic,with own copies only,3,not settled,False,False,True,competition
+554,spherical,across,1,not settled,False,False,False,competition
+551,hyperbolic,across,0,settled,True,False,True,competition
+556,hyperbolic,with own copies only,3,not settled,False,False,True,competition
+564,flat,with own copies only,1,settled,False,False,True,competition
+567,flat,across,1,settled,False,False,True,competition
+529,hyperbolic,with own copies only,0,too slow,,,,competition
+537,hyperbolic,with own copies only,0,too slow,,,,competition
+563,hyperbolic,across,1,too slow,,,,competition
+569,hyperbolic,none,1,too slow,,,,none
+573,flat,with own copies only,0,settled,False,False,True,competition
+575,hyperbolic,other ray with two partners,2,not settled,False,True,True,competition
+577,flat,across,0,not settled,False,False,False,competition
+579,flat,with own copies only,1,settled,False,False,True,competition
+570,hyperbolic,across,3,too slow,,,,competition
+571,hyperbolic,with own copies only,2,too slow,,,,competition
+582,flat,across,0,settled,False,False,True,competition
+572,hyperbolic,across,0,too slow,,,,competition
+585,hyperbolic,across,2,not settled,False,False,True,competition
+586,hyperbolic,with own copies only,2,settled,False,False,True,competition
+587,flat,across,0,not settled,False,False,False,competition
+580,hyperbolic,none,1,too slow,,,,none
+581,hyperbolic,across,2,too slow,,,,competition
+583,hyperbolic,across,4,too slow,,,,competition
+591,hyperbolic,with own copies only,2,not settled,True,False,True,competition
+589,hyperbolic,with own copies only,1,settled,False,False,False,competition
+588,hyperbolic,across,1,too slow,,,,competition
+590,hyperbolic,with own copies only,0,too slow,,,,competition
+592,hyperbolic,across,4,too slow,,,,competition
+598,hyperbolic,across,2,settled,False,False,True,competition
+599,hyperbolic,other ray with two partners,2,settled,False,True,True,competition
+593,hyperbolic,with own copies only,2,too slow,,,,competition
+603,flat,across,0,settled,False,False,False,competition
+594,hyperbolic,with own copies only,4,too slow,,,,competition
+596,hyperbolic,none,1,too slow,,,,none
+609,hyperbolic,with own copies only,3,not settled,False,False,True,competition
+610,flat,with own copies only,1,settled,False,True,True,competition
+601,hyperbolic,across,1,not settled,False,False,True,competition
+604,hyperbolic,with own copies only,4,too slow,,,,competition
+607,hyperbolic,with own copies only,3,too slow,,,,competition
+616,hyperbolic,with own copies only,3,settled,False,True,True,competition
+613,hyperbolic,with own copies only,1,too slow,,,,competition
+618,flat,with own copies only,1,settled,True,False,True,competition
+614,hyperbolic,with own copies only,0,too slow,,,,competition
+620,hyperbolic,with own copies only,2,settled,False,True,True,competition
+622,flat,across,0,not settled,True,False,True,competition
+624,hyperbolic,across,0,not settled,False,False,True,competition
+625,hyperbolic,across,0,not settled,False,False,True,competition
+615,hyperbolic,with own copies only,1,too slow,,,,competition
+617,hyperbolic,across,3,too slow,,,,competition
+629,flat,none,1,not settled,False,True,True,none
+621,hyperbolic,across,1,settled,False,False,True,competition
+632,hyperbolic,other ray with two partners,2,settled,False,True,True,competition
+633,flat,with own copies only,1,not settled,False,False,True,competition
+635,hyperbolic,other ray with two partners,2,settled,True,True,True,competition
+637,hyperbolic,across,0,not settled,True,False,True,competition
+642,hyperbolic,across,3,not settled,False,False,True,competition
+643,hyperbolic,across,3,not settled,False,False,True,competition
+644,flat,none,1,settled,False,True,True,none
+627,hyperbolic,other ray with two partners,2,too slow,,,,competition
+646,hyperbolic,with own copies only,2,not settled,True,False,True,competition
+628,hyperbolic,with own copies only,0,too slow,,,,competition
+630,hyperbolic,with own copies only,2,too slow,,,,competition
+649,hyperbolic,with own copies only,3,not settled,False,False,True,competition
+655,flat,with own copies only,2,settled,False,True,True,competition
+645,hyperbolic,with own copies only,1,too slow,,,,competition
+658,hyperbolic,with own copies only,1,not settled,False,False,True,competition
+660,flat,none,0,not settled,False,False,True,none
+650,hyperbolic,across,2,too slow,,,,competition
+662,hyperbolic,other ray with two partners,2,not settled,False,True,True,competition
+651,hyperbolic,with own copies only,1,too slow,,,,competition
+659,hyperbolic,across,2,too slow,,,,competition
+674,flat,with own copies only,0,settled,False,False,True,competition
+671,hyperbolic,with own copies only,1,not settled,False,False,True,competition
+677,flat,other ray with two partners,0,not settled,False,True,True,competition
+680,spherical,none,1,not settled,False,True,True,none
+682,flat,with own copies only,2,settled,False,False,True,competition
+683,flat,with own copies only,2,not settled,False,False,True,competition
+684,hyperbolic,across,1,not settled,True,False,True,competition
+685,flat,with own copies only,1,not settled,False,False,True,competition
+686,flat,with own copies only,0,not settled,False,False,True,competition
+687,hyperbolic,across,0,not settled,False,False,True,competition
+688,hyperbolic,with own copies only,3,not settled,False,False,True,competition
+661,hyperbolic,across,5,too slow,,,,competition
+663,hyperbolic,with own copies only,2,too slow,,,,competition
+695,flat,with own copies only,0,settled,False,False,True,competition
+696,hyperbolic,other ray with two partners,2,not settled,False,True,True,competition
+676,hyperbolic,across,2,too slow,,,,competition
+697,hyperbolic,other ray with two partners,0,settled,False,True,True,competition
+689,hyperbolic,across,2,too slow,,,,competition
+701,hyperbolic,across,2,not settled,False,False,True,competition
+694,hyperbolic,across,1,too slow,,,,competition
+703,flat,with own copies only,0,settled,False,False,True,competition
+704,spherical,other ray with two partners,1,not settled,False,True,True,competition
+702,hyperbolic,across,3,settled,False,False,True,competition
+705,hyperbolic,across,0,not settled,False,False,True,competition
+699,hyperbolic,with own copies only,4,too slow,,,,competition
+700,hyperbolic,across,5,too slow,,,,competition
+712,hyperbolic,across,0,settled,False,False,False,competition
+715,spherical,other ray with two partners,1,not settled,False,False,False,competition
+717,spherical,none,1,not settled,False,True,True,none
+710,hyperbolic,across,0,not settled,False,False,True,competition
+720,hyperbolic,other ray with two partners,0,settled,False,True,True,competition
+721,hyperbolic,across,4,settled,False,False,True,competition
+706,hyperbolic,with own copies only,2,too slow,,,,competition
+707,hyperbolic,across,0,too slow,,,,competition
+729,flat,with own copies only,0,settled,False,False,True,competition
+728,hyperbolic,with own copies only,2,not settled,False,False,True,competition
+724,hyperbolic,with own copies only,0,too slow,,,,competition
+726,hyperbolic,with own copies only,3,too slow,,,,competition
+736,flat,with own copies only,0,not settled,False,False,True,competition
+730,hyperbolic,across,0,settled,False,False,True,competition
+739,flat,across,0,settled,False,False,True,competition
+741,hyperbolic,across,1,settled,False,True,True,competition
+742,flat,with own copies only,2,not settled,False,False,True,competition
+743,hyperbolic,with own copies only,3,not settled,False,False,True,competition
+746,hyperbolic,across,2,not settled,False,False,True,competition
+748,hyperbolic,with own copies only,2,not settled,False,False,True,competition
+750,flat,with own copies only,0,settled,False,False,True,competition
+751,flat,with own copies only,0,settled,True,False,True,competition
+733,hyperbolic,across,1,too slow,,,,competition
+735,hyperbolic,with own copies only,2,too slow,,,,competition
+738,hyperbolic,with own copies only,1,too slow,,,,competition
+752,hyperbolic,across,1,too slow,,,,competition
+754,hyperbolic,with own copies only,1,too slow,,,,competition
+763,hyperbolic,across,1,not settled,False,False,False,competition
+765,hyperbolic,across,2,not settled,False,False,True,competition
+766,flat,across,0,not settled,False,False,True,competition
+768,hyperbolic,other ray with two partners,2,settled,False,True,True,competition
+770,hyperbolic,with own copies only,3,not settled,False,True,True,competition
+771,flat,with own copies only,0,settled,False,False,True,competition
+772,hyperbolic,with own copies only,3,settled,False,True,True,competition
+774,flat,none,1,settled,False,True,True,none
+755,hyperbolic,across,3,too slow,,,,competition
+776,hyperbolic,across,1,settled,False,False,False,competition
+757,hyperbolic,with own copies only,1,too slow,,,,competition
+775,hyperbolic,across,0,not settled,False,False,True,competition
+761,hyperbolic,across,4,too slow,,,,competition
+781,hyperbolic,across,2,not settled,False,False,True,competition
+783,hyperbolic,other ray with two partners,2,settled,False,True,True,competition
+777,hyperbolic,with own copies only,1,too slow,,,,competition
+778,hyperbolic,none,1,too slow,,,,none
+788,flat,with own copies only,0,settled,False,False,True,competition
+779,hyperbolic,with own copies only,3,too slow,,,,competition
+785,hyperbolic,across,6,too slow,,,,competition
+789,hyperbolic,other ray with two partners,1,settled,False,True,True,competition
+791,hyperbolic,across,0,settled,False,False,True,competition
+793,flat,with own copies only,1,not settled,False,False,True,competition
+794,flat,across,1,not settled,False,False,False,competition
+786,hyperbolic,across,0,too slow,,,,competition
+796,hyperbolic,with own copies only,3,not settled,False,False,True,competition
+790,hyperbolic,across,1,too slow,,,,competition
+792,hyperbolic,with own copies only,3,too slow,,,,competition
+795,hyperbolic,with own copies only,3,too slow,,,,competition
+798,hyperbolic,across,4,too slow,,,,competition
+803,hyperbolic,across,1,not settled,True,False,True,competition
+799,hyperbolic,with own copies only,2,too slow,,,,competition
+800,hyperbolic,with own copies only,3,too slow,,,,competition
+807,hyperbolic,with own copies only,3,not settled,False,False,True,competition
+809,flat,across,1,settled,False,False,True,competition
+817,flat,with own copies only,0,settled,False,True,True,competition
+801,hyperbolic,with own copies only,1,too slow,,,,competition
+821,hyperbolic,with own copies only,3,not settled,False,True,True,competition
+804,hyperbolic,across,1,too slow,,,,competition
+823,hyperbolic,across,3,not settled,False,False,True,competition
+825,flat,across,1,not settled,False,False,True,competition
+806,hyperbolic,with own copies only,2,too slow,,,,competition
+828,hyperbolic,other ray with two partners,2,settled,False,True,True,competition
+831,hyperbolic,across,1,not settled,False,False,True,competition
+832,flat,other ray with two partners,1,not settled,False,True,True,competition
+834,hyperbolic,across,0,settled,False,False,True,competition
+820,hyperbolic,with own copies only,1,not settled,False,False,True,competition
+838,flat,across,0,settled,True,False,True,competition
+840,hyperbolic,other ray with two partners,2,not settled,False,True,True,competition
+841,hyperbolic,across,1,settled,False,False,True,competition
+842,flat,with own copies only,2,not settled,False,False,True,competition
+836,hyperbolic,across,3,not settled,False,False,True,competition
+847,flat,with own copies only,0,not settled,False,False,True,competition
+848,spherical,across,1,not settled,False,False,True,competition
+849,flat,with own copies only,0,not settled,False,False,True,competition
+853,flat,with own copies only,0,settled,False,True,True,competition
+856,flat,with own copies only,2,not settled,False,False,True,competition
+822,hyperbolic,across,1,too slow,,,,competition
+860,hyperbolic,across,3,not settled,False,False,True,competition
+862,flat,none,0,settled,False,True,True,none
+830,hyperbolic,with own copies only,3,too slow,,,,competition
+846,hyperbolic,with own copies only,3,too slow,,,,competition
+857,hyperbolic,across,2,too slow,,,,competition
+863,hyperbolic,across,0,too slow,,,,competition
+872,hyperbolic,other ray with two partners,2,not settled,False,True,True,competition
+873,flat,with own copies only,1,settled,True,True,True,competition
+875,hyperbolic,other ray with two partners,2,settled,False,True,True,competition
+876,flat,across,1,settled,False,False,True,competition
+864,hyperbolic,across,1,too slow,,,,competition
+866,hyperbolic,with own copies only,2,settled,False,True,True,competition
+881,hyperbolic,with own copies only,3,not settled,False,True,True,competition
+879,hyperbolic,with own copies only,3,not settled,False,False,True,competition
+883,flat,none,1,settled,False,True,True,none
+882,hyperbolic,with own copies only,2,not settled,False,False,True,competition
+870,hyperbolic,with own copies only,2,too slow,,,,competition
+888,hyperbolic,with own copies only,2,not settled,False,True,True,competition
+890,flat,with own copies only,0,settled,False,False,True,competition
+878,hyperbolic,across,1,too slow,,,,competition
+884,hyperbolic,across,0,too slow,,,,competition
+886,hyperbolic,with own copies only,1,too slow,,,,competition
+898,flat,across,1,settled,False,False,True,competition
+899,hyperbolic,with own copies only,2,settled,False,True,True,competition
+904,hyperbolic,with own copies only,1,not settled,True,False,True,competition
+891,hyperbolic,across,1,too slow,,,,competition
+892,hyperbolic,none,1,too slow,,,,none
+911,hyperbolic,other ray with two partners,2,not settled,False,True,True,competition
+913,hyperbolic,across,1,settled,False,False,False,competition
+896,hyperbolic,across,1,too slow,,,,competition
+905,hyperbolic,with own copies only,2,too slow,,,,competition
+918,hyperbolic,with own copies only,2,not settled,True,False,True,competition
+919,hyperbolic,with own copies only,3,settled,False,True,True,competition
+907,hyperbolic,across,0,too slow,,,,competition
+923,flat,none,0,settled,False,True,True,none
+914,hyperbolic,across,1,too slow,,,,competition
+925,hyperbolic,other ray with two partners,2,not settled,True,False,True,competition
+924,hyperbolic,with own copies only,4,not settled,False,True,True,competition
+929,hyperbolic,other ray with two partners,2,settled,False,True,True,competition
+934,flat,with own copies only,0,not settled,False,False,True,competition
+921,hyperbolic,across,1,settled,False,False,True,competition
+922,hyperbolic,across,4,too slow,,,,competition
+937,hyperbolic,across,4,settled,False,True,True,competition
+942,hyperbolic,across,1,settled,False,False,False,competition
+943,hyperbolic,across,2,not settled,False,False,False,competition
+935,hyperbolic,with own copies only,1,settled,False,True,True,competition
+945,flat,across,0,settled,False,False,True,competition
+928,hyperbolic,with own copies only,1,too slow,,,,competition
+948,hyperbolic,with own copies only,3,not settled,False,True,True,competition
+950,flat,with own copies only,1,settled,False,True,True,competition
+936,hyperbolic,with own copies only,1,too slow,,,,competition
+954,hyperbolic,other ray with two partners,1,not settled,False,True,True,competition
+955,flat,with own copies only,1,not settled,False,False,True,competition
+956,flat,none,1,settled,True,True,True,none
+953,hyperbolic,with own copies only,3,not settled,False,False,True,competition
+961,flat,across,0,not settled,False,False,True,competition
+959,hyperbolic,across,1,settled,False,False,True,competition
+944,hyperbolic,across,0,too slow,,,,competition
+967,flat,with own copies only,2,settled,True,False,True,competition
+972,flat,none,0,settled,False,True,True,none
+947,hyperbolic,with own copies only,3,too slow,,,,competition
+975,flat,across,0,settled,False,False,True,competition
+978,hyperbolic,across,2,not settled,False,False,True,competition
+979,flat,across,1,not settled,False,False,False,competition
+965,hyperbolic,with own copies only,1,settled,False,False,True,competition
+981,hyperbolic,other ray with two partners,2,not settled,False,True,True,competition
+963,hyperbolic,across,1,too slow,,,,competition
+980,hyperbolic,across,0,not settled,False,False,True,competition
+974,hyperbolic,across,0,too slow,,,,competition
+988,spherical,other ray with two partners,1,settled,False,False,True,competition
+985,flat,with own copies only,0,settled,False,True,True,competition
+991,flat,with own copies only,2,settled,False,False,True,competition
+992,hyperbolic,across,3,not settled,False,False,True,competition
+990,hyperbolic,other ray with two partners,1,not settled,False,True,True,competition
+996,hyperbolic,other ray with two partners,2,settled,False,True,True,competition
+994,hyperbolic,other ray with two partners,0,not settled,False,True,True,competition
+998,flat,none,1,settled,False,True,True,none
+1000,hyperbolic,other ray with two partners,2,not settled,False,True,True,competition
+1002,hyperbolic,other ray with two partners,2,settled,False,True,True,competition
+982,hyperbolic,with own copies only,2,too slow,,,,competition
+1003,hyperbolic,across,4,not settled,False,False,True,competition
+997,hyperbolic,across,2,settled,False,False,True,competition
+1005,hyperbolic,other ray with two partners,2,settled,False,True,True,competition
+1008,hyperbolic,other ray with two partners,1,settled,False,True,True,competition
+1014,flat,none,1,settled,False,True,True,none
+1011,hyperbolic,across,4,settled,False,False,True,competition
+1016,hyperbolic,with own copies only,3,not settled,False,True,True,competition
+984,hyperbolic,across,4,too slow,,,,competition
+1004,hyperbolic,with own copies only,3,not settled,True,False,True,competition
+1030,spherical,other ray with two partners,1,not settled,False,False,False,competition
+1020,hyperbolic,other ray with two partners,0,settled,False,True,True,competition
+1033,flat,across,1,not settled,True,False,True,competition
+1035,flat,with own copies only,0,settled,False,True,True,competition
+1018,hyperbolic,with own copies only,3,too slow,,,,competition
+1026,hyperbolic,across,1,too slow,,,,competition
+1032,hyperbolic,across,0,too slow,,,,competition
+1036,hyperbolic,with own copies only,0,too slow,,,,competition
+1041,flat,with own copies only,1,not settled,False,True,True,competition
+1037,hyperbolic,with own copies only,1,too slow,,,,competition
+1043,flat,with own copies only,1,settled,False,False,True,competition
+1044,flat,across,0,not settled,False,False,True,competition
+1038,hyperbolic,across,1,too slow,,,,competition
+1052,hyperbolic,other ray with two partners,2,not settled,False,True,True,competition
+1053,flat,none,0,settled,False,True,True,none
+1039,hyperbolic,with own copies only,1,too slow,,,,competition
+1061,hyperbolic,across,1,not settled,False,False,True,competition
+1045,hyperbolic,with own copies only,3,settled,False,True,True,competition
+1042,hyperbolic,with own copies only,2,too slow,,,,competition
+1064,hyperbolic,across,0,settled,False,False,False,competition
+1058,hyperbolic,across,3,too slow,,,,competition
+1063,hyperbolic,across,0,too slow,,,,competition
+1069,flat,with own copies only,1,settled,False,False,True,competition
+1070,hyperbolic,across,3,not settled,False,False,True,competition
+1071,flat,with own copies only,1,settled,False,True,True,competition
+1072,flat,with own copies only,2,not settled,False,False,True,competition
+1065,hyperbolic,across,4,too slow,,,,competition
+1075,flat,with own copies only,1,settled,False,False,True,competition
+1066,hyperbolic,across,0,too slow,,,,competition
+1067,hyperbolic,across,1,too slow,,,,competition
+1082,flat,across,0,not settled,True,False,True,competition
+1083,flat,across,1,settled,False,False,True,competition
+1081,hyperbolic,with own copies only,2,settled,False,True,True,competition
+1085,flat,across,1,not settled,False,False,False,competition
+1088,flat,with own copies only,1,not settled,False,True,True,competition
+1092,hyperbolic,other ray with two partners,1,not settled,False,True,True,competition
+1074,hyperbolic,across,0,too slow,,,,competition
+1096,flat,across,1,not settled,True,False,False,competition
+1079,hyperbolic,across,2,too slow,,,,competition
+1095,hyperbolic,across,0,not settled,False,False,True,competition
+1099,flat,across,0,settled,True,False,True,competition
+1100,hyperbolic,across,0,not settled,False,False,True,competition
+1084,hyperbolic,other ray with two partners,1,too slow,,,,competition
+1102,hyperbolic,with own copies only,3,not settled,False,False,True,competition
+1103,flat,across,1,not settled,False,False,True,competition
+1104,hyperbolic,across,2,not settled,False,False,True,competition
+1105,spherical,with own copies only,2,not settled,False,False,True,competition
+1106,flat,with own copies only,2,not settled,False,False,True,competition
+1097,hyperbolic,across,1,too slow,,,,competition
+1108,hyperbolic,with own copies only,2,settled,True,False,True,competition
+1098,hyperbolic,with own copies only,4,too slow,,,,competition
+1110,hyperbolic,with own copies only,3,not settled,False,False,True,competition
+1101,hyperbolic,across,2,too slow,,,,competition
+1113,hyperbolic,other ray with two partners,2,settled,False,True,True,competition
+1115,hyperbolic,across,2,not settled,True,False,True,competition
+1119,hyperbolic,with own copies only,3,settled,False,True,True,competition
+1120,flat,with own copies only,1,settled,False,True,True,competition
+1107,hyperbolic,across,3,too slow,,,,competition
+1124,flat,with own copies only,1,settled,False,False,True,competition
+1109,hyperbolic,with own copies only,3,too slow,,,,competition
+1128,flat,with own copies only,0,not settled,False,False,True,competition
+1117,hyperbolic,with own copies only,2,not settled,False,False,True,competition
+1126,hyperbolic,other ray with two partners,1,settled,False,True,True,competition
+1121,hyperbolic,across,2,too slow,,,,competition
+1129,hyperbolic,none,1,too slow,,,,none
+1139,hyperbolic,across,4,not settled,False,False,True,competition
+1140,flat,none,0,settled,False,True,True,none
+1141,flat,across,1,not settled,False,False,True,competition
+1142,flat,with own copies only,1,settled,False,False,True,competition
+1133,hyperbolic,across,3,too slow,,,,competition
+1134,hyperbolic,across,3,too slow,,,,competition
+1148,hyperbolic,other ray with two partners,0,settled,False,True,True,competition
+1135,hyperbolic,across,1,too slow,,,,competition
+1150,hyperbolic,across,1,not settled,False,False,True,competition
+1152,flat,across,1,settled,False,False,True,competition
+1159,flat,none,1,not settled,False,True,True,none
+1145,hyperbolic,other ray with two partners,1,too slow,,,,competition
+1164,hyperbolic,across,2,not settled,False,False,False,competition
+1146,hyperbolic,other ray with two partners,1,too slow,,,,competition
+1166,hyperbolic,with own copies only,2,not settled,False,False,True,competition
+1167,hyperbolic,other ray with two partners,2,not settled,False,True,True,competition
+1158,hyperbolic,with own copies only,2,too slow,,,,competition
+1160,hyperbolic,across,3,too slow,,,,competition
+1165,hyperbolic,across,0,settled,False,False,True,competition
+1169,hyperbolic,across,3,not settled,False,False,True,competition
+1172,spherical,with own copies only,2,not settled,False,False,True,competition
+1171,hyperbolic,across,2,not settled,False,False,False,competition
+1174,flat,across,1,settled,False,False,True,competition
+1175,flat,none,1,settled,False,True,True,none
+1176,flat,none,0,not settled,False,True,True,none
+1178,flat,across,0,not settled,False,False,True,competition
+1168,hyperbolic,across,3,too slow,,,,competition
+1181,flat,none,0,settled,False,True,True,none
+1179,hyperbolic,across,2,not settled,False,False,False,competition
+1183,flat,with own copies only,1,not settled,False,False,True,competition
+1184,hyperbolic,other ray with two partners,0,settled,True,True,True,competition
+1185,hyperbolic,across,0,not settled,False,False,True,competition
+1170,hyperbolic,with own copies only,2,too slow,,,,competition
+1187,flat,across,1,settled,False,False,True,competition
+1173,hyperbolic,across,1,too slow,,,,competition
+1182,hyperbolic,with own copies only,1,too slow,,,,competition
+1195,flat,with own copies only,1,settled,False,False,True,competition
+1197,flat,other ray with two partners,1,not settled,True,True,True,competition
+1186,hyperbolic,with own copies only,3,too slow,,,,competition
+1201,flat,with own copies only,0,settled,False,False,True,competition
+1203,flat,with own copies only,1,settled,False,False,True,competition
+1204,hyperbolic,with own copies only,2,settled,True,False,True,competition
+1206,flat,across,0,not settled,False,False,True,competition
+1207,flat,with own copies only,0,not settled,False,False,True,competition
+1191,hyperbolic,across,1,too slow,,,,competition
+1210,hyperbolic,other ray with two partners,2,settled,False,True,True,competition
+1211,flat,none,1,not settled,False,True,True,none
+1212,flat,across,0,not settled,False,False,True,competition
+1213,hyperbolic,across,1,settled,False,False,False,competition
+1193,hyperbolic,with own copies only,0,too slow,,,,competition
+1199,hyperbolic,across,1,too slow,,,,competition
+1209,hyperbolic,across,2,too slow,,,,competition
+1218,hyperbolic,across,2,not settled,False,False,True,competition
+1214,hyperbolic,with own copies only,3,too slow,,,,competition
+1217,hyperbolic,other ray with two partners,1,settled,False,True,True,competition
+1222,hyperbolic,across,1,not settled,False,False,True,competition
+1215,hyperbolic,across,1,too slow,,,,competition
+1227,hyperbolic,with own copies only,2,not settled,False,True,True,competition
+1219,hyperbolic,across,0,too slow,,,,competition
+1221,hyperbolic,with own copies only,2,too slow,,,,competition
+1232,flat,with own copies only,0,settled,False,False,True,competition
+1233,flat,none,0,settled,True,True,True,none
+1235,flat,with own copies only,1,settled,False,False,True,competition
+1228,hyperbolic,across,2,settled,False,False,True,competition
+1237,hyperbolic,with own copies only,1,settled,True,False,True,competition
+1226,hyperbolic,across,3,too slow,,,,competition
+1236,hyperbolic,across,3,not settled,False,False,True,competition
+1245,flat,across,1,not settled,False,False,True,competition
+1242,hyperbolic,with own copies only,2,not settled,False,False,True,competition
+1246,flat,with own copies only,1,not settled,False,True,True,competition
+1247,flat,with own copies only,1,settled,False,False,True,competition
+1248,hyperbolic,other ray with two partners,1,settled,False,True,True,competition
+1230,hyperbolic,across,1,too slow,,,,competition
+1251,hyperbolic,across,2,not settled,False,False,True,competition
+1255,spherical,across,1,not settled,False,False,False,competition
+1256,flat,with own copies only,1,settled,False,False,True,competition
+1239,hyperbolic,none,1,too slow,,,,none
+1258,flat,with own copies only,0,settled,False,False,True,competition
+1249,hyperbolic,none,1,too slow,,,,none
+1261,hyperbolic,with own copies only,3,not settled,False,False,True,competition
+1257,hyperbolic,with own copies only,1,settled,True,True,True,competition
+1269,hyperbolic,across,1,settled,False,False,True,competition
+1270,flat,across,0,settled,False,False,True,competition
+1253,hyperbolic,with own copies only,2,too slow,,,,competition
+1272,flat,with own copies only,1,settled,False,False,True,competition
+1260,hyperbolic,across,2,too slow,,,,competition
+1277,hyperbolic,with own copies only,3,not settled,False,True,True,competition
+1279,flat,across,1,not settled,False,False,True,competition
+1280,hyperbolic,with own copies only,3,not settled,False,False,True,competition
+1262,hyperbolic,other ray with two partners,3,too slow,,,,competition
+1283,flat,with own copies only,1,settled,False,False,True,competition
+1284,spherical,across,1,not settled,False,False,False,competition
+1288,flat,none,1,not settled,False,True,True,none
+1290,flat,with own copies only,0,settled,False,False,True,competition
+1291,spherical,other ray with two partners,0,settled,True,False,True,competition
+1292,flat,across,0,settled,False,False,False,competition
+1271,hyperbolic,across,1,too slow,,,,competition
+1294,hyperbolic,with own copies only,3,settled,False,True,True,competition
+1295,flat,none,0,settled,False,True,True,none
+1276,hyperbolic,other ray with two partners,2,too slow,,,,competition
+1300,flat,across,1,not settled,False,False,True,competition
+1301,hyperbolic,with own copies only,2,not settled,True,False,True,competition
+1282,hyperbolic,with own copies only,2,too slow,,,,competition
+1293,hyperbolic,across,1,too slow,,,,competition
+1309,flat,with own copies only,0,settled,False,True,True,competition
+1298,hyperbolic,across,2,too slow,,,,competition
+1311,flat,across,0,not settled,True,True,True,competition
+1312,flat,across,0,settled,False,False,True,competition
+1310,hyperbolic,with own copies only,2,not settled,False,False,True,competition
+1315,hyperbolic,with own copies only,2,not settled,False,False,True,competition
+1317,flat,with own copies only,1,settled,False,False,True,competition
+1322,flat,across,0,settled,False,False,True,competition
+1323,flat,with own copies only,0,not settled,False,False,True,competition
+1302,hyperbolic,across,1,too slow,,,,competition
+1326,hyperbolic,other ray with two partners,2,settled,False,True,True,competition
+1328,hyperbolic,across,0,not settled,False,False,True,competition
+1330,spherical,across,1,not settled,False,False,True,competition
+1307,hyperbolic,across,2,too slow,,,,competition
+1325,hyperbolic,with own copies only,1,settled,False,False,True,competition
+1342,flat,across,0,settled,False,False,True,competition
+1316,hyperbolic,with own copies only,2,too slow,,,,competition
+1332,hyperbolic,across,2,too slow,,,,competition
+1348,flat,with own copies only,1,not settled,False,False,True,competition
+1353,flat,with own copies only,0,settled,False,False,True,competition
+1341,hyperbolic,across,1,too slow,,,,competition
+1347,hyperbolic,with own copies only,1,settled,False,False,True,competition
+1355,hyperbolic,other ray with two partners,2,settled,False,True,True,competition
+1359,hyperbolic,across,0,settled,False,False,True,competition
+1343,hyperbolic,with own copies only,1,too slow,,,,competition
+1365,flat,with own copies only,0,not settled,False,False,True,competition
+1361,hyperbolic,across,4,not settled,False,False,True,competition
+1370,hyperbolic,with own copies only,2,not settled,False,False,True,competition
+1371,flat,with own copies only,1,not settled,False,False,True,competition
+1372,flat,none,0,settled,False,True,True,none
+1373,hyperbolic,with own copies only,2,settled,False,True,True,competition
+1369,hyperbolic,with own copies only,2,settled,False,True,True,competition
+1379,flat,with own copies only,2,not settled,False,False,True,competition
+1354,hyperbolic,with own copies only,2,too slow,,,,competition
+1382,flat,across,0,settled,False,False,True,competition
+1384,flat,with own copies only,1,not settled,False,False,True,competition
+1364,hyperbolic,with own copies only,2,too slow,,,,competition
+1386,hyperbolic,across,2,not settled,True,False,True,competition
+1391,flat,none,1,settled,False,True,True,none
+1392,spherical,none,1,not settled,False,True,True,none
+1393,hyperbolic,with own copies only,3,not settled,False,True,True,competition
+1388,hyperbolic,with own copies only,1,not settled,False,False,True,competition
+1396,flat,with own copies only,2,settled,False,False,True,competition
+1397,flat,across,1,not settled,False,False,True,competition
+1399,flat,with own copies only,1,settled,False,True,True,competition
+1400,flat,none,1,settled,False,True,True,none
+1401,hyperbolic,across,3,not settled,False,False,True,competition
+1376,hyperbolic,across,0,too slow,,,,competition
+1404,hyperbolic,across,4,settled,False,False,True,competition
+1380,hyperbolic,across,1,too slow,,,,competition
+1407,hyperbolic,with own copies only,3,not settled,False,False,True,competition
+1410,flat,with own copies only,0,settled,True,False,True,competition
+1411,flat,with own copies only,2,not settled,False,False,True,competition
+1395,hyperbolic,across,2,too slow,,,,competition
+1402,hyperbolic,across,3,too slow,,,,competition
+1406,hyperbolic,with own copies only,2,too slow,,,,competition
+1415,spherical,across,1,not settled,False,False,False,competition
+1412,hyperbolic,across,1,too slow,,,,competition
+1413,hyperbolic,with own copies only,1,too slow,,,,competition
+1418,flat,none,0,not settled,False,True,True,none
+1414,hyperbolic,with own copies only,2,too slow,,,,competition
+1419,hyperbolic,with own copies only,3,not settled,False,True,True,competition
+1416,hyperbolic,with own copies only,2,settled,False,False,True,competition
+1423,spherical,across,1,not settled,True,False,False,competition
+1424,hyperbolic,with own copies only,2,not settled,False,True,True,competition
+1427,hyperbolic,across,2,not settled,False,False,False,competition
+1417,hyperbolic,across,4,not settled,False,False,True,competition
+1430,hyperbolic,across,2,not settled,True,False,True,competition
+1434,flat,across,0,settled,False,False,True,competition
+1420,hyperbolic,with own copies only,2,not settled,False,False,False,competition
+1438,flat,across,1,settled,False,False,True,competition
+1439,flat,none,1,settled,False,True,True,none
+1440,hyperbolic,other ray with two partners,2,not settled,False,True,True,competition
+1442,flat,none,1,settled,False,True,True,none
+1444,flat,across,0,settled,False,False,True,competition
+1422,hyperbolic,with own copies only,3,settled,True,True,True,competition
+1447,hyperbolic,across,1,not settled,False,False,True,competition
+1449,flat,across,1,settled,False,False,True,competition
+1448,hyperbolic,other ray with two partners,1,not settled,True,True,True,competition
+1453,flat,across,2,settled,False,False,True,competition
+1454,hyperbolic,other ray with two partners,1,not settled,False,True,True,competition
+1456,hyperbolic,other ray with two partners,2,not settled,False,True,True,competition
+1432,hyperbolic,across,3,not settled,False,True,True,competition
+1436,hyperbolic,with own copies only,4,too slow,,,,competition
+1450,hyperbolic,none,1,too slow,,,,none
+1461,flat,across,1,settled,False,False,True,competition
+1462,hyperbolic,other ray with two partners,2,settled,False,True,True,competition
+1463,flat,none,1,not settled,False,True,True,none
+1458,hyperbolic,with own copies only,1,too slow,,,,competition
+1464,hyperbolic,other ray with two partners,2,not settled,False,True,True,competition
+1459,hyperbolic,with own copies only,4,too slow,,,,competition
+1468,flat,across,1,not settled,False,False,True,competition
+1470,hyperbolic,with own copies only,2,not settled,False,False,True,competition
+1473,flat,none,1,settled,True,True,True,none
+1474,spherical,across,1,not settled,False,False,True,competition
+1475,hyperbolic,across,0,not settled,False,False,True,competition
+1477,hyperbolic,across,2,settled,False,False,True,competition
+1480,flat,with own copies only,0,not settled,False,False,True,competition
+1481,hyperbolic,across,3,not settled,False,True,True,competition
+1465,hyperbolic,with own copies only,1,settled,False,True,True,competition
+1466,hyperbolic,with own copies only,0,settled,False,False,True,competition
+1486,flat,with own copies only,0,settled,False,True,True,competition
+1488,flat,with own copies only,0,settled,False,False,True,competition
+1490,hyperbolic,other ray with two partners,2,not settled,False,True,True,competition
+1460,hyperbolic,with own copies only,2,too slow,,,,competition
+1493,hyperbolic,with own copies only,3,settled,False,True,True,competition
+1494,spherical,across,0,not settled,False,True,True,competition
+1495,hyperbolic,across,0,settled,False,False,True,competition
+1484,hyperbolic,across,2,too slow,,,,competition
+1498,spherical,across,1,not settled,False,False,True,competition
+1485,hyperbolic,with own copies only,1,too slow,,,,competition
+1499,hyperbolic,with own copies only,2,not settled,False,False,True,competition
+1492,hyperbolic,with own copies only,0,too slow,,,,competition
+1497,hyperbolic,across,2,too slow,,,,competition

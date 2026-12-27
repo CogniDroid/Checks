@@ -1,0 +1,621 @@
+case,mode,cls,mirrors,competition,late_clash,order_same,verdict_same,comp,mirror
+2,connecting neutral,spherical,0,none,False,True,True,none,False
+5,connecting neutral,spherical,1,none,False,True,True,none,True
+7,connecting neutral,spherical,0,across,False,False,True,competition,False
+9,connecting neutral,spherical,1,none,False,True,True,none,True
+13,connecting neutral,spherical,1,none,False,True,True,none,True
+18,connecting neutral,spherical,2,with own copies only,False,True,True,competition,True
+23,connecting neutral,spherical,0,none,False,True,True,none,False
+25,connecting neutral,spherical,1,none,False,True,True,none,True
+26,connecting neutral,spherical,1,none,False,True,True,none,True
+30,connecting neutral,spherical,1,none,False,True,True,none,True
+32,connecting neutral,spherical,1,none,False,True,True,none,True
+34,connecting neutral,spherical,1,none,False,True,True,none,True
+36,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+38,connecting neutral,spherical,3,across,False,False,True,competition,True
+39,connecting neutral,spherical,3,across,False,False,True,competition,True
+40,connecting neutral,spherical,0,across,False,False,True,competition,False
+43,connecting neutral,spherical,1,none,False,True,True,none,True
+44,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+48,connecting neutral,spherical,0,none,False,True,True,none,False
+49,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+53,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+54,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+57,connecting neutral,spherical,1,other ray with two partners,False,True,True,competition,True
+60,connecting neutral,spherical,1,none,False,True,True,none,True
+61,connecting neutral,spherical,1,none,False,True,True,none,True
+62,connecting neutral,spherical,1,none,False,True,True,none,True
+66,connecting neutral,spherical,0,across,False,False,True,competition,False
+70,connecting neutral,spherical,0,none,False,True,True,none,False
+71,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+72,connecting neutral,spherical,3,across,False,False,True,competition,True
+73,connecting neutral,spherical,3,across,False,True,True,competition,True
+74,connecting neutral,spherical,1,across,False,False,True,competition,True
+75,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+80,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+82,connecting neutral,spherical,1,across,False,False,True,competition,True
+89,connecting neutral,spherical,0,none,False,True,True,none,False
+91,connecting neutral,spherical,0,none,False,True,True,none,False
+93,connecting neutral,spherical,0,none,False,True,True,none,False
+95,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+100,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+102,connecting neutral,spherical,0,across,False,False,True,competition,False
+103,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+104,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+107,connecting neutral,spherical,0,across,False,False,True,competition,False
+109,connecting neutral,spherical,0,none,False,True,True,none,False
+110,connecting neutral,spherical,1,none,False,True,True,none,True
+111,connecting neutral,spherical,1,none,False,True,True,none,True
+112,connecting neutral,spherical,1,none,False,True,True,none,True
+113,connecting neutral,spherical,1,across,False,False,True,competition,True
+114,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+115,connecting neutral,spherical,1,across,False,False,True,competition,True
+117,connecting neutral,spherical,1,none,False,True,True,none,True
+120,connecting neutral,spherical,2,with own copies only,False,True,True,competition,True
+121,connecting neutral,spherical,1,none,False,True,True,none,True
+124,connecting neutral,spherical,1,none,False,True,True,none,True
+128,connecting neutral,spherical,1,none,False,True,True,none,True
+131,connecting neutral,spherical,1,none,False,True,True,none,True
+134,connecting neutral,spherical,1,none,False,True,True,none,True
+137,connecting neutral,spherical,1,across,False,False,True,competition,True
+138,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+141,connecting neutral,spherical,1,none,False,True,True,none,True
+149,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+150,connecting neutral,spherical,0,none,False,True,True,none,False
+152,connecting neutral,spherical,2,with own copies only,False,True,True,competition,True
+153,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+154,connecting neutral,spherical,1,none,False,True,True,none,True
+156,connecting neutral,spherical,2,with own copies only,False,True,True,competition,True
+159,connecting neutral,spherical,1,across,False,False,True,competition,True
+160,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+161,connecting neutral,spherical,2,with own copies only,False,True,True,competition,True
+162,connecting neutral,spherical,0,none,False,True,True,none,False
+163,connecting neutral,spherical,1,none,False,True,True,none,True
+165,connecting neutral,spherical,0,other ray with two partners,False,True,True,competition,False
+166,connecting neutral,spherical,0,other ray with two partners,False,True,True,competition,False
+167,connecting neutral,spherical,1,across,False,False,True,competition,True
+170,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+171,connecting neutral,spherical,1,none,False,True,True,none,True
+172,connecting neutral,spherical,1,none,False,True,True,none,True
+173,connecting neutral,spherical,1,none,False,True,True,none,True
+175,connecting neutral,spherical,1,other ray with two partners,False,True,True,competition,True
+178,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+179,connecting neutral,spherical,1,across,False,False,True,competition,True
+183,connecting neutral,spherical,1,none,False,True,True,none,True
+188,connecting neutral,spherical,1,none,False,True,True,none,True
+189,connecting neutral,spherical,2,with own copies only,False,True,True,competition,True
+190,connecting neutral,spherical,0,none,False,True,True,none,False
+199,connecting neutral,spherical,1,other ray with two partners,False,True,True,competition,True
+202,connecting neutral,spherical,1,other ray with two partners,False,True,True,competition,True
+204,connecting neutral,spherical,2,with own copies only,False,True,True,competition,True
+206,connecting neutral,spherical,0,across,False,False,True,competition,False
+208,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+210,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+211,connecting neutral,spherical,1,none,False,True,True,none,True
+216,connecting neutral,spherical,0,across,False,False,True,competition,False
+225,connecting neutral,spherical,0,none,False,True,True,none,False
+226,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+231,connecting neutral,spherical,0,across,False,False,False,competition,False
+235,connecting neutral,spherical,1,across,False,False,True,competition,True
+236,connecting neutral,spherical,0,none,False,True,True,none,False
+240,connecting neutral,spherical,1,across,False,False,True,competition,True
+241,connecting neutral,spherical,1,none,False,True,True,none,True
+243,connecting neutral,spherical,2,with own copies only,False,True,True,competition,True
+250,connecting neutral,spherical,1,none,False,True,True,none,True
+254,connecting neutral,spherical,1,none,False,True,True,none,True
+255,connecting neutral,spherical,1,none,False,True,True,none,True
+259,connecting neutral,spherical,1,none,False,True,True,none,True
+260,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+264,connecting neutral,spherical,1,none,False,True,True,none,True
+265,connecting neutral,spherical,1,none,False,True,True,none,True
+268,connecting neutral,spherical,1,none,False,True,True,none,True
+269,connecting neutral,spherical,1,across,False,False,True,competition,True
+272,connecting neutral,spherical,0,other ray with two partners,False,True,True,competition,False
+274,connecting neutral,spherical,1,none,False,True,True,none,True
+276,connecting neutral,spherical,1,none,False,True,True,none,True
+281,connecting neutral,spherical,1,across,False,False,True,competition,True
+284,connecting neutral,spherical,1,none,False,True,True,none,True
+285,connecting neutral,spherical,1,none,False,True,True,none,True
+290,connecting neutral,spherical,0,across,False,False,True,competition,False
+297,connecting neutral,spherical,1,none,False,True,True,none,True
+299,connecting neutral,spherical,1,across,False,False,True,competition,True
+305,connecting neutral,spherical,0,across,False,False,True,competition,False
+306,connecting neutral,spherical,1,none,False,True,True,none,True
+307,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+308,connecting neutral,spherical,1,none,False,True,True,none,True
+316,connecting neutral,spherical,0,none,False,True,True,none,False
+319,connecting neutral,spherical,1,none,False,True,True,none,True
+320,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+321,connecting neutral,spherical,1,none,False,True,True,none,True
+322,connecting neutral,spherical,1,none,False,True,True,none,True
+325,connecting neutral,spherical,0,none,False,True,True,none,False
+326,connecting neutral,spherical,0,other ray with two partners,False,True,True,competition,False
+329,connecting neutral,spherical,0,none,False,True,True,none,False
+337,connecting neutral,spherical,1,none,False,True,True,none,True
+338,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+341,connecting neutral,spherical,1,none,False,True,True,none,True
+342,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+344,connecting neutral,spherical,0,none,False,True,True,none,False
+345,connecting neutral,spherical,3,across,False,False,True,competition,True
+346,connecting neutral,spherical,1,none,False,True,True,none,True
+347,connecting neutral,spherical,3,across,False,False,True,competition,True
+349,connecting neutral,spherical,0,none,False,True,True,none,False
+350,connecting neutral,spherical,1,none,False,True,True,none,True
+353,connecting neutral,spherical,0,none,False,True,True,none,False
+356,connecting neutral,spherical,1,none,False,True,True,none,True
+357,connecting neutral,spherical,1,none,False,True,True,none,True
+360,connecting neutral,spherical,1,none,False,True,True,none,True
+361,connecting neutral,spherical,1,none,False,True,True,none,True
+363,connecting neutral,spherical,0,across,False,False,False,competition,False
+365,connecting neutral,spherical,1,none,False,True,True,none,True
+369,connecting neutral,spherical,1,none,False,True,True,none,True
+370,connecting neutral,spherical,1,none,False,True,True,none,True
+371,connecting neutral,spherical,0,none,False,True,True,none,False
+372,connecting neutral,spherical,0,none,False,True,True,none,False
+378,connecting neutral,spherical,2,with own copies only,False,True,True,competition,True
+379,connecting neutral,spherical,1,none,False,True,True,none,True
+384,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+386,connecting neutral,spherical,1,none,False,True,True,none,True
+388,connecting neutral,spherical,1,none,False,True,True,none,True
+391,connecting neutral,spherical,0,none,False,True,True,none,False
+395,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+396,connecting neutral,spherical,2,across,False,False,True,competition,True
+397,connecting neutral,spherical,0,across,False,False,True,competition,False
+398,connecting neutral,spherical,1,across,False,False,True,competition,True
+399,connecting neutral,spherical,0,none,False,True,True,none,False
+401,connecting neutral,spherical,1,none,False,True,True,none,True
+403,connecting neutral,spherical,0,none,False,True,True,none,False
+405,connecting neutral,spherical,1,none,False,True,True,none,True
+407,connecting neutral,spherical,0,none,False,True,True,none,False
+411,connecting neutral,spherical,2,with own copies only,False,True,True,competition,True
+416,connecting neutral,spherical,1,none,False,True,True,none,True
+420,connecting neutral,spherical,1,none,False,True,True,none,True
+421,connecting neutral,spherical,2,across,False,False,True,competition,True
+422,connecting neutral,spherical,0,none,False,True,True,none,False
+427,connecting neutral,spherical,1,none,False,True,True,none,True
+428,connecting neutral,spherical,1,none,False,True,True,none,True
+429,connecting neutral,spherical,1,across,False,False,True,competition,True
+430,connecting neutral,spherical,1,none,False,True,True,none,True
+431,connecting neutral,spherical,1,none,False,True,True,none,True
+434,connecting neutral,spherical,0,none,False,True,True,none,False
+435,connecting neutral,spherical,2,across,False,False,True,competition,True
+436,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+437,connecting neutral,spherical,1,none,False,True,True,none,True
+438,connecting neutral,spherical,1,none,False,True,True,none,True
+441,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+443,connecting neutral,spherical,3,across,False,False,True,competition,True
+447,connecting neutral,spherical,1,none,False,True,True,none,True
+449,connecting neutral,spherical,1,none,False,True,True,none,True
+450,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+451,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+452,connecting neutral,spherical,0,across,False,False,True,competition,False
+455,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+457,connecting neutral,spherical,0,none,False,True,True,none,False
+459,connecting neutral,spherical,1,none,False,True,True,none,True
+468,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+471,connecting neutral,spherical,1,none,False,True,True,none,True
+472,connecting neutral,spherical,0,none,False,True,True,none,False
+474,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+476,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+478,connecting neutral,spherical,0,other ray with two partners,False,True,True,competition,False
+480,connecting neutral,spherical,1,none,False,True,True,none,True
+483,connecting neutral,spherical,0,none,False,True,True,none,False
+488,connecting neutral,spherical,3,across,False,True,True,competition,True
+491,connecting neutral,spherical,1,none,False,True,True,none,True
+493,connecting neutral,spherical,1,none,False,True,True,none,True
+495,connecting neutral,spherical,1,other ray with two partners,False,True,True,competition,True
+499,connecting neutral,spherical,1,none,False,True,True,none,True
+505,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+509,connecting neutral,spherical,1,none,False,True,True,none,True
+512,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+515,connecting neutral,spherical,0,none,False,True,True,none,False
+522,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+525,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+528,connecting neutral,spherical,1,none,False,True,True,none,True
+530,connecting neutral,spherical,1,across,False,False,True,competition,True
+533,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+534,connecting neutral,spherical,0,none,False,True,True,none,False
+535,connecting neutral,spherical,0,across,False,False,True,competition,False
+536,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+538,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+540,connecting neutral,spherical,0,across,False,False,False,competition,False
+542,connecting neutral,spherical,0,other ray with two partners,False,True,True,competition,False
+548,connecting neutral,spherical,3,across,False,False,True,competition,True
+550,connecting neutral,spherical,1,none,False,True,True,none,True
+552,connecting neutral,spherical,1,none,False,True,True,none,True
+555,connecting neutral,spherical,3,across,False,False,True,competition,True
+557,connecting neutral,spherical,1,none,False,True,True,none,True
+558,connecting neutral,spherical,1,none,False,True,True,none,True
+559,connecting neutral,spherical,1,none,False,True,True,none,True
+560,connecting neutral,spherical,0,other ray with two partners,False,True,True,competition,False
+561,connecting neutral,spherical,0,none,False,True,True,none,False
+562,connecting neutral,spherical,1,none,False,True,True,none,True
+565,connecting neutral,spherical,0,across,False,False,True,competition,False
+566,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+568,connecting neutral,spherical,1,none,False,True,True,none,True
+574,connecting neutral,spherical,0,across,False,False,True,competition,False
+576,connecting neutral,spherical,1,none,False,True,True,none,True
+578,connecting neutral,spherical,1,none,False,True,True,none,True
+584,connecting neutral,spherical,0,across,False,False,True,competition,False
+595,connecting neutral,spherical,0,none,False,True,True,none,False
+597,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+600,connecting neutral,spherical,1,across,False,False,True,competition,True
+602,connecting neutral,spherical,1,none,False,True,True,none,True
+605,connecting neutral,spherical,1,none,False,True,True,none,True
+606,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+608,connecting neutral,spherical,1,across,False,False,False,competition,True
+611,connecting neutral,spherical,0,other ray with two partners,False,True,True,competition,False
+612,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+619,connecting neutral,spherical,1,none,False,True,True,none,True
+623,connecting neutral,spherical,0,none,False,True,True,none,False
+626,connecting neutral,spherical,1,none,False,True,True,none,True
+631,connecting neutral,spherical,0,none,False,True,True,none,False
+634,connecting neutral,spherical,0,none,False,True,True,none,False
+636,connecting neutral,spherical,0,none,False,True,True,none,False
+638,connecting neutral,spherical,2,with own copies only,False,True,True,competition,True
+639,connecting neutral,spherical,0,none,False,True,True,none,False
+640,connecting neutral,spherical,0,none,False,True,True,none,False
+641,connecting neutral,spherical,0,none,False,True,True,none,False
+647,connecting neutral,spherical,1,across,False,False,False,competition,True
+648,connecting neutral,spherical,0,none,False,True,True,none,False
+652,connecting neutral,spherical,3,across,False,False,True,competition,True
+653,connecting neutral,spherical,0,none,False,True,True,none,False
+654,connecting neutral,spherical,0,across,False,False,True,competition,False
+656,connecting neutral,spherical,0,none,False,True,True,none,False
+657,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+664,connecting neutral,spherical,0,other ray with two partners,False,True,True,competition,False
+665,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+666,connecting neutral,spherical,1,other ray with two partners,False,True,True,competition,True
+667,connecting neutral,spherical,1,none,False,True,True,none,True
+668,connecting neutral,spherical,1,none,False,True,True,none,True
+669,connecting neutral,spherical,0,none,False,True,True,none,False
+670,connecting neutral,spherical,1,none,False,True,True,none,True
+672,connecting neutral,spherical,1,across,False,False,False,competition,True
+673,connecting neutral,spherical,0,none,False,True,True,none,False
+675,connecting neutral,spherical,0,none,False,True,True,none,False
+678,connecting neutral,spherical,1,none,False,True,True,none,True
+679,connecting neutral,spherical,0,none,False,True,True,none,False
+681,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+690,connecting neutral,spherical,1,none,False,True,True,none,True
+691,connecting neutral,spherical,1,across,False,False,True,competition,True
+692,connecting neutral,spherical,0,other ray with two partners,False,True,True,competition,False
+693,connecting neutral,spherical,3,across,False,False,True,competition,True
+698,connecting neutral,spherical,1,none,False,True,True,none,True
+708,connecting neutral,spherical,0,across,False,False,True,competition,False
+709,connecting neutral,spherical,1,none,False,True,True,none,True
+711,connecting neutral,spherical,1,none,False,True,True,none,True
+713,connecting neutral,spherical,0,none,False,True,True,none,False
+714,connecting neutral,spherical,1,none,False,True,True,none,True
+716,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+718,connecting neutral,spherical,1,none,False,True,True,none,True
+719,connecting neutral,spherical,1,none,False,True,True,none,True
+722,connecting neutral,spherical,1,none,False,True,True,none,True
+723,connecting neutral,spherical,0,none,False,True,True,none,False
+725,connecting neutral,spherical,0,across,False,False,True,competition,False
+727,connecting neutral,spherical,1,none,False,True,True,none,True
+731,connecting neutral,spherical,2,with own copies only,False,True,True,competition,True
+732,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+734,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+737,connecting neutral,spherical,1,none,False,True,True,none,True
+740,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+744,connecting neutral,spherical,1,none,False,True,True,none,True
+745,connecting neutral,spherical,1,none,False,True,True,none,True
+747,connecting neutral,spherical,0,none,False,True,True,none,False
+749,connecting neutral,spherical,0,across,False,False,True,competition,False
+753,connecting neutral,spherical,1,none,False,True,True,none,True
+756,connecting neutral,spherical,1,none,False,True,True,none,True
+758,connecting neutral,spherical,1,none,False,True,True,none,True
+759,connecting neutral,spherical,1,across,True,False,False,competition,True
+760,connecting neutral,spherical,1,across,False,False,False,competition,True
+762,connecting neutral,spherical,0,none,False,True,True,none,False
+764,connecting neutral,spherical,2,with own copies only,False,True,True,competition,True
+767,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+769,connecting neutral,spherical,0,none,False,True,True,none,False
+773,connecting neutral,spherical,1,across,False,False,False,competition,True
+780,connecting neutral,spherical,0,none,False,True,True,none,False
+782,connecting neutral,spherical,1,none,False,True,True,none,True
+784,connecting neutral,spherical,0,none,False,True,True,none,False
+787,connecting neutral,spherical,1,none,False,True,True,none,True
+797,connecting neutral,spherical,1,none,False,True,True,none,True
+802,connecting neutral,spherical,1,none,False,True,True,none,True
+805,connecting neutral,spherical,1,none,False,True,True,none,True
+808,connecting neutral,spherical,0,none,False,True,True,none,False
+810,connecting neutral,spherical,3,across,False,False,True,competition,True
+811,connecting neutral,spherical,1,none,False,True,True,none,True
+812,connecting neutral,spherical,1,none,False,True,True,none,True
+813,connecting neutral,spherical,0,across,False,False,False,competition,False
+814,connecting neutral,spherical,0,none,False,True,True,none,False
+815,connecting neutral,spherical,0,other ray with two partners,False,True,True,competition,False
+816,connecting neutral,spherical,0,across,False,False,True,competition,False
+818,connecting neutral,spherical,0,none,False,True,True,none,False
+819,connecting neutral,spherical,2,with own copies only,False,True,True,competition,True
+824,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+826,connecting neutral,spherical,1,across,False,False,True,competition,True
+827,connecting neutral,spherical,1,across,False,False,True,competition,True
+829,connecting neutral,spherical,1,across,False,False,False,competition,True
+833,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+835,connecting neutral,spherical,1,none,False,True,True,none,True
+837,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+839,connecting neutral,spherical,1,none,False,True,True,none,True
+843,connecting neutral,spherical,1,none,False,True,True,none,True
+844,connecting neutral,spherical,1,none,False,True,True,none,True
+845,connecting neutral,spherical,0,none,False,True,True,none,False
+850,connecting neutral,spherical,0,none,False,True,True,none,False
+851,connecting neutral,spherical,1,none,False,True,True,none,True
+852,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+854,connecting neutral,spherical,1,none,False,True,True,none,True
+855,connecting neutral,spherical,1,none,False,True,True,none,True
+858,connecting neutral,spherical,0,across,False,False,False,competition,False
+859,connecting neutral,spherical,0,none,False,True,True,none,False
+861,connecting neutral,spherical,1,none,False,True,True,none,True
+865,connecting neutral,spherical,1,across,False,False,True,competition,True
+867,connecting neutral,spherical,0,across,False,False,True,competition,False
+868,connecting neutral,spherical,1,none,False,True,True,none,True
+869,connecting neutral,spherical,2,across,False,False,False,competition,True
+871,connecting neutral,spherical,1,none,False,True,True,none,True
+874,connecting neutral,spherical,1,other ray with two partners,False,True,True,competition,True
+877,connecting neutral,spherical,1,none,False,True,True,none,True
+880,connecting neutral,spherical,1,none,False,True,True,none,True
+885,connecting neutral,spherical,1,across,False,False,True,competition,True
+887,connecting neutral,spherical,1,none,False,True,True,none,True
+889,connecting neutral,spherical,0,none,False,True,True,none,False
+893,connecting neutral,spherical,0,none,False,True,True,none,False
+894,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+895,connecting neutral,spherical,1,none,False,True,True,none,True
+897,connecting neutral,spherical,0,none,False,True,True,none,False
+900,connecting neutral,spherical,0,none,False,True,True,none,False
+901,connecting neutral,spherical,1,none,False,True,True,none,True
+902,connecting neutral,spherical,1,none,False,True,True,none,True
+903,connecting neutral,spherical,0,across,False,False,True,competition,False
+906,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+908,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+909,connecting neutral,spherical,1,none,False,True,True,none,True
+910,connecting neutral,spherical,1,none,False,True,True,none,True
+912,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+915,connecting neutral,spherical,1,none,False,True,True,none,True
+916,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+917,connecting neutral,spherical,1,none,False,True,True,none,True
+920,connecting neutral,spherical,1,none,False,True,True,none,True
+926,connecting neutral,spherical,1,none,False,True,True,none,True
+927,connecting neutral,spherical,1,none,False,True,True,none,True
+930,connecting neutral,spherical,1,none,False,True,True,none,True
+931,connecting neutral,spherical,2,across,False,False,True,competition,True
+932,connecting neutral,spherical,0,across,False,False,True,competition,False
+933,connecting neutral,spherical,0,none,False,True,True,none,False
+938,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+939,connecting neutral,spherical,2,with own copies only,False,True,True,competition,True
+940,connecting neutral,spherical,2,across,False,False,True,competition,True
+941,connecting neutral,spherical,1,none,False,True,True,none,True
+946,connecting neutral,spherical,1,none,False,True,True,none,True
+949,connecting neutral,spherical,2,with own copies only,False,True,True,competition,True
+951,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+952,connecting neutral,spherical,1,none,False,True,True,none,True
+957,connecting neutral,spherical,1,across,False,False,True,competition,True
+958,connecting neutral,spherical,1,across,False,False,True,competition,True
+960,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+962,connecting neutral,spherical,1,none,False,True,True,none,True
+964,connecting neutral,spherical,1,none,False,True,True,none,True
+966,connecting neutral,spherical,0,none,False,True,True,none,False
+968,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+969,connecting neutral,spherical,1,none,False,True,True,none,True
+970,connecting neutral,spherical,0,across,False,False,False,competition,False
+971,connecting neutral,spherical,1,across,False,False,True,competition,True
+973,connecting neutral,spherical,3,across,False,False,True,competition,True
+976,connecting neutral,spherical,1,none,False,True,True,none,True
+977,connecting neutral,spherical,1,none,False,True,True,none,True
+983,connecting neutral,spherical,1,none,False,True,True,none,True
+986,connecting neutral,spherical,1,none,False,True,True,none,True
+987,connecting neutral,spherical,0,none,False,True,True,none,False
+989,connecting neutral,spherical,1,none,False,True,True,none,True
+993,connecting neutral,spherical,0,other ray with two partners,False,True,True,competition,False
+995,connecting neutral,spherical,0,across,False,False,True,competition,False
+999,connecting neutral,spherical,1,none,False,True,True,none,True
+1001,connecting neutral,spherical,0,none,False,True,True,none,False
+1006,connecting neutral,spherical,3,across,False,False,True,competition,True
+1007,connecting neutral,spherical,0,other ray with two partners,False,True,True,competition,False
+1009,connecting neutral,spherical,0,none,False,True,True,none,False
+1010,connecting neutral,spherical,1,none,False,True,True,none,True
+1012,connecting neutral,spherical,1,across,False,False,True,competition,True
+1013,connecting neutral,spherical,1,none,False,True,True,none,True
+1015,connecting neutral,spherical,1,none,False,True,True,none,True
+1017,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+1019,connecting neutral,spherical,1,none,False,True,True,none,True
+1021,connecting neutral,spherical,1,none,False,True,True,none,True
+1022,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+1023,connecting neutral,spherical,1,none,False,True,True,none,True
+1024,connecting neutral,spherical,0,none,False,True,True,none,False
+1025,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+1027,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+1028,connecting neutral,spherical,1,none,False,True,True,none,True
+1029,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+1031,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+1034,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+1040,connecting neutral,spherical,1,none,False,True,True,none,True
+1046,connecting neutral,spherical,0,none,False,True,True,none,False
+1047,connecting neutral,spherical,1,none,False,True,True,none,True
+1048,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+1049,connecting neutral,spherical,1,none,False,True,True,none,True
+1050,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+1051,connecting neutral,spherical,0,none,False,True,True,none,False
+1054,connecting neutral,spherical,0,none,False,True,True,none,False
+1055,connecting neutral,spherical,1,none,False,True,True,none,True
+1056,connecting neutral,spherical,1,across,False,False,True,competition,True
+1057,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+1059,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+1060,connecting neutral,spherical,1,none,False,True,True,none,True
+1062,connecting neutral,spherical,2,with own copies only,False,True,True,competition,True
+1068,connecting neutral,spherical,1,none,False,True,True,none,True
+1073,connecting neutral,spherical,0,none,False,True,True,none,False
+1076,connecting neutral,spherical,0,none,False,True,True,none,False
+1077,connecting neutral,spherical,0,none,False,True,True,none,False
+1078,connecting neutral,spherical,1,none,False,True,True,none,True
+1080,connecting neutral,spherical,0,none,False,True,True,none,False
+1086,connecting neutral,spherical,1,none,False,True,True,none,True
+1087,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+1089,connecting neutral,spherical,1,none,False,True,True,none,True
+1090,connecting neutral,spherical,0,none,False,True,True,none,False
+1091,connecting neutral,spherical,1,none,False,True,True,none,True
+1093,connecting neutral,spherical,0,across,False,False,True,competition,False
+1094,connecting neutral,spherical,1,none,False,True,True,none,True
+1111,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+1112,connecting neutral,spherical,1,none,False,True,True,none,True
+1114,connecting neutral,spherical,1,none,False,True,True,none,True
+1116,connecting neutral,spherical,2,with own copies only,False,True,True,competition,True
+1118,connecting neutral,spherical,0,none,False,True,True,none,False
+1122,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+1123,connecting neutral,spherical,1,none,False,True,True,none,True
+1125,connecting neutral,spherical,1,across,False,False,True,competition,True
+1127,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+1130,connecting neutral,spherical,1,none,False,True,True,none,True
+1131,connecting neutral,spherical,0,none,False,True,True,none,False
+1132,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+1136,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+1137,connecting neutral,spherical,1,none,False,True,True,none,True
+1138,connecting neutral,spherical,0,none,False,True,True,none,False
+1143,connecting neutral,spherical,1,none,False,True,True,none,True
+1144,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+1147,connecting neutral,spherical,1,none,False,True,True,none,True
+1149,connecting neutral,spherical,1,none,False,True,True,none,True
+1151,connecting neutral,spherical,1,none,False,True,True,none,True
+1153,connecting neutral,spherical,0,across,False,False,True,competition,False
+1154,connecting neutral,spherical,0,none,False,True,True,none,False
+1155,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+1156,connecting neutral,spherical,0,other ray with two partners,False,True,True,competition,False
+1157,connecting neutral,spherical,1,none,False,True,True,none,True
+1161,connecting neutral,spherical,1,none,False,True,True,none,True
+1162,connecting neutral,spherical,0,none,False,True,True,none,False
+1163,connecting neutral,spherical,1,none,False,True,True,none,True
+1177,connecting neutral,spherical,1,none,False,True,True,none,True
+1180,connecting neutral,spherical,0,none,False,True,True,none,False
+1188,connecting neutral,spherical,0,none,False,True,True,none,False
+1189,connecting neutral,spherical,1,other ray with two partners,False,True,True,competition,True
+1190,connecting neutral,spherical,1,none,False,True,True,none,True
+1192,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+1194,connecting neutral,spherical,0,none,False,True,True,none,False
+1196,connecting neutral,spherical,1,none,False,True,True,none,True
+1198,connecting neutral,spherical,0,across,False,False,True,competition,False
+1200,connecting neutral,spherical,1,none,False,True,True,none,True
+1202,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+1205,connecting neutral,spherical,0,across,False,False,True,competition,False
+1208,connecting neutral,spherical,1,none,False,True,True,none,True
+1216,connecting neutral,spherical,1,across,False,False,True,competition,True
+1220,connecting neutral,spherical,0,none,False,True,True,none,False
+1223,connecting neutral,spherical,1,across,False,False,True,competition,True
+1224,connecting neutral,spherical,0,none,False,True,True,none,False
+1225,connecting neutral,spherical,0,none,False,True,True,none,False
+1229,connecting neutral,spherical,0,across,False,False,True,competition,False
+1231,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+1234,connecting neutral,spherical,0,none,False,True,True,none,False
+1238,connecting neutral,spherical,0,none,False,True,True,none,False
+1240,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+1241,connecting neutral,spherical,2,with own copies only,False,True,True,competition,True
+1243,connecting neutral,spherical,0,other ray with two partners,False,True,True,competition,False
+1244,connecting neutral,spherical,1,none,False,True,True,none,True
+1250,connecting neutral,spherical,0,none,False,True,True,none,False
+1252,connecting neutral,spherical,1,none,False,True,True,none,True
+1254,connecting neutral,spherical,0,other ray with two partners,False,True,True,competition,False
+1259,connecting neutral,spherical,1,none,False,True,True,none,True
+1263,connecting neutral,spherical,0,none,False,True,True,none,False
+1264,connecting neutral,spherical,1,across,False,False,True,competition,True
+1265,connecting neutral,spherical,1,none,False,True,True,none,True
+1266,connecting neutral,spherical,0,none,False,True,True,none,False
+1267,connecting neutral,spherical,1,none,False,True,True,none,True
+1268,connecting neutral,spherical,0,none,False,True,True,none,False
+1273,connecting neutral,spherical,1,none,False,True,True,none,True
+1274,connecting neutral,spherical,0,none,False,True,True,none,False
+1275,connecting neutral,spherical,1,across,False,False,True,competition,True
+1278,connecting neutral,spherical,1,none,False,True,True,none,True
+1281,connecting neutral,spherical,0,none,False,True,True,none,False
+1285,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+1286,connecting neutral,spherical,1,none,False,True,True,none,True
+1287,connecting neutral,spherical,0,none,False,True,True,none,False
+1289,connecting neutral,spherical,1,none,False,True,True,none,True
+1296,connecting neutral,spherical,1,none,False,True,True,none,True
+1297,connecting neutral,spherical,0,none,False,True,True,none,False
+1299,connecting neutral,spherical,2,with own copies only,False,True,True,competition,True
+1303,connecting neutral,spherical,1,none,False,True,True,none,True
+1304,connecting neutral,spherical,1,none,False,True,True,none,True
+1305,connecting neutral,spherical,2,with own copies only,False,True,True,competition,True
+1306,connecting neutral,spherical,1,none,False,True,True,none,True
+1308,connecting neutral,spherical,1,none,False,True,True,none,True
+1313,connecting neutral,spherical,0,across,False,False,True,competition,False
+1314,connecting neutral,spherical,1,across,False,False,True,competition,True
+1318,connecting neutral,spherical,1,none,False,True,True,none,True
+1319,connecting neutral,spherical,0,across,False,False,True,competition,False
+1320,connecting neutral,spherical,1,across,False,False,True,competition,True
+1321,connecting neutral,spherical,1,none,False,True,True,none,True
+1324,connecting neutral,spherical,2,with own copies only,False,True,True,competition,True
+1327,connecting neutral,spherical,0,none,False,True,True,none,False
+1329,connecting neutral,spherical,1,none,False,True,True,none,True
+1331,connecting neutral,spherical,0,none,False,True,True,none,False
+1333,connecting neutral,spherical,1,none,False,True,True,none,True
+1334,connecting neutral,spherical,3,across,False,False,True,competition,True
+1335,connecting neutral,spherical,1,none,False,True,True,none,True
+1336,connecting neutral,spherical,0,none,False,True,True,none,False
+1337,connecting neutral,spherical,3,across,False,True,True,competition,True
+1338,connecting neutral,spherical,0,other ray with two partners,False,True,True,competition,False
+1339,connecting neutral,spherical,1,none,False,True,True,none,True
+1340,connecting neutral,spherical,1,none,False,True,True,none,True
+1344,connecting neutral,spherical,1,none,False,True,True,none,True
+1345,connecting neutral,spherical,0,none,False,True,True,none,False
+1346,connecting neutral,spherical,0,none,False,True,True,none,False
+1349,connecting neutral,spherical,0,none,False,True,True,none,False
+1350,connecting neutral,spherical,1,none,False,True,True,none,True
+1351,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+1352,connecting neutral,spherical,1,none,False,True,True,none,True
+1356,connecting neutral,spherical,0,none,False,True,True,none,False
+1357,connecting neutral,spherical,1,none,False,True,True,none,True
+1358,connecting neutral,spherical,1,none,False,True,True,none,True
+1360,connecting neutral,spherical,0,none,False,True,True,none,False
+1362,connecting neutral,spherical,1,across,False,False,False,competition,True
+1363,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+1366,connecting neutral,spherical,1,across,False,False,True,competition,True
+1367,connecting neutral,spherical,0,across,False,False,True,competition,False
+1368,connecting neutral,spherical,0,across,False,False,True,competition,False
+1374,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+1375,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+1377,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+1378,connecting neutral,spherical,0,other ray with two partners,False,True,True,competition,False
+1381,connecting neutral,spherical,1,other ray with two partners,False,True,True,competition,True
+1383,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+1385,connecting neutral,spherical,1,none,False,True,True,none,True
+1387,connecting neutral,spherical,0,none,False,True,True,none,False
+1389,connecting neutral,spherical,1,none,False,True,True,none,True
+1390,connecting neutral,spherical,1,none,False,True,True,none,True
+1394,connecting neutral,spherical,1,none,False,True,True,none,True
+1398,connecting neutral,spherical,0,none,False,True,True,none,False
+1403,connecting neutral,spherical,0,none,False,True,True,none,False
+1405,connecting neutral,spherical,1,none,False,True,True,none,True
+1408,connecting neutral,spherical,1,none,False,True,True,none,True
+1409,connecting neutral,spherical,1,none,False,True,True,none,True
+1421,connecting neutral,spherical,0,other ray with two partners,False,True,True,competition,False
+1425,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+1426,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+1428,connecting neutral,spherical,0,none,False,True,True,none,False
+1429,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+1431,connecting neutral,spherical,0,none,False,True,True,none,False
+1433,connecting neutral,spherical,1,none,False,True,True,none,True
+1435,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+1437,connecting neutral,spherical,3,across,False,False,True,competition,True
+1441,connecting neutral,spherical,1,across,False,False,True,competition,True
+1443,connecting neutral,spherical,1,none,False,True,True,none,True
+1445,connecting neutral,spherical,0,none,False,True,True,none,False
+1446,connecting neutral,spherical,1,none,False,True,True,none,True
+1451,connecting neutral,spherical,1,other ray with two partners,False,True,True,competition,True
+1452,connecting neutral,spherical,1,none,False,True,True,none,True
+1455,connecting neutral,spherical,1,none,False,True,True,none,True
+1457,connecting neutral,spherical,3,across,False,False,True,competition,True
+1467,connecting neutral,spherical,1,none,False,True,True,none,True
+1469,connecting neutral,spherical,1,none,False,True,True,none,True
+1471,connecting neutral,spherical,1,none,False,True,True,none,True
+1472,connecting neutral,spherical,1,across,False,False,True,competition,True
+1476,connecting neutral,spherical,3,across,False,False,True,competition,True
+1478,connecting neutral,spherical,2,across,False,False,True,competition,True
+1479,connecting neutral,spherical,2,with own copies only,False,False,True,competition,True
+1482,connecting neutral,spherical,1,none,False,True,True,none,True
+1483,connecting neutral,spherical,0,none,False,True,True,none,False
+1487,connecting neutral,spherical,1,none,False,True,True,none,True
+1489,connecting neutral,spherical,3,across,False,False,True,competition,True
+1491,connecting neutral,spherical,1,none,False,True,True,none,True
+1496,connecting neutral,spherical,0,across,False,False,True,competition,False
+1500,connecting neutral,spherical,0,across,False,False,True,competition,False

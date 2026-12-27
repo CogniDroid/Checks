@@ -1,0 +1,1501 @@
+case,mode,cls,copies,rho,competition,status,late_clash,order_same,verdict_same
+1,inert,spherical,False,0.0,none,finite,False,True,True
+2,inert,spherical,False,0.0,none,finite,False,True,True
+3,inert,spherical,False,0.0,other ray with two partners,finite,False,True,True
+4,inert,flat,True,1.0,other ray with two partners,settled,False,True,True
+5,inert,spherical,False,0.0,none,finite,False,True,True
+6,inert,spherical,False,0.0,across,finite,False,False,True
+7,inert,spherical,False,0.0,across,finite,False,False,True
+8,inert,flat,True,1.0,with own copies only,not settled,False,True,True
+9,inert,spherical,False,0.0,none,finite,False,True,True
+10,inert,flat,True,1.0,with own copies only,settled,True,True,True
+11,inert,flat,True,1.0,across,settled,False,False,True
+12,inert,hyperbolic,True,3.6091,across,too slow,,,
+13,inert,spherical,False,0.0,none,finite,False,True,True
+14,inert,flat,True,1.0,none,not settled,False,True,True
+15,inert,flat,True,1.0,across,settled,False,False,True
+16,inert,hyperbolic,True,2.0,with own copies only,settled,True,False,True
+17,inert,spherical,False,0.0,none,finite,False,True,True
+18,inert,spherical,False,0.0,none,finite,False,True,True
+19,inert,flat,True,1.0,with own copies only,not settled,False,False,True
+20,inert,flat,True,1.0,with own copies only,settled,False,False,True
+21,inert,hyperbolic,True,2.0,across,not settled,False,False,False
+22,inert,spherical,False,0.0,across,finite,False,False,True
+23,inert,spherical,False,0.0,none,finite,False,True,True
+24,inert,spherical,False,0.0,none,finite,False,True,True
+25,inert,spherical,False,0.0,none,finite,False,True,True
+26,inert,spherical,False,0.0,none,finite,False,True,True
+27,inert,spherical,False,0.0,other ray with two partners,finite,False,True,True
+28,inert,hyperbolic,True,3.0,with own copies only,too slow,,,
+29,inert,spherical,True,0.0,other ray with two partners,finite,False,True,True
+30,inert,spherical,False,0.0,none,finite,False,True,True
+31,inert,spherical,False,0.0,none,finite,False,True,True
+32,inert,spherical,False,0.0,none,finite,False,True,True
+33,inert,flat,True,1.0,with own copies only,not settled,False,False,True
+34,inert,spherical,False,0.0,none,finite,False,True,True
+35,inert,spherical,False,0.0,none,finite,False,True,True
+36,inert,spherical,False,0.0,none,finite,False,True,True
+37,inert,flat,True,1.0,across,settled,False,False,False
+38,inert,spherical,False,0.0,none,finite,False,True,True
+39,inert,spherical,False,0.0,none,finite,False,True,True
+40,inert,spherical,False,0.0,across,finite,False,False,True
+41,inert,flat,True,1.0,with own copies only,settled,False,False,True
+42,inert,hyperbolic,True,2.0,with own copies only,settled,False,False,True
+43,inert,spherical,False,0.0,none,finite,False,True,True
+44,inert,spherical,False,0.0,none,finite,False,True,True
+45,inert,flat,True,1.0,across,not settled,False,False,True
+46,inert,flat,True,1.0,with own copies only,not settled,False,False,True
+47,inert,flat,True,1.0,across,not settled,False,False,True
+48,inert,spherical,False,0.0,none,finite,False,True,True
+49,inert,spherical,False,0.0,none,finite,False,True,True
+50,inert,spherical,True,0.0,across,finite,False,False,True
+51,inert,spherical,False,0.0,other ray with two partners,finite,True,False,True
+52,inert,spherical,False,0.0,none,finite,False,True,True
+53,inert,spherical,False,0.0,none,finite,False,True,True
+54,inert,spherical,False,0.0,none,finite,False,True,True
+55,inert,hyperbolic,True,2.0,across,settled,False,False,True
+56,inert,flat,True,1.0,across,not settled,False,False,False
+57,inert,spherical,False,0.0,other ray with two partners,finite,False,True,True
+58,inert,flat,True,1.0,other ray with two partners,not settled,False,True,True
+59,inert,flat,True,1.0,with own copies only,not settled,False,False,True
+60,inert,spherical,False,0.0,none,finite,False,True,True
+61,inert,spherical,False,0.0,none,finite,False,True,True
+62,inert,spherical,False,0.0,none,finite,False,True,True
+63,inert,spherical,False,0.0,none,finite,False,True,True
+64,inert,spherical,False,0.0,none,finite,False,True,True
+65,inert,flat,True,1.0,with own copies only,not settled,False,True,True
+66,inert,spherical,False,0.0,across,finite,False,False,True
+67,inert,spherical,False,0.0,none,finite,False,True,True
+68,inert,flat,True,1.0,with own copies only,not settled,False,False,True
+69,inert,spherical,False,0.0,none,finite,False,True,True
+70,inert,spherical,False,0.0,none,finite,False,True,True
+71,inert,spherical,False,0.0,none,finite,False,True,True
+72,inert,spherical,False,0.0,none,finite,False,True,True
+73,inert,spherical,False,0.0,none,finite,False,True,True
+74,inert,spherical,False,0.0,across,finite,False,False,True
+75,inert,spherical,False,0.0,none,finite,False,True,True
+76,inert,flat,True,1.0,with own copies only,not settled,False,False,True
+77,inert,flat,True,1.0,across,settled,True,False,True
+78,inert,hyperbolic,True,2.0,across,settled,False,False,True
+79,inert,spherical,False,0.0,none,finite,False,True,True
+80,inert,spherical,False,0.0,none,finite,False,True,True
+81,inert,spherical,False,0.0,none,finite,False,True,True
+82,inert,spherical,False,0.0,across,finite,False,False,True
+83,inert,flat,True,1.0,with own copies only,settled,True,True,True
+84,inert,spherical,True,0.0,across,finite,False,False,True
+85,inert,spherical,False,0.0,none,finite,False,True,True
+86,inert,hyperbolic,True,2.0,with own copies only,settled,False,False,True
+87,inert,hyperbolic,True,1.618,across,too slow,,,
+88,inert,flat,True,1.0,none,settled,False,True,True
+89,inert,spherical,False,0.0,none,finite,False,True,True
+90,inert,flat,True,1.0,none,settled,False,True,True
+91,inert,spherical,False,0.0,none,finite,False,True,True
+92,inert,spherical,False,0.0,other ray with two partners,finite,False,True,True
+93,inert,spherical,False,0.0,none,finite,False,True,True
+94,inert,flat,True,1.0,none,not settled,False,True,True
+95,inert,spherical,False,0.0,none,finite,False,True,True
+96,inert,flat,True,1.0,with own copies only,not settled,False,False,True
+97,inert,flat,True,1.0,with own copies only,settled,False,False,True
+98,inert,flat,True,1.0,none,not settled,False,True,True
+99,inert,flat,True,1.0,none,not settled,False,True,True
+100,inert,spherical,False,0.0,none,finite,False,True,True
+101,inert,flat,True,1.0,across,settled,False,False,True
+102,inert,spherical,False,0.0,across,finite,False,False,True
+103,inert,spherical,False,0.0,none,finite,False,True,True
+104,inert,spherical,False,0.0,none,finite,False,True,True
+105,inert,spherical,False,0.0,across,finite,False,False,True
+106,inert,spherical,False,0.0,none,finite,False,True,True
+107,inert,spherical,False,0.0,across,finite,False,False,True
+108,inert,flat,True,1.0,across,not settled,False,False,False
+109,inert,spherical,False,0.0,none,finite,False,True,True
+110,inert,spherical,False,0.0,none,finite,False,True,True
+111,inert,spherical,False,0.0,none,finite,False,True,True
+112,inert,spherical,False,0.0,none,finite,False,True,True
+113,inert,spherical,False,0.0,across,finite,False,False,True
+114,inert,spherical,False,0.0,none,finite,False,True,True
+115,inert,spherical,False,0.0,across,finite,False,False,True
+116,inert,flat,True,1.0,with own copies only,settled,True,True,True
+117,inert,spherical,False,0.0,none,finite,False,True,True
+118,inert,flat,True,1.0,with own copies only,settled,False,False,True
+119,inert,spherical,False,0.0,other ray with two partners,finite,False,True,True
+120,inert,spherical,False,0.0,none,finite,False,True,True
+121,inert,spherical,False,0.0,none,finite,False,True,True
+122,inert,flat,True,1.0,across,settled,False,False,True
+123,inert,spherical,False,0.0,none,finite,False,True,True
+124,inert,spherical,False,0.0,none,finite,False,True,True
+125,inert,spherical,False,0.0,other ray with two partners,finite,False,True,True
+126,inert,hyperbolic,True,1.618,with own copies only,not settled,False,False,False
+127,inert,spherical,True,0.0,across,finite,False,False,False
+128,inert,spherical,False,0.0,none,finite,False,True,True
+129,inert,spherical,True,0.0,other ray with two partners,finite,False,True,True
+130,inert,hyperbolic,True,2.0,with own copies only,not settled,False,True,True
+131,inert,spherical,False,0.0,none,finite,False,True,True
+132,inert,flat,True,1.0,across,settled,True,False,True
+133,inert,flat,True,1.0,none,settled,False,True,True
+134,inert,spherical,False,0.0,none,finite,False,True,True
+135,inert,flat,True,1.0,with own copies only,settled,False,False,True
+136,inert,hyperbolic,True,2.0,with own copies only,too slow,,,
+137,inert,spherical,False,0.0,across,finite,False,False,True
+138,inert,spherical,False,0.0,none,finite,False,True,True
+139,inert,hyperbolic,True,2.0,across,settled,False,False,True
+140,inert,flat,True,1.0,with own copies only,settled,False,False,True
+141,inert,spherical,False,0.0,none,finite,False,True,True
+142,inert,hyperbolic,True,1.618,across,not settled,False,False,True
+143,inert,flat,True,1.0,across,settled,True,False,True
+144,inert,flat,True,1.0,across,settled,False,False,True
+145,inert,spherical,True,0.0,other ray with two partners,finite,True,False,True
+146,inert,flat,True,1.0,across,not settled,False,False,True
+147,inert,flat,True,1.0,with own copies only,not settled,False,False,True
+148,inert,flat,True,1.0,across,not settled,False,False,True
+149,inert,spherical,False,0.0,none,finite,False,True,True
+150,inert,spherical,False,0.0,none,finite,False,True,True
+151,inert,spherical,False,0.0,none,finite,False,True,True
+152,inert,spherical,False,0.0,none,finite,False,True,True
+153,inert,spherical,False,0.0,none,finite,False,True,True
+154,inert,spherical,False,0.0,none,finite,False,True,True
+155,inert,flat,True,1.0,with own copies only,not settled,False,False,True
+156,inert,spherical,False,0.0,none,finite,False,True,True
+157,inert,flat,True,1.0,with own copies only,not settled,False,False,True
+158,inert,flat,True,1.0,with own copies only,not settled,False,False,True
+159,inert,spherical,False,0.0,across,finite,False,False,True
+160,inert,spherical,False,0.0,none,finite,False,True,True
+161,inert,spherical,False,0.0,none,finite,False,True,True
+162,inert,spherical,False,0.0,none,finite,False,True,True
+163,inert,spherical,False,0.0,none,finite,False,True,True
+164,inert,hyperbolic,True,2.0,other ray with two partners,settled,False,True,True
+165,inert,spherical,False,0.0,other ray with two partners,finite,False,True,True
+166,inert,spherical,False,0.0,other ray with two partners,finite,False,True,True
+167,inert,spherical,False,0.0,across,finite,False,False,True
+168,inert,flat,True,1.0,none,settled,True,True,True
+169,inert,spherical,False,0.0,none,finite,False,True,True
+170,inert,spherical,False,0.0,none,finite,False,True,True
+171,inert,spherical,False,0.0,none,finite,False,True,True
+172,inert,spherical,False,0.0,none,finite,False,True,True
+173,inert,spherical,False,0.0,none,finite,False,True,True
+174,inert,flat,True,1.0,none,not settled,False,True,True
+175,inert,spherical,False,0.0,other ray with two partners,finite,False,True,True
+176,inert,spherical,False,0.0,none,finite,False,True,True
+177,inert,hyperbolic,True,2.0,across,not settled,True,False,True
+178,inert,spherical,False,0.0,none,finite,False,True,True
+179,inert,spherical,False,0.0,across,finite,False,False,True
+180,inert,flat,True,1.0,with own copies only,not settled,False,True,True
+181,inert,flat,True,1.0,across,not settled,False,False,True
+182,inert,hyperbolic,True,1.618,across,not settled,False,False,False
+183,inert,spherical,False,0.0,none,finite,False,True,True
+184,inert,hyperbolic,True,2.0,other ray with two partners,settled,False,True,True
+185,inert,flat,True,1.0,with own copies only,not settled,False,False,True
+186,inert,spherical,False,0.0,none,finite,False,True,True
+187,inert,flat,True,1.0,across,not settled,False,False,False
+188,inert,spherical,False,0.0,none,finite,False,True,True
+189,inert,spherical,False,0.0,none,finite,False,True,True
+190,inert,spherical,False,0.0,none,finite,False,True,True
+191,inert,flat,True,1.0,across,settled,False,False,True
+192,inert,hyperbolic,True,2.7321,across,not settled,False,False,True
+193,inert,flat,True,1.0,with own copies only,not settled,False,False,True
+194,inert,flat,True,1.0,with own copies only,not settled,False,False,True
+195,inert,flat,True,1.0,with own copies only,settled,True,False,True
+196,inert,flat,True,1.0,with own copies only,not settled,False,False,True
+197,inert,spherical,False,0.0,none,finite,False,True,True
+198,inert,spherical,False,0.0,none,finite,False,True,True
+199,inert,spherical,False,0.0,other ray with two partners,finite,False,True,True
+200,inert,hyperbolic,True,2.383,across,settled,False,False,False
+201,inert,flat,True,1.0,with own copies only,not settled,False,False,True
+202,inert,spherical,False,0.0,other ray with two partners,finite,False,True,True
+203,inert,flat,True,1.0,across,settled,False,False,True
+204,inert,spherical,False,0.0,none,finite,False,True,True
+205,inert,hyperbolic,True,2.4142,with own copies only,too slow,,,
+206,inert,spherical,False,0.0,across,finite,False,False,True
+207,inert,flat,True,1.0,across,not settled,False,False,True
+208,inert,spherical,False,0.0,none,finite,False,True,True
+209,inert,hyperbolic,True,3.1479,across,too slow,,,
+210,inert,spherical,False,0.0,none,finite,False,True,True
+211,inert,spherical,False,0.0,none,finite,False,True,True
+212,inert,flat,True,1.0,with own copies only,settled,False,False,True
+213,inert,flat,True,1.0,with own copies only,not settled,False,True,True
+214,inert,flat,True,1.0,across,not settled,False,False,True
+215,inert,flat,True,1.0,with own copies only,settled,False,True,True
+216,inert,spherical,False,0.0,across,finite,False,False,True
+217,inert,hyperbolic,True,2.0,with own copies only,settled,False,False,True
+218,inert,spherical,False,0.0,across,finite,False,False,False
+219,inert,flat,True,1.0,across,settled,True,False,True
+220,inert,flat,True,1.0,none,not settled,False,True,True
+221,inert,flat,True,1.0,across,settled,False,False,True
+222,inert,spherical,False,0.0,other ray with two partners,finite,False,True,True
+223,inert,flat,True,1.0,none,settled,False,True,True
+224,inert,hyperbolic,True,1.618,with own copies only,settled,False,True,True
+225,inert,spherical,False,0.0,none,finite,False,True,True
+226,inert,spherical,False,0.0,none,finite,False,True,True
+227,inert,flat,True,1.0,none,settled,False,True,True
+228,inert,flat,True,1.0,other ray with two partners,settled,False,True,True
+229,inert,hyperbolic,True,2.0,other ray with two partners,settled,False,True,True
+230,inert,hyperbolic,True,1.8393,across,settled,False,False,True
+231,inert,spherical,False,0.0,across,finite,False,False,False
+232,inert,spherical,False,0.0,none,finite,False,True,True
+233,inert,flat,True,1.0,with own copies only,not settled,False,False,True
+234,inert,flat,True,1.0,with own copies only,settled,True,False,True
+235,inert,spherical,False,0.0,across,finite,False,False,False
+236,inert,spherical,False,0.0,none,finite,False,True,True
+237,inert,flat,True,1.0,none,settled,False,True,True
+238,inert,spherical,False,0.0,none,finite,False,True,True
+239,inert,flat,True,1.0,across,not settled,False,False,False
+240,inert,spherical,False,0.0,across,finite,False,False,True
+241,inert,spherical,False,0.0,none,finite,False,True,True
+242,inert,hyperbolic,True,2.0,across,not settled,False,False,True
+243,inert,spherical,False,0.0,none,finite,False,True,True
+244,inert,flat,True,1.0,with own copies only,settled,False,True,True
+245,inert,flat,True,1.0,across,not settled,False,False,True
+246,inert,spherical,False,0.0,other ray with two partners,finite,False,True,True
+247,inert,spherical,False,0.0,none,finite,False,True,True
+248,inert,flat,True,1.0,with own copies only,settled,False,False,True
+249,inert,spherical,False,0.0,none,finite,False,True,True
+250,inert,spherical,False,0.0,none,finite,False,True,True
+251,inert,flat,True,1.0,with own copies only,settled,True,False,True
+252,inert,hyperbolic,True,2.0,other ray with two partners,not settled,False,True,True
+253,inert,spherical,False,0.0,none,finite,False,True,True
+254,inert,spherical,False,0.0,none,finite,False,True,True
+255,inert,spherical,False,0.0,none,finite,False,True,True
+256,inert,hyperbolic,True,2.0,across,not settled,False,False,False
+257,inert,hyperbolic,True,5.3392,across,too slow,,,
+258,inert,flat,True,1.0,across,settled,False,False,True
+259,inert,spherical,False,0.0,none,finite,False,True,True
+260,inert,spherical,False,0.0,none,finite,False,True,True
+261,inert,flat,True,1.0,none,not settled,False,True,True
+262,inert,spherical,False,0.0,none,finite,False,True,True
+263,inert,hyperbolic,True,2.0,other ray with two partners,not settled,False,True,True
+264,inert,spherical,False,0.0,none,finite,False,True,True
+265,inert,spherical,False,0.0,none,finite,False,True,True
+266,inert,spherical,False,0.0,other ray with two partners,finite,False,True,True
+267,inert,hyperbolic,True,1.4142,other ray with two partners,settled,False,True,True
+268,inert,spherical,False,0.0,none,finite,False,True,True
+269,inert,spherical,False,0.0,across,finite,False,False,True
+270,inert,hyperbolic,True,1.8393,across,too slow,,,
+271,inert,spherical,False,0.0,across,finite,False,False,False
+272,inert,spherical,False,0.0,other ray with two partners,finite,False,True,True
+273,inert,hyperbolic,True,2.618,with own copies only,too slow,,,
+274,inert,spherical,False,0.0,none,finite,False,True,True
+275,inert,spherical,False,0.0,none,finite,False,True,True
+276,inert,spherical,False,0.0,none,finite,False,True,True
+277,inert,spherical,False,0.0,across,finite,False,False,True
+278,inert,flat,True,1.0,none,not settled,False,True,True
+279,inert,flat,True,1.0,across,not settled,False,False,True
+280,inert,spherical,False,0.0,none,finite,False,True,True
+281,inert,spherical,False,0.0,across,finite,False,False,False
+282,inert,hyperbolic,True,1.618,across,not settled,False,False,False
+283,inert,flat,True,1.0,with own copies only,not settled,False,False,True
+284,inert,spherical,False,0.0,none,finite,False,True,True
+285,inert,spherical,False,0.0,none,finite,False,True,True
+286,inert,flat,True,1.0,with own copies only,settled,False,False,True
+287,inert,hyperbolic,True,1.5874,across,not settled,False,False,False
+288,inert,spherical,False,0.0,none,finite,False,True,True
+289,inert,flat,True,1.0,across,settled,False,False,True
+290,inert,spherical,False,0.0,across,finite,False,False,True
+291,inert,hyperbolic,True,1.618,across,not settled,False,False,True
+292,inert,spherical,False,0.0,none,finite,False,True,True
+293,inert,spherical,False,0.0,other ray with two partners,finite,False,True,True
+294,inert,flat,True,1.0,with own copies only,settled,False,False,True
+295,inert,spherical,True,0.0,other ray with two partners,finite,False,True,True
+296,inert,spherical,False,0.0,none,finite,False,True,True
+297,inert,spherical,False,0.0,none,finite,False,True,True
+298,inert,hyperbolic,True,2.0,with own copies only,too slow,,,
+299,inert,spherical,False,0.0,across,finite,False,False,True
+300,inert,flat,True,1.0,none,not settled,False,True,True
+301,inert,hyperbolic,True,2.0,other ray with two partners,settled,False,True,True
+302,inert,flat,True,1.0,none,settled,True,True,True
+303,inert,hyperbolic,True,2.0,with own copies only,too slow,,,
+304,inert,hyperbolic,True,4.1304,across,too slow,,,
+305,inert,spherical,False,0.0,across,finite,False,False,True
+306,inert,spherical,False,0.0,none,finite,False,True,True
+307,inert,spherical,False,0.0,none,finite,False,True,True
+308,inert,spherical,False,0.0,none,finite,False,True,True
+309,inert,hyperbolic,True,2.0,across,too slow,,,
+310,inert,flat,True,1.0,across,settled,False,False,False
+311,inert,flat,True,1.0,across,not settled,False,False,False
+312,inert,spherical,False,0.0,none,finite,False,True,True
+313,inert,flat,True,1.0,none,settled,False,True,True
+314,inert,hyperbolic,True,2.0,across,settled,False,False,True
+315,inert,flat,True,1.0,across,settled,True,False,True
+316,inert,spherical,False,0.0,none,finite,False,True,True
+317,inert,flat,True,1.0,none,settled,True,True,True
+318,inert,flat,True,1.0,none,settled,False,True,True
+319,inert,spherical,False,0.0,none,finite,False,True,True
+320,inert,spherical,False,0.0,none,finite,False,True,True
+321,inert,spherical,False,0.0,none,finite,False,True,True
+322,inert,spherical,False,0.0,none,finite,False,True,True
+323,inert,spherical,False,0.0,across,finite,False,False,False
+324,inert,flat,True,1.0,with own copies only,settled,False,True,True
+325,inert,spherical,False,0.0,none,finite,False,True,True
+326,inert,spherical,False,0.0,other ray with two partners,finite,False,True,True
+327,inert,flat,True,1.0,with own copies only,not settled,False,False,True
+328,inert,flat,True,1.0,with own copies only,not settled,False,True,True
+329,inert,spherical,False,0.0,none,finite,False,True,True
+330,inert,hyperbolic,True,3.0,across,too slow,,,
+331,inert,spherical,False,0.0,across,finite,False,False,False
+332,inert,hyperbolic,True,2.0,across,not settled,False,False,True
+333,inert,hyperbolic,True,2.4142,across,not settled,False,False,False
+334,inert,hyperbolic,True,1.618,across,too slow,,,
+335,inert,spherical,False,0.0,none,finite,False,True,True
+336,inert,flat,True,1.0,with own copies only,settled,True,False,True
+337,inert,spherical,False,0.0,none,finite,False,True,True
+338,inert,spherical,False,0.0,none,finite,False,True,True
+339,inert,flat,True,1.0,with own copies only,settled,False,True,True
+340,inert,hyperbolic,True,1.618,across,not settled,False,False,True
+341,inert,spherical,False,0.0,none,finite,False,True,True
+342,inert,spherical,False,0.0,none,finite,False,True,True
+343,inert,hyperbolic,True,2.0,across,not settled,False,True,True
+344,inert,spherical,False,0.0,none,finite,False,True,True
+345,inert,spherical,False,0.0,none,finite,False,True,True
+346,inert,spherical,False,0.0,none,finite,False,True,True
+347,inert,spherical,False,0.0,none,finite,False,True,True
+348,inert,flat,True,1.0,with own copies only,settled,False,True,True
+349,inert,spherical,False,0.0,none,finite,False,True,True
+350,inert,spherical,False,0.0,none,finite,False,True,True
+351,inert,flat,True,1.0,across,not settled,False,False,True
+352,inert,hyperbolic,True,2.0,across,not settled,True,False,False
+353,inert,spherical,False,0.0,none,finite,False,True,True
+354,inert,spherical,False,0.0,none,finite,False,True,True
+355,inert,spherical,False,0.0,none,finite,False,True,True
+356,inert,spherical,False,0.0,none,finite,False,True,True
+357,inert,spherical,False,0.0,none,finite,False,True,True
+358,inert,spherical,False,0.0,none,finite,False,True,True
+359,inert,flat,True,1.0,none,settled,False,True,True
+360,inert,spherical,False,0.0,none,finite,False,True,True
+361,inert,spherical,False,0.0,none,finite,False,True,True
+362,inert,spherical,False,0.0,none,finite,False,True,True
+363,inert,spherical,False,0.0,across,finite,False,False,False
+364,inert,flat,True,1.0,across,not settled,False,False,True
+365,inert,spherical,False,0.0,none,finite,False,True,True
+366,inert,hyperbolic,True,1.5874,across,not settled,False,False,True
+367,inert,hyperbolic,True,2.4142,across,too slow,,,
+368,inert,flat,True,1.0,none,not settled,False,True,True
+369,inert,spherical,False,0.0,none,finite,False,True,True
+370,inert,spherical,False,0.0,none,finite,False,True,True
+371,inert,spherical,False,0.0,none,finite,False,True,True
+372,inert,spherical,False,0.0,none,finite,False,True,True
+373,inert,hyperbolic,True,2.0,across,too slow,,,
+374,inert,spherical,False,0.0,other ray with two partners,finite,False,True,True
+375,inert,flat,True,1.0,across,not settled,False,False,True
+376,inert,flat,True,1.0,across,settled,False,False,False
+377,inert,hyperbolic,True,4.0,across,too slow,,,
+378,inert,spherical,False,0.0,none,finite,False,True,True
+379,inert,spherical,False,0.0,none,finite,False,True,True
+380,inert,hyperbolic,True,2.0,other ray with two partners,settled,False,True,True
+381,inert,hyperbolic,True,3.7623,across,too slow,,,
+382,inert,spherical,False,0.0,none,finite,False,True,True
+383,inert,flat,True,1.0,with own copies only,settled,False,False,True
+384,inert,spherical,False,0.0,none,finite,False,True,True
+385,inert,flat,True,1.0,across,not settled,False,False,True
+386,inert,spherical,False,0.0,none,finite,False,True,True
+387,inert,hyperbolic,True,2.0,with own copies only,settled,False,False,True
+388,inert,spherical,False,0.0,none,finite,False,True,True
+389,inert,spherical,False,0.0,other ray with two partners,finite,False,True,True
+390,inert,flat,True,1.0,across,settled,False,False,True
+391,inert,spherical,False,0.0,none,finite,False,True,True
+392,inert,flat,True,1.0,none,settled,True,True,True
+393,inert,flat,True,1.0,with own copies only,not settled,False,False,True
+394,inert,hyperbolic,True,2.0,with own copies only,settled,False,False,True
+395,inert,spherical,False,0.0,none,finite,False,True,True
+396,inert,spherical,False,0.0,across,finite,False,False,False
+397,inert,spherical,False,0.0,across,finite,False,False,True
+398,inert,spherical,False,0.0,across,finite,False,False,True
+399,inert,spherical,False,0.0,none,finite,False,True,True
+400,inert,spherical,False,0.0,none,finite,False,True,True
+401,inert,spherical,False,0.0,none,finite,False,True,True
+402,inert,flat,True,1.0,none,not settled,False,True,True
+403,inert,spherical,False,0.0,none,finite,False,True,True
+404,inert,hyperbolic,True,2.0,across,too slow,,,
+405,inert,spherical,False,0.0,none,finite,False,True,True
+406,inert,hyperbolic,True,1.618,across,not settled,False,False,True
+407,inert,spherical,False,0.0,none,finite,False,True,True
+408,inert,spherical,False,0.0,none,finite,False,True,True
+409,inert,flat,True,1.0,across,not settled,False,False,False
+410,inert,flat,True,1.0,none,not settled,False,True,True
+411,inert,spherical,False,0.0,none,finite,False,True,True
+412,inert,spherical,False,0.0,other ray with two partners,finite,False,True,True
+413,inert,spherical,False,0.0,none,finite,False,True,True
+414,inert,spherical,False,0.0,none,finite,False,True,True
+415,inert,hyperbolic,True,3.3146,with own copies only,too slow,,,
+416,inert,spherical,False,0.0,none,finite,False,True,True
+417,inert,spherical,False,0.0,none,finite,False,True,True
+418,inert,spherical,False,0.0,none,finite,False,True,True
+419,inert,flat,True,1.0,none,not settled,False,True,True
+420,inert,spherical,False,0.0,none,finite,False,True,True
+421,inert,spherical,False,0.0,across,finite,False,False,True
+422,inert,spherical,False,0.0,none,finite,False,True,True
+423,inert,hyperbolic,True,2.0,other ray with two partners,too slow,,,
+424,inert,spherical,False,0.0,none,finite,False,True,True
+425,inert,flat,True,1.0,none,settled,False,True,True
+426,inert,hyperbolic,True,2.0,across,not settled,False,True,True
+427,inert,spherical,False,0.0,none,finite,False,True,True
+428,inert,spherical,False,0.0,none,finite,False,True,True
+429,inert,spherical,False,0.0,across,finite,False,False,True
+430,inert,spherical,False,0.0,none,finite,False,True,True
+431,inert,spherical,False,0.0,none,finite,False,True,True
+432,inert,hyperbolic,True,1.618,across,not settled,False,False,True
+433,inert,hyperbolic,True,1.618,across,settled,False,False,True
+434,inert,spherical,False,0.0,none,finite,False,True,True
+435,inert,spherical,False,0.0,across,finite,False,False,True
+436,inert,spherical,False,0.0,none,finite,False,True,True
+437,inert,spherical,False,0.0,none,finite,False,True,True
+438,inert,spherical,False,0.0,none,finite,False,True,True
+439,inert,flat,True,1.0,none,settled,False,True,True
+440,inert,spherical,False,0.0,across,finite,False,False,False
+441,inert,spherical,False,0.0,none,finite,False,True,True
+442,inert,flat,True,1.0,with own copies only,settled,False,True,True
+443,inert,spherical,False,0.0,none,finite,False,True,True
+444,inert,flat,True,1.0,across,not settled,False,False,False
+445,inert,spherical,False,0.0,none,finite,False,True,True
+446,inert,flat,True,1.0,with own copies only,settled,False,False,True
+447,inert,spherical,False,0.0,none,finite,False,True,True
+448,inert,spherical,False,0.0,other ray with two partners,finite,False,True,True
+449,inert,spherical,False,0.0,none,finite,False,True,True
+450,inert,spherical,False,0.0,none,finite,False,True,True
+451,inert,spherical,False,0.0,none,finite,False,True,True
+452,inert,spherical,False,0.0,across,finite,False,False,True
+453,inert,hyperbolic,True,1.618,with own copies only,settled,False,True,True
+454,inert,flat,True,1.0,with own copies only,not settled,False,True,True
+455,inert,spherical,False,0.0,none,finite,False,True,True
+456,inert,spherical,False,0.0,other ray with two partners,finite,False,True,True
+457,inert,spherical,False,0.0,none,finite,False,True,True
+458,inert,spherical,False,0.0,across,finite,False,False,False
+459,inert,spherical,False,0.0,none,finite,False,True,True
+460,inert,flat,True,1.0,none,not settled,False,True,True
+461,inert,hyperbolic,True,2.0,with own copies only,not settled,False,True,True
+462,inert,flat,True,1.0,none,not settled,False,True,True
+463,inert,flat,True,1.0,none,not settled,False,True,True
+464,inert,hyperbolic,True,2.0,across,settled,True,True,True
+465,inert,flat,True,1.0,none,settled,False,True,True
+466,inert,hyperbolic,True,2.0,other ray with two partners,settled,False,True,True
+467,inert,hyperbolic,True,1.618,across,settled,True,False,True
+468,inert,spherical,False,0.0,none,finite,False,True,True
+469,inert,flat,True,1.0,across,not settled,False,False,True
+470,inert,flat,True,1.0,none,not settled,False,True,True
+471,inert,spherical,False,0.0,none,finite,False,True,True
+472,inert,spherical,False,0.0,none,finite,False,True,True
+473,inert,flat,True,1.0,none,settled,True,True,True
+474,inert,spherical,False,0.0,none,finite,False,True,True
+475,inert,hyperbolic,True,1.618,across,settled,False,False,False
+476,inert,spherical,False,0.0,none,finite,False,True,True
+477,inert,flat,True,1.0,across,not settled,False,False,True
+478,inert,spherical,False,0.0,other ray with two partners,finite,False,True,True
+479,inert,spherical,False,0.0,none,finite,False,True,True
+480,inert,spherical,False,0.0,none,finite,False,True,True
+481,inert,flat,True,1.0,across,settled,False,False,True
+482,inert,spherical,False,0.0,across,finite,False,False,True
+483,inert,spherical,False,0.0,none,finite,False,True,True
+484,inert,flat,True,1.0,none,settled,False,True,True
+485,inert,flat,True,1.0,with own copies only,not settled,False,False,True
+486,inert,flat,True,1.0,with own copies only,not settled,False,False,True
+487,inert,hyperbolic,True,2.0,other ray with two partners,settled,False,True,True
+488,inert,spherical,False,0.0,none,finite,False,True,True
+489,inert,hyperbolic,True,2.0,with own copies only,too slow,,,
+490,inert,hyperbolic,True,2.0,across,too slow,,,
+491,inert,spherical,False,0.0,none,finite,False,True,True
+492,inert,flat,True,1.0,across,settled,False,False,True
+493,inert,spherical,False,0.0,none,finite,False,True,True
+494,inert,spherical,False,0.0,across,finite,False,False,True
+495,inert,spherical,False,0.0,other ray with two partners,finite,False,True,True
+496,inert,flat,True,1.0,across,not settled,False,False,True
+497,inert,flat,True,1.0,across,not settled,False,False,True
+498,inert,flat,True,1.0,across,not settled,False,False,True
+499,inert,spherical,False,0.0,none,finite,False,True,True
+500,inert,spherical,False,0.0,none,finite,False,True,True
+501,inert,flat,True,1.0,none,not settled,False,True,True
+502,inert,hyperbolic,True,2.0,across,not settled,False,False,False
+503,inert,flat,True,1.0,none,not settled,False,True,True
+504,inert,hyperbolic,True,2.0,other ray with two partners,settled,False,True,True
+505,inert,spherical,False,0.0,none,finite,False,True,True
+506,inert,spherical,False,0.0,none,finite,False,True,True
+507,inert,spherical,False,0.0,other ray with two partners,finite,False,True,True
+508,inert,spherical,False,0.0,other ray with two partners,finite,False,True,True
+509,inert,spherical,False,0.0,none,finite,False,True,True
+510,inert,spherical,False,0.0,none,finite,False,True,True
+511,inert,flat,True,1.0,with own copies only,not settled,False,False,True
+512,inert,spherical,False,0.0,none,finite,False,True,True
+513,inert,spherical,False,0.0,none,finite,False,True,True
+514,inert,flat,True,1.0,with own copies only,not settled,False,False,True
+515,inert,spherical,False,0.0,none,finite,False,True,True
+516,inert,hyperbolic,True,1.618,across,not settled,True,False,False
+517,inert,spherical,False,0.0,none,finite,False,True,True
+518,inert,spherical,False,0.0,across,finite,False,False,False
+519,inert,flat,True,1.0,with own copies only,settled,False,True,True
+520,inert,flat,True,1.0,with own copies only,settled,True,False,True
+521,inert,flat,True,1.0,across,not settled,False,False,False
+522,inert,spherical,False,0.0,none,finite,False,True,True
+523,inert,flat,True,1.0,with own copies only,settled,False,False,True
+524,inert,flat,True,1.0,none,not settled,False,True,True
+525,inert,spherical,False,0.0,none,finite,False,True,True
+526,inert,flat,True,1.0,none,not settled,False,True,True
+527,inert,flat,True,1.0,none,settled,False,True,True
+528,inert,spherical,False,0.0,none,finite,False,True,True
+529,inert,hyperbolic,True,3.0,with own copies only,too slow,,,
+530,inert,spherical,False,0.0,across,finite,False,False,True
+531,inert,flat,True,1.0,with own copies only,not settled,False,False,True
+532,inert,flat,True,1.0,with own copies only,settled,True,True,True
+533,inert,spherical,False,0.0,none,finite,False,True,True
+534,inert,spherical,False,0.0,none,finite,False,True,True
+535,inert,spherical,False,0.0,across,finite,False,False,True
+536,inert,spherical,False,0.0,none,finite,False,True,True
+537,inert,hyperbolic,True,4.7975,with own copies only,too slow,,,
+538,inert,spherical,False,0.0,none,finite,False,True,True
+539,inert,spherical,False,0.0,across,finite,False,False,True
+540,inert,spherical,False,0.0,across,finite,False,False,False
+541,inert,spherical,False,0.0,none,finite,False,True,True
+542,inert,spherical,False,0.0,other ray with two partners,finite,False,True,True
+543,inert,flat,True,1.0,with own copies only,settled,False,True,True
+544,inert,flat,True,1.0,across,settled,False,False,True
+545,inert,flat,True,1.0,with own copies only,settled,False,False,True
+546,inert,spherical,False,0.0,none,finite,False,True,True
+547,inert,flat,True,1.0,none,not settled,False,True,True
+548,inert,spherical,False,0.0,none,finite,False,True,True
+549,inert,spherical,False,0.0,none,finite,False,True,True
+550,inert,spherical,False,0.0,none,finite,False,True,True
+551,inert,hyperbolic,True,1.618,across,settled,True,False,True
+552,inert,spherical,False,0.0,none,finite,False,True,True
+553,inert,spherical,False,0.0,none,finite,False,True,True
+554,inert,spherical,False,0.0,across,finite,False,False,False
+555,inert,spherical,False,0.0,none,finite,False,True,True
+556,inert,spherical,False,0.0,none,finite,False,True,True
+557,inert,spherical,False,0.0,none,finite,False,True,True
+558,inert,spherical,False,0.0,none,finite,False,True,True
+559,inert,spherical,False,0.0,none,finite,False,True,True
+560,inert,spherical,False,0.0,other ray with two partners,finite,False,True,True
+561,inert,spherical,False,0.0,none,finite,False,True,True
+562,inert,spherical,False,0.0,none,finite,False,True,True
+563,inert,hyperbolic,True,2.0,across,not settled,False,False,True
+564,inert,flat,True,1.0,with own copies only,settled,False,False,True
+565,inert,spherical,False,0.0,across,finite,False,False,True
+566,inert,spherical,False,0.0,none,finite,False,True,True
+567,inert,flat,True,1.0,across,settled,False,False,True
+568,inert,spherical,False,0.0,none,finite,False,True,True
+569,inert,flat,True,1.0,none,not settled,False,True,True
+570,inert,spherical,True,0.0,other ray with two partners,finite,False,True,True
+571,inert,flat,True,1.0,none,not settled,False,True,True
+572,inert,hyperbolic,True,3.0,across,too slow,,,
+573,inert,flat,True,1.0,with own copies only,settled,False,False,True
+574,inert,spherical,False,0.0,across,finite,False,False,True
+575,inert,spherical,False,0.0,none,finite,False,True,True
+576,inert,spherical,False,0.0,none,finite,False,True,True
+577,inert,flat,True,1.0,across,not settled,False,False,False
+578,inert,spherical,False,0.0,none,finite,False,True,True
+579,inert,flat,True,1.0,with own copies only,settled,False,False,True
+580,inert,flat,True,1.0,none,not settled,False,True,True
+581,inert,flat,True,1.0,across,not settled,False,False,True
+582,inert,flat,True,1.0,across,settled,False,False,True
+583,inert,spherical,False,0.0,across,finite,False,False,False
+584,inert,spherical,False,0.0,across,finite,False,False,True
+585,inert,spherical,False,0.0,across,finite,False,False,True
+586,inert,flat,True,1.0,with own copies only,settled,False,False,True
+587,inert,flat,True,1.0,across,not settled,False,False,False
+588,inert,hyperbolic,True,2.247,across,too slow,,,
+589,inert,hyperbolic,True,2.0,with own copies only,settled,False,False,False
+590,inert,hyperbolic,True,2.0,with own copies only,too slow,,,
+591,inert,spherical,False,0.0,none,finite,False,True,True
+592,inert,spherical,False,0.0,none,finite,False,True,True
+593,inert,flat,True,1.0,none,not settled,False,True,True
+594,inert,spherical,False,0.0,none,finite,False,True,True
+595,inert,spherical,False,0.0,none,finite,False,True,True
+596,inert,flat,True,1.0,none,not settled,False,True,True
+597,inert,spherical,False,0.0,none,finite,False,True,True
+598,inert,flat,True,1.0,across,settled,False,False,True
+599,inert,flat,True,1.0,none,settled,False,True,True
+600,inert,spherical,False,0.0,across,finite,False,False,True
+601,inert,hyperbolic,True,1.618,across,not settled,False,False,True
+602,inert,spherical,False,0.0,none,finite,False,True,True
+603,inert,flat,True,1.0,across,settled,False,False,False
+604,inert,flat,True,1.0,with own copies only,settled,True,True,True
+605,inert,spherical,False,0.0,none,finite,False,True,True
+606,inert,spherical,False,0.0,none,finite,False,True,True
+607,inert,hyperbolic,True,2.0,with own copies only,not settled,False,True,True
+608,inert,spherical,False,0.0,across,finite,False,False,False
+609,inert,spherical,False,0.0,none,finite,False,True,True
+610,inert,flat,True,1.0,with own copies only,settled,False,True,True
+611,inert,spherical,False,0.0,other ray with two partners,finite,False,True,True
+612,inert,spherical,False,0.0,none,finite,False,True,True
+613,inert,hyperbolic,True,2.0,with own copies only,too slow,,,
+614,inert,hyperbolic,True,3.4333,with own copies only,too slow,,,
+615,inert,flat,True,1.0,with own copies only,settled,True,False,True
+616,inert,spherical,False,0.0,none,finite,False,True,True
+617,inert,flat,True,1.0,with own copies only,not settled,False,False,True
+618,inert,flat,True,1.0,with own copies only,settled,True,False,True
+619,inert,spherical,False,0.0,none,finite,False,True,True
+620,inert,hyperbolic,True,2.0,other ray with two partners,settled,False,True,True
+621,inert,hyperbolic,True,2.0,across,settled,False,False,True
+622,inert,flat,True,1.0,across,not settled,True,False,True
+623,inert,spherical,False,0.0,none,finite,False,True,True
+624,inert,hyperbolic,True,2.0,across,not settled,False,False,True
+625,inert,hyperbolic,True,1.618,across,not settled,False,False,True
+626,inert,spherical,False,0.0,none,finite,False,True,True
+627,inert,flat,True,1.0,none,not settled,False,True,True
+628,inert,hyperbolic,True,3.0,with own copies only,too slow,,,
+629,inert,flat,True,1.0,none,not settled,False,True,True
+630,inert,flat,True,1.0,with own copies only,not settled,False,True,True
+631,inert,spherical,False,0.0,none,finite,False,True,True
+632,inert,spherical,False,0.0,none,finite,False,True,True
+633,inert,flat,True,1.0,with own copies only,not settled,False,False,True
+634,inert,spherical,False,0.0,none,finite,False,True,True
+635,inert,flat,True,1.0,none,settled,True,True,True
+636,inert,spherical,False,0.0,none,finite,False,True,True
+637,inert,hyperbolic,True,2.0,across,not settled,True,False,True
+638,inert,spherical,False,0.0,none,finite,False,True,True
+639,inert,spherical,False,0.0,none,finite,False,True,True
+640,inert,spherical,False,0.0,none,finite,False,True,True
+641,inert,spherical,False,0.0,none,finite,False,True,True
+642,inert,spherical,False,0.0,across,finite,False,False,False
+643,inert,spherical,False,0.0,none,finite,False,True,True
+644,inert,flat,True,1.0,none,settled,False,True,True
+645,inert,hyperbolic,True,2.0,with own copies only,not settled,False,True,True
+646,inert,spherical,False,0.0,other ray with two partners,finite,False,True,True
+647,inert,spherical,False,0.0,across,finite,False,False,False
+648,inert,spherical,False,0.0,none,finite,False,True,True
+649,inert,spherical,False,0.0,none,finite,False,True,True
+650,inert,hyperbolic,True,1.4142,across,not settled,False,False,False
+651,inert,hyperbolic,True,2.4142,with own copies only,too slow,,,
+652,inert,spherical,False,0.0,none,finite,False,True,True
+653,inert,spherical,False,0.0,none,finite,False,True,True
+654,inert,spherical,False,0.0,across,finite,False,False,True
+655,inert,flat,True,1.0,with own copies only,settled,False,True,True
+656,inert,spherical,False,0.0,none,finite,False,True,True
+657,inert,spherical,False,0.0,none,finite,False,True,True
+658,inert,flat,True,1.0,with own copies only,not settled,False,True,True
+659,inert,flat,True,1.0,across,not settled,False,False,True
+660,inert,flat,True,1.0,none,not settled,False,False,True
+661,inert,spherical,False,0.0,none,finite,False,True,True
+662,inert,spherical,False,0.0,none,finite,False,True,True
+663,inert,flat,True,1.0,with own copies only,not settled,False,True,True
+664,inert,spherical,False,0.0,other ray with two partners,finite,False,True,True
+665,inert,spherical,False,0.0,none,finite,False,True,True
+666,inert,spherical,False,0.0,other ray with two partners,finite,False,True,True
+667,inert,spherical,False,0.0,none,finite,False,True,True
+668,inert,spherical,False,0.0,none,finite,False,True,True
+669,inert,spherical,False,0.0,none,finite,False,True,True
+670,inert,spherical,False,0.0,none,finite,False,True,True
+671,inert,hyperbolic,True,2.0,with own copies only,settled,False,False,True
+672,inert,spherical,False,0.0,across,finite,False,False,False
+673,inert,spherical,False,0.0,none,finite,False,True,True
+674,inert,flat,True,1.0,with own copies only,settled,False,False,True
+675,inert,spherical,False,0.0,none,finite,False,True,True
+676,inert,flat,True,1.0,across,not settled,False,False,False
+677,inert,flat,True,1.0,other ray with two partners,not settled,False,True,True
+678,inert,spherical,False,0.0,none,finite,False,True,True
+679,inert,spherical,False,0.0,none,finite,False,True,True
+680,inert,spherical,False,0.0,none,finite,False,True,True
+681,inert,spherical,False,0.0,none,finite,False,True,True
+682,inert,flat,True,1.0,with own copies only,settled,False,False,True
+683,inert,flat,True,1.0,none,not settled,False,True,True
+684,inert,spherical,False,0.0,across,finite,False,False,True
+685,inert,flat,True,1.0,with own copies only,not settled,False,False,True
+686,inert,flat,True,1.0,with own copies only,not settled,False,False,True
+687,inert,hyperbolic,True,1.618,across,not settled,False,False,True
+688,inert,spherical,False,0.0,none,finite,False,True,True
+689,inert,flat,True,1.0,across,not settled,False,False,False
+690,inert,spherical,False,0.0,none,finite,False,True,True
+691,inert,spherical,False,0.0,across,finite,False,False,True
+692,inert,spherical,False,0.0,other ray with two partners,finite,False,True,True
+693,inert,spherical,False,0.0,none,finite,False,True,True
+694,inert,hyperbolic,True,2.6649,across,too slow,,,
+695,inert,flat,True,1.0,with own copies only,settled,False,False,True
+696,inert,spherical,False,0.0,none,finite,False,True,True
+697,inert,hyperbolic,True,2.0,other ray with two partners,settled,False,True,True
+698,inert,spherical,False,0.0,none,finite,False,True,True
+699,inert,spherical,False,0.0,none,finite,False,True,True
+700,inert,spherical,False,0.0,none,finite,False,True,True
+701,inert,spherical,False,0.0,across,finite,False,False,True
+702,inert,spherical,False,0.0,across,finite,False,False,False
+703,inert,flat,True,1.0,with own copies only,settled,False,False,True
+704,inert,spherical,False,0.0,other ray with two partners,finite,False,True,True
+705,inert,hyperbolic,True,2.0,across,not settled,False,False,True
+706,inert,flat,True,1.0,with own copies only,settled,True,False,True
+707,inert,hyperbolic,True,2.0,across,too slow,,,
+708,inert,spherical,False,0.0,across,finite,False,False,True
+709,inert,spherical,False,0.0,none,finite,False,True,True
+710,inert,hyperbolic,True,2.0,across,not settled,False,False,True
+711,inert,spherical,False,0.0,none,finite,False,True,True
+712,inert,hyperbolic,True,1.4142,across,settled,False,False,False
+713,inert,spherical,False,0.0,none,finite,False,True,True
+714,inert,spherical,False,0.0,none,finite,False,True,True
+715,inert,spherical,False,0.0,other ray with two partners,finite,False,True,True
+716,inert,spherical,False,0.0,none,finite,False,True,True
+717,inert,spherical,False,0.0,none,finite,False,True,True
+718,inert,spherical,False,0.0,none,finite,False,True,True
+719,inert,spherical,False,0.0,none,finite,False,True,True
+720,inert,hyperbolic,True,1.4142,other ray with two partners,settled,False,True,True
+721,inert,spherical,False,0.0,none,finite,False,True,True
+722,inert,spherical,False,0.0,none,finite,False,True,True
+723,inert,spherical,False,0.0,none,finite,False,True,True
+724,inert,hyperbolic,True,3.2361,with own copies only,too slow,,,
+725,inert,spherical,False,0.0,across,finite,False,False,True
+726,inert,hyperbolic,True,3.0,with own copies only,too slow,,,
+727,inert,spherical,False,0.0,none,finite,False,True,True
+728,inert,flat,True,1.0,with own copies only,not settled,False,False,True
+729,inert,flat,True,1.0,with own copies only,settled,False,False,True
+730,inert,hyperbolic,True,2.0,across,settled,False,False,True
+731,inert,spherical,False,0.0,none,finite,False,True,True
+732,inert,spherical,False,0.0,none,finite,False,True,True
+733,inert,hyperbolic,True,3.6494,across,too slow,,,
+734,inert,spherical,False,0.0,none,finite,False,True,True
+735,inert,hyperbolic,True,1.618,with own copies only,not settled,True,True,True
+736,inert,flat,True,1.0,with own copies only,not settled,False,False,True
+737,inert,spherical,False,0.0,none,finite,False,True,True
+738,inert,hyperbolic,True,2.618,with own copies only,too slow,,,
+739,inert,flat,True,1.0,across,settled,False,False,True
+740,inert,spherical,False,0.0,none,finite,False,True,True
+741,inert,flat,True,1.0,across,not settled,False,True,True
+742,inert,flat,True,1.0,none,not settled,False,True,True
+743,inert,flat,True,1.0,with own copies only,not settled,False,False,True
+744,inert,spherical,False,0.0,none,finite,False,True,True
+745,inert,spherical,False,0.0,none,finite,False,True,True
+746,inert,spherical,False,0.0,across,finite,False,False,True
+747,inert,spherical,False,0.0,none,finite,False,True,True
+748,inert,spherical,False,0.0,other ray with two partners,finite,False,True,True
+749,inert,spherical,False,0.0,across,finite,False,False,True
+750,inert,flat,True,1.0,with own copies only,settled,False,False,True
+751,inert,flat,True,1.0,with own copies only,settled,True,False,True
+752,inert,flat,True,1.0,across,not settled,False,False,True
+753,inert,spherical,False,0.0,none,finite,False,True,True
+754,inert,flat,True,1.0,with own copies only,settled,True,False,True
+755,inert,flat,True,1.0,with own copies only,not settled,False,False,True
+756,inert,spherical,False,0.0,none,finite,False,True,True
+757,inert,hyperbolic,True,2.0,with own copies only,settled,True,False,True
+758,inert,spherical,False,0.0,none,finite,False,True,True
+759,inert,spherical,False,0.0,across,finite,False,False,False
+760,inert,spherical,False,0.0,across,finite,False,False,False
+761,inert,flat,True,1.0,with own copies only,not settled,False,False,True
+762,inert,spherical,False,0.0,none,finite,False,True,True
+763,inert,spherical,True,0.0,across,finite,False,False,False
+764,inert,spherical,False,0.0,none,finite,False,True,True
+765,inert,spherical,False,0.0,across,finite,False,False,True
+766,inert,flat,True,1.0,across,not settled,False,False,True
+767,inert,spherical,False,0.0,none,finite,False,True,True
+768,inert,spherical,False,0.0,none,finite,False,True,True
+769,inert,spherical,False,0.0,none,finite,False,True,True
+770,inert,spherical,False,0.0,none,finite,False,True,True
+771,inert,flat,True,1.0,with own copies only,settled,False,False,True
+772,inert,spherical,False,0.0,none,finite,False,True,True
+773,inert,spherical,False,0.0,across,finite,False,False,False
+774,inert,flat,True,1.0,none,settled,False,True,True
+775,inert,hyperbolic,True,1.618,across,not settled,False,False,True
+776,inert,spherical,False,0.0,across,finite,False,False,False
+777,inert,flat,True,1.0,with own copies only,not settled,False,True,True
+778,inert,flat,True,1.0,none,not settled,False,True,True
+779,inert,spherical,False,0.0,other ray with two partners,finite,False,True,True
+780,inert,spherical,False,0.0,none,finite,False,True,True
+781,inert,spherical,False,0.0,across,finite,False,False,True
+782,inert,spherical,False,0.0,none,finite,False,True,True
+783,inert,spherical,False,0.0,none,finite,False,True,True
+784,inert,spherical,False,0.0,none,finite,False,True,True
+785,inert,spherical,False,0.0,none,finite,False,True,True
+786,inert,hyperbolic,True,3.2119,across,too slow,,,
+787,inert,spherical,False,0.0,none,finite,False,True,True
+788,inert,flat,True,1.0,with own copies only,settled,False,False,True
+789,inert,hyperbolic,True,2.0,other ray with two partners,settled,False,True,True
+790,inert,hyperbolic,True,3.0,across,too slow,,,
+791,inert,hyperbolic,True,1.618,across,settled,False,False,True
+792,inert,spherical,False,0.0,none,finite,False,True,True
+793,inert,flat,True,1.0,with own copies only,not settled,False,False,True
+794,inert,flat,True,1.0,across,not settled,False,False,False
+795,inert,spherical,False,0.0,none,finite,False,True,True
+796,inert,spherical,False,0.0,none,finite,False,True,True
+797,inert,spherical,False,0.0,none,finite,False,True,True
+798,inert,spherical,False,0.0,none,finite,False,True,True
+799,inert,flat,True,1.0,with own copies only,not settled,False,True,True
+800,inert,flat,True,1.0,none,not settled,False,True,True
+801,inert,hyperbolic,True,3.5616,with own copies only,too slow,,,
+802,inert,spherical,False,0.0,none,finite,False,True,True
+803,inert,spherical,False,0.0,across,finite,False,False,True
+804,inert,flat,True,1.0,across,not settled,False,False,True
+805,inert,spherical,False,0.0,none,finite,False,True,True
+806,inert,flat,True,1.0,with own copies only,not settled,False,False,True
+807,inert,flat,True,1.0,with own copies only,settled,False,False,True
+808,inert,spherical,False,0.0,none,finite,False,True,True
+809,inert,flat,True,1.0,across,settled,False,False,True
+810,inert,spherical,False,0.0,none,finite,False,True,True
+811,inert,spherical,False,0.0,none,finite,False,True,True
+812,inert,spherical,False,0.0,none,finite,False,True,True
+813,inert,spherical,False,0.0,across,finite,False,False,False
+814,inert,spherical,False,0.0,none,finite,False,True,True
+815,inert,spherical,False,0.0,other ray with two partners,finite,False,True,True
+816,inert,spherical,False,0.0,across,finite,False,False,True
+817,inert,flat,True,1.0,with own copies only,settled,False,True,True
+818,inert,spherical,False,0.0,none,finite,False,True,True
+819,inert,spherical,False,0.0,none,finite,False,True,True
+820,inert,flat,True,1.0,with own copies only,not settled,False,True,True
+821,inert,spherical,False,0.0,none,finite,False,True,True
+822,inert,hyperbolic,True,1.4142,across,settled,False,False,False
+823,inert,spherical,False,0.0,none,finite,False,True,True
+824,inert,spherical,False,0.0,none,finite,False,True,True
+825,inert,flat,True,1.0,across,not settled,False,False,True
+826,inert,spherical,False,0.0,across,finite,False,False,True
+827,inert,spherical,False,0.0,across,finite,False,False,True
+828,inert,spherical,False,0.0,none,finite,False,True,True
+829,inert,spherical,False,0.0,across,finite,False,False,False
+830,inert,spherical,False,0.0,other ray with two partners,finite,False,True,True
+831,inert,flat,True,1.0,across,not settled,False,False,True
+832,inert,flat,True,1.0,other ray with two partners,not settled,False,True,True
+833,inert,spherical,False,0.0,none,finite,False,True,True
+834,inert,hyperbolic,True,1.4142,across,settled,False,False,True
+835,inert,spherical,False,0.0,none,finite,False,True,True
+836,inert,spherical,False,0.0,other ray with two partners,finite,False,True,True
+837,inert,spherical,False,0.0,none,finite,False,True,True
+838,inert,flat,True,1.0,across,settled,True,False,True
+839,inert,spherical,False,0.0,none,finite,False,True,True
+840,inert,spherical,False,0.0,none,finite,False,True,True
+841,inert,hyperbolic,True,1.618,across,not settled,False,False,True
+842,inert,flat,True,1.0,none,not settled,False,True,True
+843,inert,spherical,False,0.0,none,finite,False,True,True
+844,inert,spherical,False,0.0,none,finite,False,True,True
+845,inert,spherical,False,0.0,none,finite,False,True,True
+846,inert,flat,True,1.0,none,not settled,False,True,True
+847,inert,flat,True,1.0,with own copies only,not settled,False,False,True
+848,inert,spherical,False,0.0,across,finite,False,False,True
+849,inert,flat,True,1.0,with own copies only,not settled,False,False,True
+850,inert,spherical,False,0.0,none,finite,False,True,True
+851,inert,spherical,False,0.0,none,finite,False,True,True
+852,inert,spherical,False,0.0,none,finite,False,True,True
+853,inert,flat,True,1.0,with own copies only,settled,False,True,True
+854,inert,spherical,False,0.0,none,finite,False,True,True
+855,inert,spherical,False,0.0,none,finite,False,True,True
+856,inert,flat,True,1.0,none,not settled,False,True,True
+857,inert,flat,True,1.0,across,not settled,False,False,True
+858,inert,spherical,False,0.0,across,finite,False,False,False
+859,inert,spherical,False,0.0,none,finite,False,True,True
+860,inert,spherical,False,0.0,across,finite,False,False,False
+861,inert,spherical,False,0.0,none,finite,False,True,True
+862,inert,flat,True,1.0,none,settled,False,True,True
+863,inert,hyperbolic,True,2.4022,across,too slow,,,
+864,inert,hyperbolic,True,1.618,across,not settled,False,False,True
+865,inert,spherical,False,0.0,across,finite,False,False,True
+866,inert,hyperbolic,True,2.0,with own copies only,settled,False,True,True
+867,inert,spherical,False,0.0,across,finite,False,False,True
+868,inert,spherical,False,0.0,none,finite,False,True,True
+869,inert,spherical,False,0.0,across,finite,False,False,False
+870,inert,flat,True,1.0,with own copies only,not settled,False,False,True
+871,inert,spherical,False,0.0,none,finite,False,True,True
+872,inert,spherical,False,0.0,other ray with two partners,finite,False,True,True
+873,inert,flat,True,1.0,with own copies only,settled,True,True,True
+874,inert,spherical,False,0.0,other ray with two partners,finite,False,True,True
+875,inert,spherical,False,0.0,none,finite,False,True,True
+876,inert,flat,True,1.0,across,settled,False,False,True
+877,inert,spherical,False,0.0,none,finite,False,True,True
+878,inert,flat,True,1.0,across,not settled,False,False,True
+879,inert,spherical,False,0.0,none,finite,False,True,True
+880,inert,spherical,False,0.0,none,finite,False,True,True
+881,inert,flat,True,1.0,with own copies only,not settled,False,True,True
+882,inert,flat,True,1.0,with own copies only,not settled,False,False,True
+883,inert,flat,True,1.0,none,settled,False,True,True
+884,inert,hyperbolic,True,3.383,across,too slow,,,
+885,inert,spherical,False,0.0,across,finite,False,False,True
+886,inert,flat,True,1.0,with own copies only,settled,True,True,True
+887,inert,spherical,False,0.0,none,finite,False,True,True
+888,inert,flat,True,1.0,with own copies only,not settled,False,True,True
+889,inert,spherical,False,0.0,none,finite,False,True,True
+890,inert,flat,True,1.0,with own copies only,settled,False,False,True
+891,inert,hyperbolic,True,2.0,across,too slow,,,
+892,inert,flat,True,1.0,none,not settled,False,True,True
+893,inert,spherical,False,0.0,none,finite,False,True,True
+894,inert,spherical,False,0.0,none,finite,False,True,True
+895,inert,spherical,False,0.0,none,finite,False,True,True
+896,inert,hyperbolic,True,2.4142,across,too slow,,,
+897,inert,spherical,False,0.0,none,finite,False,True,True
+898,inert,flat,True,1.0,across,settled,False,False,True
+899,inert,spherical,False,0.0,none,finite,False,True,True
+900,inert,spherical,False,0.0,none,finite,False,True,True
+901,inert,spherical,False,0.0,none,finite,False,True,True
+902,inert,spherical,False,0.0,none,finite,False,True,True
+903,inert,spherical,False,0.0,across,finite,False,False,True
+904,inert,hyperbolic,True,1.618,with own copies only,not settled,True,False,True
+905,inert,hyperbolic,True,2.0,other ray with two partners,not settled,False,True,True
+906,inert,spherical,False,0.0,none,finite,False,True,True
+907,inert,hyperbolic,True,2.0,across,too slow,,,
+908,inert,spherical,False,0.0,none,finite,False,True,True
+909,inert,spherical,False,0.0,none,finite,False,True,True
+910,inert,spherical,False,0.0,none,finite,False,True,True
+911,inert,spherical,False,0.0,none,finite,False,True,True
+912,inert,spherical,False,0.0,none,finite,False,True,True
+913,inert,flat,True,1.0,across,not settled,False,False,False
+914,inert,hyperbolic,True,2.7588,across,not settled,False,False,False
+915,inert,spherical,False,0.0,none,finite,False,True,True
+916,inert,spherical,False,0.0,none,finite,False,True,True
+917,inert,spherical,False,0.0,none,finite,False,True,True
+918,inert,flat,True,1.0,with own copies only,settled,True,False,True
+919,inert,spherical,False,0.0,none,finite,False,True,True
+920,inert,spherical,False,0.0,none,finite,False,True,True
+921,inert,hyperbolic,True,1.4142,across,settled,False,False,True
+922,inert,spherical,False,0.0,other ray with two partners,finite,False,True,True
+923,inert,flat,True,1.0,none,settled,False,True,True
+924,inert,spherical,False,0.0,none,finite,False,True,True
+925,inert,spherical,False,0.0,none,finite,True,False,True
+926,inert,spherical,False,0.0,none,finite,False,True,True
+927,inert,spherical,False,0.0,none,finite,False,True,True
+928,inert,flat,True,1.0,with own copies only,not settled,False,True,True
+929,inert,spherical,False,0.0,none,finite,False,True,True
+930,inert,spherical,False,0.0,none,finite,False,True,True
+931,inert,spherical,False,0.0,across,finite,False,False,True
+932,inert,spherical,False,0.0,across,finite,False,False,True
+933,inert,spherical,False,0.0,none,finite,False,True,True
+934,inert,flat,True,1.0,with own copies only,not settled,False,False,True
+935,inert,hyperbolic,True,2.0,with own copies only,settled,False,True,True
+936,inert,hyperbolic,True,4.0,with own copies only,too slow,,,
+937,inert,spherical,False,0.0,none,finite,False,True,True
+938,inert,spherical,False,0.0,none,finite,False,True,True
+939,inert,spherical,False,0.0,none,finite,False,True,True
+940,inert,spherical,False,0.0,across,finite,False,False,True
+941,inert,spherical,False,0.0,none,finite,False,True,True
+942,inert,flat,True,1.0,across,not settled,False,False,False
+943,inert,spherical,False,0.0,across,finite,False,False,False
+944,inert,hyperbolic,True,2.0,across,too slow,,,
+945,inert,flat,True,1.0,across,settled,False,False,True
+946,inert,spherical,False,0.0,none,finite,False,True,True
+947,inert,spherical,True,0.0,other ray with two partners,finite,False,True,True
+948,inert,spherical,False,0.0,none,finite,False,True,True
+949,inert,spherical,False,0.0,none,finite,False,True,True
+950,inert,flat,True,1.0,with own copies only,settled,False,True,True
+951,inert,spherical,False,0.0,none,finite,False,True,True
+952,inert,spherical,False,0.0,none,finite,False,True,True
+953,inert,spherical,False,0.0,none,finite,False,True,True
+954,inert,spherical,True,0.0,other ray with two partners,finite,False,True,True
+955,inert,flat,True,1.0,with own copies only,not settled,False,False,True
+956,inert,flat,True,1.0,none,settled,True,True,True
+957,inert,spherical,False,0.0,across,finite,False,False,True
+958,inert,spherical,False,0.0,across,finite,False,False,True
+959,inert,flat,True,1.0,across,not settled,False,False,True
+960,inert,spherical,False,0.0,none,finite,False,True,True
+961,inert,flat,True,1.0,across,not settled,False,False,True
+962,inert,spherical,False,0.0,none,finite,False,True,True
+963,inert,hyperbolic,True,2.0,across,not settled,False,False,False
+964,inert,spherical,False,0.0,none,finite,False,True,True
+965,inert,hyperbolic,True,2.0,with own copies only,settled,False,False,True
+966,inert,spherical,False,0.0,none,finite,False,True,True
+967,inert,flat,True,1.0,none,settled,True,True,True
+968,inert,spherical,False,0.0,none,finite,False,True,True
+969,inert,spherical,False,0.0,none,finite,False,True,True
+970,inert,spherical,False,0.0,across,finite,False,False,False
+971,inert,spherical,False,0.0,across,finite,False,False,True
+972,inert,flat,True,1.0,none,settled,False,True,True
+973,inert,spherical,False,0.0,none,finite,False,True,True
+974,inert,hyperbolic,True,2.7049,across,too slow,,,
+975,inert,flat,True,1.0,across,settled,False,False,True
+976,inert,spherical,False,0.0,none,finite,False,True,True
+977,inert,spherical,False,0.0,none,finite,False,True,True
+978,inert,spherical,True,0.0,across,finite,False,False,True
+979,inert,flat,True,1.0,across,settled,False,False,False
+980,inert,hyperbolic,True,2.2009,across,not settled,False,False,True
+981,inert,spherical,False,0.0,none,finite,False,True,True
+982,inert,flat,True,1.0,with own copies only,not settled,False,False,False
+983,inert,spherical,False,0.0,none,finite,False,True,True
+984,inert,spherical,False,0.0,none,finite,False,True,True
+985,inert,flat,True,1.0,with own copies only,settled,False,True,True
+986,inert,spherical,False,0.0,none,finite,False,True,True
+987,inert,spherical,False,0.0,none,finite,False,True,True
+988,inert,spherical,False,0.0,other ray with two partners,finite,False,True,True
+989,inert,spherical,False,0.0,none,finite,False,True,True
+990,inert,spherical,True,0.0,other ray with two partners,finite,False,True,True
+991,inert,flat,True,1.0,with own copies only,settled,False,False,True
+992,inert,spherical,False,0.0,none,finite,False,True,True
+993,inert,spherical,False,0.0,other ray with two partners,finite,False,True,True
+994,inert,hyperbolic,True,2.0,other ray with two partners,not settled,False,True,True
+995,inert,spherical,False,0.0,across,finite,False,False,True
+996,inert,spherical,False,0.0,none,finite,False,True,True
+997,inert,spherical,False,0.0,across,finite,False,False,False
+998,inert,flat,True,1.0,none,settled,False,True,True
+999,inert,spherical,False,0.0,none,finite,False,True,True
+1000,inert,flat,True,1.0,none,not settled,False,True,True
+1001,inert,spherical,False,0.0,none,finite,False,True,True
+1002,inert,flat,True,1.0,none,settled,False,True,True
+1003,inert,spherical,False,0.0,none,finite,False,True,True
+1004,inert,flat,True,1.0,with own copies only,settled,True,False,True
+1005,inert,spherical,False,0.0,none,finite,False,True,True
+1006,inert,spherical,False,0.0,none,finite,False,True,True
+1007,inert,spherical,False,0.0,other ray with two partners,finite,False,True,True
+1008,inert,spherical,True,0.0,other ray with two partners,finite,False,True,True
+1009,inert,spherical,False,0.0,none,finite,False,True,True
+1010,inert,spherical,False,0.0,none,finite,False,True,True
+1011,inert,spherical,False,0.0,none,finite,False,True,True
+1012,inert,spherical,False,0.0,across,finite,False,False,True
+1013,inert,spherical,False,0.0,none,finite,False,True,True
+1014,inert,flat,True,1.0,none,settled,False,True,True
+1015,inert,spherical,False,0.0,none,finite,False,True,True
+1016,inert,spherical,False,0.0,none,finite,False,True,True
+1017,inert,spherical,False,0.0,none,finite,False,True,True
+1018,inert,flat,True,1.0,with own copies only,settled,True,True,True
+1019,inert,spherical,False,0.0,none,finite,False,True,True
+1020,inert,hyperbolic,True,2.0,other ray with two partners,settled,False,True,True
+1021,inert,spherical,False,0.0,none,finite,False,True,True
+1022,inert,spherical,False,0.0,none,finite,False,True,True
+1023,inert,spherical,False,0.0,none,finite,False,True,True
+1024,inert,spherical,False,0.0,none,finite,False,True,True
+1025,inert,spherical,False,0.0,none,finite,False,True,True
+1026,inert,flat,True,1.0,across,not settled,False,False,True
+1027,inert,spherical,False,0.0,none,finite,False,True,True
+1028,inert,spherical,False,0.0,none,finite,False,True,True
+1029,inert,spherical,False,0.0,none,finite,False,True,True
+1030,inert,spherical,True,0.0,other ray with two partners,finite,False,True,True
+1031,inert,spherical,False,0.0,none,finite,False,True,True
+1032,inert,hyperbolic,True,3.0,across,too slow,,,
+1033,inert,flat,True,1.0,across,not settled,True,False,True
+1034,inert,spherical,False,0.0,none,finite,False,True,True
+1035,inert,flat,True,1.0,with own copies only,settled,False,True,True
+1036,inert,hyperbolic,True,2.0,with own copies only,too slow,,,
+1037,inert,hyperbolic,True,2.0,with own copies only,too slow,,,
+1038,inert,flat,True,1.0,across,not settled,False,False,True
+1039,inert,flat,True,1.0,with own copies only,not settled,False,False,True
+1040,inert,spherical,False,0.0,none,finite,False,True,True
+1041,inert,flat,True,1.0,with own copies only,not settled,False,True,True
+1042,inert,hyperbolic,True,2.0,with own copies only,not settled,True,False,False
+1043,inert,flat,True,1.0,with own copies only,settled,False,False,True
+1044,inert,flat,True,1.0,across,not settled,False,False,True
+1045,inert,flat,True,1.0,with own copies only,settled,False,True,True
+1046,inert,spherical,False,0.0,none,finite,False,True,True
+1047,inert,spherical,False,0.0,none,finite,False,True,True
+1048,inert,spherical,False,0.0,none,finite,False,True,True
+1049,inert,spherical,False,0.0,none,finite,False,True,True
+1050,inert,spherical,False,0.0,none,finite,False,True,True
+1051,inert,spherical,False,0.0,none,finite,False,True,True
+1052,inert,spherical,False,0.0,other ray with two partners,finite,False,True,True
+1053,inert,flat,True,1.0,none,settled,False,True,True
+1054,inert,spherical,False,0.0,none,finite,False,True,True
+1055,inert,spherical,False,0.0,none,finite,False,True,True
+1056,inert,spherical,False,0.0,across,finite,False,False,True
+1057,inert,spherical,False,0.0,none,finite,False,True,True
+1058,inert,spherical,False,0.0,across,finite,False,False,False
+1059,inert,spherical,False,0.0,none,finite,False,True,True
+1060,inert,spherical,False,0.0,none,finite,False,True,True
+1061,inert,hyperbolic,True,1.4142,across,settled,False,False,True
+1062,inert,spherical,False,0.0,none,finite,False,True,True
+1063,inert,hyperbolic,True,4.0837,across,too slow,,,
+1064,inert,hyperbolic,True,1.4142,across,settled,False,False,False
+1065,inert,spherical,False,0.0,none,finite,False,True,True
+1066,inert,hyperbolic,True,3.8491,across,too slow,,,
+1067,inert,hyperbolic,True,2.0,across,not settled,False,False,True
+1068,inert,spherical,False,0.0,none,finite,False,True,True
+1069,inert,flat,True,1.0,with own copies only,settled,False,False,True
+1070,inert,spherical,False,0.0,none,finite,False,True,True
+1071,inert,flat,True,1.0,with own copies only,settled,False,True,True
+1072,inert,flat,True,1.0,with own copies only,not settled,False,False,True
+1073,inert,spherical,False,0.0,none,finite,False,True,True
+1074,inert,hyperbolic,True,3.0,across,too slow,,,
+1075,inert,flat,True,1.0,with own copies only,settled,False,False,True
+1076,inert,spherical,False,0.0,none,finite,False,True,True
+1077,inert,spherical,False,0.0,none,finite,False,True,True
+1078,inert,spherical,False,0.0,none,finite,False,True,True
+1079,inert,hyperbolic,True,3.0,across,too slow,,,
+1080,inert,spherical,False,0.0,none,finite,False,True,True
+1081,inert,flat,True,1.0,none,not settled,False,True,True
+1082,inert,flat,True,1.0,across,not settled,True,False,True
+1083,inert,flat,True,1.0,across,settled,False,False,True
+1084,inert,flat,True,1.0,other ray with two partners,not settled,False,True,True
+1085,inert,flat,True,1.0,across,not settled,False,False,False
+1086,inert,spherical,False,0.0,none,finite,False,True,True
+1087,inert,spherical,False,0.0,none,finite,False,True,True
+1088,inert,flat,True,1.0,with own copies only,not settled,False,True,True
+1089,inert,spherical,False,0.0,none,finite,False,True,True
+1090,inert,spherical,False,0.0,none,finite,False,True,True
+1091,inert,spherical,False,0.0,none,finite,False,True,True
+1092,inert,spherical,False,0.0,other ray with two partners,finite,False,True,True
+1093,inert,spherical,False,0.0,across,finite,False,False,True
+1094,inert,spherical,False,0.0,none,finite,False,True,True
+1095,inert,hyperbolic,True,2.4142,across,not settled,False,False,True
+1096,inert,flat,True,1.0,across,not settled,True,False,False
+1097,inert,hyperbolic,True,2.0,across,too slow,,,
+1098,inert,spherical,False,0.0,none,finite,False,True,True
+1099,inert,flat,True,1.0,across,settled,True,False,True
+1100,inert,hyperbolic,True,2.0,across,not settled,False,False,True
+1101,inert,hyperbolic,True,1.4142,across,settled,False,False,True
+1102,inert,spherical,False,0.0,none,finite,False,True,True
+1103,inert,flat,True,1.0,across,not settled,False,False,True
+1104,inert,spherical,False,0.0,across,finite,False,False,True
+1105,inert,spherical,False,0.0,other ray with two partners,finite,False,True,True
+1106,inert,flat,True,1.0,none,not settled,False,True,True
+1107,inert,flat,True,1.0,across,not settled,False,False,True
+1108,inert,flat,True,1.0,with own copies only,settled,True,False,True
+1109,inert,spherical,False,0.0,none,finite,False,True,True
+1110,inert,spherical,False,0.0,none,finite,False,True,True
+1111,inert,spherical,False,0.0,none,finite,False,True,True
+1112,inert,spherical,False,0.0,none,finite,False,True,True
+1113,inert,spherical,False,0.0,none,finite,False,True,True
+1114,inert,spherical,False,0.0,none,finite,False,True,True
+1115,inert,spherical,False,0.0,across,finite,False,False,True
+1116,inert,spherical,False,0.0,none,finite,False,True,True
+1117,inert,spherical,False,0.0,other ray with two partners,finite,False,True,True
+1118,inert,spherical,False,0.0,none,finite,False,True,True
+1119,inert,spherical,False,0.0,other ray with two partners,finite,False,True,True
+1120,inert,flat,True,1.0,with own copies only,settled,False,True,True
+1121,inert,flat,True,1.0,across,not settled,False,False,True
+1122,inert,spherical,False,0.0,none,finite,False,True,True
+1123,inert,spherical,False,0.0,none,finite,False,True,True
+1124,inert,flat,True,1.0,with own copies only,settled,False,False,True
+1125,inert,spherical,False,0.0,across,finite,False,False,True
+1126,inert,hyperbolic,True,2.0,other ray with two partners,settled,False,True,True
+1127,inert,spherical,False,0.0,none,finite,False,True,True
+1128,inert,flat,True,1.0,with own copies only,not settled,False,False,True
+1129,inert,flat,True,1.0,none,not settled,False,True,True
+1130,inert,spherical,False,0.0,none,finite,False,True,True
+1131,inert,spherical,False,0.0,none,finite,False,True,True
+1132,inert,spherical,False,0.0,none,finite,False,True,True
+1133,inert,flat,True,1.0,across,not settled,False,False,True
+1134,inert,flat,True,1.0,with own copies only,not settled,False,False,True
+1135,inert,hyperbolic,True,2.0,across,not settled,False,False,True
+1136,inert,spherical,False,0.0,none,finite,False,True,True
+1137,inert,spherical,False,0.0,none,finite,False,True,True
+1138,inert,spherical,False,0.0,none,finite,False,True,True
+1139,inert,spherical,False,0.0,none,finite,False,True,True
+1140,inert,flat,True,1.0,none,settled,False,True,True
+1141,inert,flat,True,1.0,across,not settled,False,False,True
+1142,inert,flat,True,1.0,with own copies only,settled,False,False,True
+1143,inert,spherical,False,0.0,none,finite,False,True,True
+1144,inert,spherical,False,0.0,none,finite,False,True,True
+1145,inert,spherical,True,0.0,other ray with two partners,finite,False,True,True
+1146,inert,spherical,True,0.0,other ray with two partners,finite,False,True,True
+1147,inert,spherical,False,0.0,none,finite,False,True,True
+1148,inert,hyperbolic,True,1.4142,other ray with two partners,settled,False,True,True
+1149,inert,spherical,False,0.0,none,finite,False,True,True
+1150,inert,hyperbolic,True,2.0,across,not settled,False,False,True
+1151,inert,spherical,False,0.0,none,finite,False,True,True
+1152,inert,flat,True,1.0,across,settled,False,False,True
+1153,inert,spherical,False,0.0,across,finite,False,False,True
+1154,inert,spherical,False,0.0,none,finite,False,True,True
+1155,inert,spherical,False,0.0,none,finite,False,True,True
+1156,inert,spherical,False,0.0,other ray with two partners,finite,False,True,True
+1157,inert,spherical,False,0.0,none,finite,False,True,True
+1158,inert,flat,True,1.0,with own copies only,not settled,False,True,True
+1159,inert,flat,True,1.0,none,not settled,False,True,True
+1160,inert,spherical,True,0.0,across,finite,False,False,False
+1161,inert,spherical,False,0.0,none,finite,False,True,True
+1162,inert,spherical,False,0.0,none,finite,False,True,True
+1163,inert,spherical,False,0.0,none,finite,False,True,True
+1164,inert,spherical,False,0.0,across,finite,False,False,False
+1165,inert,hyperbolic,True,2.0,across,settled,False,False,True
+1166,inert,spherical,False,0.0,none,finite,False,True,True
+1167,inert,spherical,False,0.0,none,finite,False,True,True
+1168,inert,flat,True,1.0,across,not settled,False,False,True
+1169,inert,spherical,False,0.0,across,finite,False,False,True
+1170,inert,flat,True,1.0,with own copies only,not settled,False,False,True
+1171,inert,spherical,False,0.0,across,finite,False,False,False
+1172,inert,spherical,False,0.0,other ray with two partners,finite,False,True,True
+1173,inert,flat,True,1.0,across,not settled,False,False,False
+1174,inert,flat,True,1.0,across,settled,False,False,True
+1175,inert,flat,True,1.0,none,settled,False,True,True
+1176,inert,flat,True,1.0,none,not settled,False,True,True
+1177,inert,spherical,False,0.0,none,finite,False,True,True
+1178,inert,flat,True,1.0,across,not settled,False,False,True
+1179,inert,spherical,False,0.0,across,finite,False,False,False
+1180,inert,spherical,False,0.0,none,finite,False,True,True
+1181,inert,flat,True,1.0,none,settled,False,True,True
+1182,inert,hyperbolic,True,3.2361,with own copies only,too slow,,,
+1183,inert,flat,True,1.0,with own copies only,not settled,False,False,True
+1184,inert,hyperbolic,True,2.0,other ray with two partners,settled,True,True,True
+1185,inert,hyperbolic,True,2.0,across,not settled,False,False,True
+1186,inert,hyperbolic,True,2.0,with own copies only,not settled,False,False,True
+1187,inert,flat,True,1.0,across,settled,False,False,True
+1188,inert,spherical,False,0.0,none,finite,False,True,True
+1189,inert,spherical,False,0.0,other ray with two partners,finite,False,True,True
+1190,inert,spherical,False,0.0,none,finite,False,True,True
+1191,inert,hyperbolic,True,1.618,across,too slow,,,
+1192,inert,spherical,False,0.0,none,finite,False,True,True
+1193,inert,hyperbolic,True,2.8751,with own copies only,too slow,,,
+1194,inert,spherical,False,0.0,none,finite,False,True,True
+1195,inert,flat,True,1.0,with own copies only,settled,False,False,True
+1196,inert,spherical,False,0.0,none,finite,False,True,True
+1197,inert,flat,True,1.0,other ray with two partners,settled,True,True,True
+1198,inert,spherical,False,0.0,across,finite,False,False,True
+1199,inert,hyperbolic,True,2.0,across,too slow,,,
+1200,inert,spherical,False,0.0,none,finite,False,True,True
+1201,inert,flat,True,1.0,with own copies only,settled,False,False,True
+1202,inert,spherical,False,0.0,none,finite,False,True,True
+1203,inert,flat,True,1.0,with own copies only,settled,False,False,True
+1204,inert,flat,True,1.0,with own copies only,settled,True,False,True
+1205,inert,spherical,False,0.0,across,finite,False,False,True
+1206,inert,flat,True,1.0,across,not settled,False,False,True
+1207,inert,flat,True,1.0,with own copies only,not settled,False,False,True
+1208,inert,spherical,False,0.0,none,finite,False,True,True
+1209,inert,spherical,False,0.0,across,finite,False,False,True
+1210,inert,spherical,False,0.0,none,finite,False,True,True
+1211,inert,flat,True,1.0,none,not settled,False,True,True
+1212,inert,flat,True,1.0,across,not settled,False,False,True
+1213,inert,spherical,False,0.0,across,finite,False,False,False
+1214,inert,spherical,False,0.0,other ray with two partners,finite,False,True,True
+1215,inert,hyperbolic,True,3.538,across,too slow,,,
+1216,inert,spherical,False,0.0,across,finite,False,False,True
+1217,inert,hyperbolic,True,2.0,other ray with two partners,settled,False,True,True
+1218,inert,spherical,False,0.0,across,finite,False,False,True
+1219,inert,hyperbolic,True,2.0,across,too slow,,,
+1220,inert,spherical,False,0.0,none,finite,False,True,True
+1221,inert,flat,True,1.0,with own copies only,not settled,False,False,True
+1222,inert,spherical,False,0.0,across,finite,False,False,True
+1223,inert,spherical,False,0.0,across,finite,False,False,False
+1224,inert,spherical,False,0.0,none,finite,False,True,True
+1225,inert,spherical,False,0.0,none,finite,False,True,True
+1226,inert,flat,True,1.0,none,not settled,False,True,True
+1227,inert,flat,True,1.0,with own copies only,settled,False,True,True
+1228,inert,hyperbolic,True,2.0,across,settled,False,False,True
+1229,inert,spherical,False,0.0,across,finite,False,False,True
+1230,inert,flat,True,1.0,across,not settled,True,False,True
+1231,inert,spherical,False,0.0,none,finite,False,True,True
+1232,inert,flat,True,1.0,with own copies only,settled,False,False,True
+1233,inert,flat,True,1.0,none,settled,True,True,True
+1234,inert,spherical,False,0.0,none,finite,False,True,True
+1235,inert,flat,True,1.0,with own copies only,settled,False,False,True
+1236,inert,flat,True,1.0,across,settled,False,False,True
+1237,inert,hyperbolic,True,1.618,with own copies only,settled,True,False,True
+1238,inert,spherical,False,0.0,none,finite,False,True,True
+1239,inert,flat,True,1.0,none,not settled,False,True,True
+1240,inert,spherical,False,0.0,none,finite,False,True,True
+1241,inert,spherical,False,0.0,none,finite,False,True,True
+1242,inert,spherical,False,0.0,other ray with two partners,finite,False,True,True
+1243,inert,spherical,False,0.0,other ray with two partners,finite,False,True,True
+1244,inert,spherical,False,0.0,none,finite,False,True,True
+1245,inert,flat,True,1.0,across,not settled,False,False,True
+1246,inert,flat,True,1.0,with own copies only,not settled,False,True,True
+1247,inert,flat,True,1.0,with own copies only,settled,False,False,True
+1248,inert,hyperbolic,True,2.0,other ray with two partners,settled,False,True,True
+1249,inert,flat,True,1.0,none,not settled,False,True,True
+1250,inert,spherical,False,0.0,none,finite,False,True,True
+1251,inert,spherical,False,0.0,across,finite,False,False,True
+1252,inert,spherical,False,0.0,none,finite,False,True,True
+1253,inert,flat,True,1.0,with own copies only,not settled,False,True,True
+1254,inert,spherical,False,0.0,other ray with two partners,finite,False,True,True
+1255,inert,spherical,False,0.0,across,finite,False,False,False
+1256,inert,flat,True,1.0,with own copies only,settled,False,False,True
+1257,inert,hyperbolic,True,2.0,with own copies only,settled,True,True,True
+1258,inert,flat,True,1.0,with own copies only,settled,False,False,True
+1259,inert,spherical,False,0.0,none,finite,False,True,True
+1260,inert,spherical,False,0.0,across,finite,False,False,True
+1261,inert,spherical,False,0.0,none,finite,False,True,True
+1262,inert,spherical,False,0.0,none,finite,False,True,True
+1263,inert,spherical,False,0.0,none,finite,False,True,True
+1264,inert,spherical,False,0.0,across,finite,False,False,True
+1265,inert,spherical,False,0.0,none,finite,False,True,True
+1266,inert,spherical,False,0.0,none,finite,False,True,True
+1267,inert,spherical,False,0.0,none,finite,False,True,True
+1268,inert,spherical,False,0.0,none,finite,False,True,True
+1269,inert,flat,True,1.0,across,not settled,False,False,True
+1270,inert,flat,True,1.0,across,settled,False,False,True
+1271,inert,flat,True,1.0,across,not settled,False,True,True
+1272,inert,flat,True,1.0,with own copies only,settled,False,False,True
+1273,inert,spherical,False,0.0,none,finite,False,True,True
+1274,inert,spherical,False,0.0,none,finite,False,True,True
+1275,inert,spherical,False,0.0,across,finite,False,False,True
+1276,inert,spherical,False,0.0,none,finite,False,True,True
+1277,inert,spherical,False,0.0,none,finite,False,True,True
+1278,inert,spherical,False,0.0,none,finite,False,True,True
+1279,inert,flat,True,1.0,across,settled,False,False,True
+1280,inert,spherical,False,0.0,none,finite,False,True,True
+1281,inert,spherical,False,0.0,none,finite,False,True,True
+1282,inert,flat,True,1.0,with own copies only,not settled,True,True,True
+1283,inert,flat,True,1.0,with own copies only,settled,False,False,True
+1284,inert,spherical,False,0.0,across,finite,False,False,False
+1285,inert,spherical,False,0.0,none,finite,False,True,True
+1286,inert,spherical,False,0.0,none,finite,False,True,True
+1287,inert,spherical,False,0.0,none,finite,False,True,True
+1288,inert,flat,True,1.0,none,not settled,False,True,True
+1289,inert,spherical,False,0.0,none,finite,False,True,True
+1290,inert,flat,True,1.0,with own copies only,settled,False,False,True
+1291,inert,spherical,True,0.0,other ray with two partners,finite,True,False,True
+1292,inert,flat,True,1.0,across,settled,False,False,False
+1293,inert,flat,True,1.0,across,not settled,False,False,True
+1294,inert,spherical,False,0.0,none,finite,False,True,True
+1295,inert,flat,True,1.0,none,settled,False,True,True
+1296,inert,spherical,False,0.0,none,finite,False,True,True
+1297,inert,spherical,False,0.0,none,finite,False,True,True
+1298,inert,hyperbolic,True,2.7321,across,not settled,False,False,False
+1299,inert,spherical,False,0.0,none,finite,False,True,True
+1300,inert,flat,True,1.0,across,not settled,False,False,True
+1301,inert,hyperbolic,True,2.0,with own copies only,not settled,True,False,True
+1302,inert,flat,True,1.0,across,not settled,False,False,True
+1303,inert,spherical,False,0.0,none,finite,False,True,True
+1304,inert,spherical,False,0.0,none,finite,False,True,True
+1305,inert,spherical,False,0.0,none,finite,False,True,True
+1306,inert,spherical,False,0.0,none,finite,False,True,True
+1307,inert,spherical,True,0.0,across,finite,False,False,False
+1308,inert,spherical,False,0.0,none,finite,False,True,True
+1309,inert,flat,True,1.0,with own copies only,settled,False,True,True
+1310,inert,flat,True,1.0,with own copies only,settled,False,False,True
+1311,inert,flat,True,1.0,across,not settled,True,True,True
+1312,inert,flat,True,1.0,across,settled,False,False,True
+1313,inert,spherical,False,0.0,across,finite,False,False,True
+1314,inert,spherical,False,0.0,across,finite,False,False,False
+1315,inert,spherical,False,0.0,none,finite,False,True,True
+1316,inert,flat,True,1.0,none,not settled,False,True,True
+1317,inert,flat,True,1.0,with own copies only,settled,False,False,True
+1318,inert,spherical,False,0.0,none,finite,False,True,True
+1319,inert,spherical,False,0.0,across,finite,False,False,True
+1320,inert,spherical,False,0.0,across,finite,False,False,True
+1321,inert,spherical,False,0.0,none,finite,False,True,True
+1322,inert,flat,True,1.0,across,settled,False,False,True
+1323,inert,flat,True,1.0,with own copies only,not settled,False,False,True
+1324,inert,spherical,False,0.0,none,finite,False,True,True
+1325,inert,hyperbolic,True,2.0,with own copies only,settled,False,False,True
+1326,inert,flat,True,1.0,none,settled,False,True,True
+1327,inert,spherical,False,0.0,none,finite,False,True,True
+1328,inert,hyperbolic,True,1.618,across,not settled,False,False,True
+1329,inert,spherical,False,0.0,none,finite,False,True,True
+1330,inert,spherical,False,0.0,across,finite,False,False,True
+1331,inert,spherical,False,0.0,none,finite,False,True,True
+1332,inert,flat,True,1.0,across,not settled,False,False,False
+1333,inert,spherical,False,0.0,none,finite,False,True,True
+1334,inert,spherical,False,0.0,none,finite,False,True,True
+1335,inert,spherical,False,0.0,none,finite,False,True,True
+1336,inert,spherical,False,0.0,none,finite,False,True,True
+1337,inert,spherical,False,0.0,none,finite,False,True,True
+1338,inert,spherical,False,0.0,other ray with two partners,finite,False,True,True
+1339,inert,spherical,False,0.0,none,finite,False,True,True
+1340,inert,spherical,False,0.0,none,finite,False,True,True
+1341,inert,hyperbolic,True,2.0,across,too slow,,,
+1342,inert,flat,True,1.0,across,settled,False,False,True
+1343,inert,hyperbolic,True,2.0,with own copies only,too slow,,,
+1344,inert,spherical,False,0.0,none,finite,False,True,True
+1345,inert,spherical,False,0.0,none,finite,False,True,True
+1346,inert,spherical,False,0.0,none,finite,False,True,True
+1347,inert,hyperbolic,True,2.0,with own copies only,settled,False,False,True
+1348,inert,flat,True,1.0,with own copies only,not settled,False,False,True
+1349,inert,spherical,False,0.0,none,finite,False,True,True
+1350,inert,spherical,False,0.0,none,finite,False,True,True
+1351,inert,spherical,False,0.0,none,finite,False,True,True
+1352,inert,spherical,False,0.0,none,finite,False,True,True
+1353,inert,flat,True,1.0,with own copies only,settled,False,False,True
+1354,inert,spherical,False,0.0,other ray with two partners,finite,False,True,True
+1355,inert,spherical,False,0.0,none,finite,False,True,True
+1356,inert,spherical,False,0.0,none,finite,False,True,True
+1357,inert,spherical,False,0.0,none,finite,False,True,True
+1358,inert,spherical,False,0.0,none,finite,False,True,True
+1359,inert,hyperbolic,True,2.0,across,settled,False,False,True
+1360,inert,spherical,False,0.0,none,finite,False,True,True
+1361,inert,spherical,False,0.0,none,finite,False,True,True
+1362,inert,spherical,False,0.0,across,finite,False,False,False
+1363,inert,spherical,False,0.0,none,finite,False,True,True
+1364,inert,flat,True,1.0,none,settled,True,True,True
+1365,inert,flat,True,1.0,with own copies only,not settled,False,False,True
+1366,inert,spherical,False,0.0,across,finite,False,False,True
+1367,inert,spherical,False,0.0,across,finite,False,False,True
+1368,inert,spherical,False,0.0,across,finite,False,False,True
+1369,inert,hyperbolic,True,2.0,with own copies only,settled,False,True,True
+1370,inert,flat,True,1.0,with own copies only,not settled,False,False,True
+1371,inert,flat,True,1.0,with own copies only,not settled,False,False,True
+1372,inert,flat,True,1.0,none,settled,False,True,True
+1373,inert,spherical,False,0.0,other ray with two partners,finite,False,True,True
+1374,inert,spherical,False,0.0,none,finite,False,True,True
+1375,inert,spherical,False,0.0,none,finite,False,True,True
+1376,inert,hyperbolic,True,2.6649,across,too slow,,,
+1377,inert,spherical,False,0.0,none,finite,False,True,True
+1378,inert,spherical,False,0.0,other ray with two partners,finite,False,True,True
+1379,inert,flat,True,1.0,none,not settled,False,True,True
+1380,inert,flat,True,1.0,across,not settled,False,False,True
+1381,inert,spherical,False,0.0,other ray with two partners,finite,False,True,True
+1382,inert,flat,True,1.0,across,settled,False,False,True
+1383,inert,spherical,False,0.0,none,finite,False,True,True
+1384,inert,flat,True,1.0,with own copies only,not settled,False,False,True
+1385,inert,spherical,False,0.0,none,finite,False,True,True
+1386,inert,spherical,False,0.0,across,finite,False,False,False
+1387,inert,spherical,False,0.0,none,finite,False,True,True
+1388,inert,hyperbolic,True,1.618,with own copies only,not settled,False,False,True
+1389,inert,spherical,False,0.0,none,finite,False,True,True
+1390,inert,spherical,False,0.0,none,finite,False,True,True
+1391,inert,flat,True,1.0,none,settled,False,True,True
+1392,inert,spherical,False,0.0,none,finite,False,True,True
+1393,inert,spherical,False,0.0,none,finite,False,True,True
+1394,inert,spherical,False,0.0,none,finite,False,True,True
+1395,inert,hyperbolic,True,1.618,across,not settled,False,False,True
+1396,inert,flat,True,1.0,none,settled,False,True,True
+1397,inert,flat,True,1.0,across,not settled,False,False,True
+1398,inert,spherical,False,0.0,none,finite,False,True,True
+1399,inert,flat,True,1.0,with own copies only,settled,False,True,True
+1400,inert,flat,True,1.0,none,settled,False,True,True
+1401,inert,spherical,False,0.0,none,finite,False,True,True
+1402,inert,flat,True,1.0,across,settled,True,False,True
+1403,inert,spherical,False,0.0,none,finite,False,True,True
+1404,inert,spherical,False,0.0,none,finite,False,True,True
+1405,inert,spherical,False,0.0,none,finite,False,True,True
+1406,inert,flat,True,1.0,with own copies only,not settled,False,False,True
+1407,inert,spherical,False,0.0,none,finite,False,True,True
+1408,inert,spherical,False,0.0,none,finite,False,True,True
+1409,inert,spherical,False,0.0,none,finite,False,True,True
+1410,inert,flat,True,1.0,with own copies only,settled,True,False,True
+1411,inert,flat,True,1.0,none,not settled,False,True,True
+1412,inert,hyperbolic,True,2.0,across,not settled,True,False,True
+1413,inert,hyperbolic,True,2.0,with own copies only,too slow,,,
+1414,inert,flat,True,1.0,none,not settled,False,True,True
+1415,inert,spherical,False,0.0,across,finite,False,False,False
+1416,inert,hyperbolic,True,2.0,other ray with two partners,settled,False,True,True
+1417,inert,spherical,False,0.0,none,finite,False,True,True
+1418,inert,flat,True,1.0,none,not settled,False,True,True
+1419,inert,flat,True,1.0,none,settled,False,True,True
+1420,inert,spherical,True,0.0,other ray with two partners,finite,False,True,True
+1421,inert,spherical,False,0.0,other ray with two partners,finite,False,True,True
+1422,inert,flat,True,1.0,none,settled,True,True,True
+1423,inert,spherical,False,0.0,across,finite,True,False,False
+1424,inert,flat,True,1.0,with own copies only,settled,False,True,True
+1425,inert,spherical,False,0.0,none,finite,False,True,True
+1426,inert,spherical,False,0.0,none,finite,False,True,True
+1427,inert,spherical,False,0.0,across,finite,False,False,False
+1428,inert,spherical,False,0.0,none,finite,False,True,True
+1429,inert,spherical,False,0.0,none,finite,False,True,True
+1430,inert,spherical,False,0.0,across,finite,False,False,True
+1431,inert,spherical,False,0.0,none,finite,False,True,True
+1432,inert,spherical,False,0.0,none,finite,False,True,True
+1433,inert,spherical,False,0.0,none,finite,False,True,True
+1434,inert,flat,True,1.0,across,settled,False,False,True
+1435,inert,spherical,False,0.0,none,finite,False,True,True
+1436,inert,spherical,False,0.0,other ray with two partners,finite,False,True,True
+1437,inert,spherical,False,0.0,none,finite,False,True,True
+1438,inert,flat,True,1.0,across,settled,False,False,False
+1439,inert,flat,True,1.0,none,settled,False,True,True
+1440,inert,spherical,False,0.0,none,finite,False,True,True
+1441,inert,spherical,False,0.0,across,finite,False,False,True
+1442,inert,flat,True,1.0,none,settled,False,True,True
+1443,inert,spherical,False,0.0,none,finite,False,True,True
+1444,inert,flat,True,1.0,across,settled,False,False,True
+1445,inert,spherical,False,0.0,none,finite,False,True,True
+1446,inert,spherical,False,0.0,none,finite,False,True,True
+1447,inert,flat,True,1.0,across,not settled,False,False,True
+1448,inert,flat,True,1.0,other ray with two partners,settled,False,True,True
+1449,inert,flat,True,1.0,across,settled,False,False,True
+1450,inert,flat,True,1.0,none,not settled,False,True,True
+1451,inert,spherical,False,0.0,other ray with two partners,finite,False,True,True
+1452,inert,spherical,False,0.0,none,finite,False,True,True
+1453,inert,flat,True,1.0,across,settled,False,False,True
+1454,inert,spherical,False,0.0,other ray with two partners,finite,False,True,True
+1455,inert,spherical,False,0.0,none,finite,False,True,True
+1456,inert,spherical,False,0.0,none,finite,False,True,True
+1457,inert,spherical,False,0.0,none,finite,False,True,True
+1458,inert,hyperbolic,True,2.0,with own copies only,too slow,,,
+1459,inert,spherical,False,0.0,other ray with two partners,finite,False,True,True
+1460,inert,flat,True,1.0,none,not settled,False,True,True
+1461,inert,flat,True,1.0,across,settled,False,False,True
+1462,inert,spherical,False,0.0,other ray with two partners,finite,False,True,True
+1463,inert,flat,True,1.0,none,not settled,False,True,True
+1464,inert,spherical,False,0.0,none,finite,False,True,True
+1465,inert,hyperbolic,True,2.0,with own copies only,settled,False,True,True
+1466,inert,hyperbolic,True,2.0,with own copies only,settled,False,False,True
+1467,inert,spherical,False,0.0,none,finite,False,True,True
+1468,inert,flat,True,1.0,across,not settled,False,False,True
+1469,inert,spherical,False,0.0,none,finite,False,True,True
+1470,inert,spherical,False,0.0,none,finite,False,True,True
+1471,inert,spherical,False,0.0,none,finite,False,True,True
+1472,inert,spherical,False,0.0,across,finite,False,False,False
+1473,inert,flat,True,1.0,none,settled,True,True,True
+1474,inert,spherical,False,0.0,across,finite,False,False,True
+1475,inert,hyperbolic,True,1.8393,across,not settled,False,False,True
+1476,inert,spherical,False,0.0,none,finite,False,True,True
+1477,inert,spherical,False,0.0,across,finite,False,False,True
+1478,inert,spherical,False,0.0,across,finite,False,False,True
+1479,inert,spherical,False,0.0,none,finite,False,True,True
+1480,inert,flat,True,1.0,with own copies only,not settled,False,False,True
+1481,inert,spherical,False,0.0,none,finite,False,True,True
+1482,inert,spherical,False,0.0,none,finite,False,True,True
+1483,inert,spherical,False,0.0,none,finite,False,True,True
+1484,inert,hyperbolic,True,1.618,across,not settled,False,False,False
+1485,inert,flat,True,1.0,with own copies only,not settled,False,False,True
+1486,inert,flat,True,1.0,with own copies only,settled,False,True,True
+1487,inert,spherical,False,0.0,none,finite,False,True,True
+1488,inert,flat,True,1.0,with own copies only,settled,False,False,True
+1489,inert,spherical,False,0.0,none,finite,False,True,True
+1490,inert,spherical,False,0.0,none,finite,False,True,True
+1491,inert,spherical,False,0.0,none,finite,False,True,True
+1492,inert,hyperbolic,True,1.618,with own copies only,too slow,,,
+1493,inert,flat,True,1.0,none,not settled,False,True,True
+1494,inert,spherical,True,0.0,across,finite,False,True,True
+1495,inert,hyperbolic,True,1.618,across,settled,False,False,True
+1496,inert,spherical,False,0.0,across,finite,False,False,True
+1497,inert,hyperbolic,True,1.618,across,not settled,False,False,True
+1498,inert,spherical,False,0.0,across,finite,False,False,True
+1499,inert,spherical,False,0.0,none,finite,False,True,True
+1500,inert,spherical,False,0.0,across,finite,False,False,True

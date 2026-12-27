@@ -1,0 +1,11 @@
+level,mode,pieces,sign_variables,shared_faces,satisfiable,solutions_level1
+1,fused,10,14,,True,96
+1,attracted,10,46,13,True,96
+2,fused,84,55,,True,
+2,attracted,84,380,150,True,
+3,fused,680,285,,True,
+3,attracted,680,3064,1372,True,
+0,fused, triangle rule + opposite base corners of every pyramid,,,,False,
+1,fused, triangle rule + opposite base corners of every pyramid,,,,False,
+2,fused, triangle rule + opposite base corners of every pyramid,,,,False,
+3,fused, triangle rule + opposite base corners of every pyramid,,,,False,

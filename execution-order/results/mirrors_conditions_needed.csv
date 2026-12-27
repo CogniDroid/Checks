@@ -1,0 +1,29 @@
+base,variant,split,max partners,a,b,same with counts,joint kinds,staged kinds
+late clash,no mirror,A+M first,1,False,False,False,0,2
+late clash,no mirror,M+B first,1,True,True,True,0,0
+late clash,mirror m Z on star A,A+M first,1,False,False,False,0,2
+late clash,mirror m Z on star A,M+B first,1,True,True,True,0,0
+late clash,mirror m (shared var) on star A,A+M first,1,False,False,False,0,2
+late clash,mirror m (shared var) on star A,M+B first,1,True,True,True,0,0
+late clash,mirror m Z on star M,A+M first,1,False,False,False,0,2
+late clash,mirror m Z on star M,M+B first,1,True,True,True,0,0
+late clash,mirror m (shared var) on star M,A+M first,1,False,False,False,0,2
+late clash,mirror m (shared var) on star M,M+B first,1,True,True,True,0,0
+late clash,mirror m Z on star B,A+M first,1,False,False,False,0,2
+late clash,mirror m Z on star B,M+B first,1,True,True,True,0,0
+late clash,mirror m (shared var) on star B,A+M first,1,False,False,False,0,2
+late clash,mirror m (shared var) on star B,M+B first,1,True,True,True,0,0
+vanished (H2),no mirror,A+M first,1,True,True,True,0,0
+vanished (H2),no mirror,M+B first,1,True,False,False,0,1
+vanished (H2),mirror m Z on star A,A+M first,1,True,True,True,0,0
+vanished (H2),mirror m Z on star A,M+B first,1,True,False,False,0,3
+vanished (H2),mirror m (shared var) on star A,A+M first,1,True,True,True,0,0
+vanished (H2),mirror m (shared var) on star A,M+B first,1,True,False,False,0,3
+vanished (H2),mirror m Z on star M,A+M first,1,True,True,True,0,0
+vanished (H2),mirror m Z on star M,M+B first,1,True,False,False,0,1
+vanished (H2),mirror m (shared var) on star M,A+M first,1,True,True,True,0,0
+vanished (H2),mirror m (shared var) on star M,M+B first,1,True,False,False,0,1
+vanished (H2),mirror m Z on star B,A+M first,1,True,True,True,0,0
+vanished (H2),mirror m Z on star B,M+B first,1,True,False,False,0,1
+vanished (H2),mirror m (shared var) on star B,A+M first,1,True,True,True,0,0
+vanished (H2),mirror m (shared var) on star B,M+B first,1,True,False,False,0,1

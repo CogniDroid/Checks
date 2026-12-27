@@ -1,0 +1,4 @@
+grid,points,triangles,triangle_rule_alone,with_opposite_reversed
+16-cell,8,32,True,False
+24-cell,24,96,True,False
+600-cell,120,1200,False,False

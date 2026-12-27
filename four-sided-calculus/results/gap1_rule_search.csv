@@ -1,0 +1,474 @@
+name,kind,moves_odd,linear,verdict,mll_example,cut_example,links,link_example
+turn every formula of the sequent 1 side(s),moves formulas (whole sequent),True,True,proves something new in MLL,⊢ (p ⊗ ∼p)@0,,False,
+turn every formula of the sequent 2 side(s),moves formulas (whole sequent),False,True,proves something new in MLL,⊢ (p ⊗ ∼p)@0,,False,
+turn every formula of the sequent 3 side(s),moves formulas (whole sequent),True,True,proves something new in MLL,⊢ (p ⊗ ∼p)@0,,False,
+move one formula 1 side(s),moves a formula,True,True,proves something new in MLL,"⊢ p@2, p@2",,,(closure exploded)
+move one formula 2 side(s),moves a formula,False,True,proves something new in MLL,⊢ (∼p ⅋ ∼p)@0,,False,
+move one formula 3 side(s),moves a formula,True,True,proves something new in MLL,"⊢ p@2, p@2",,,(closure exploded)
+"from 0(A,B) infer 0(A~0,B~1)",reshapes a formula,True,True,proves something new in MLL,⊢ ((q ⅋ ∼q) ⅋ (q ⊗ q))@0,,True,⊢ ((p ⊙′ (∼hp ⊗ ∼hp)) ⅋ hp)@0 derivable; ⊢ ((p ⊙′ (∼hq ⊗ ∼hq)) ⅋ hq)@0 not
+"from 0(A,B) infer 0(A~0,B~2)",reshapes a formula,False,True,proves something new in MLL,⊢ (((q ⊗ q) ⅋ ∼q) ⅋ q)@0,,False,
+"from 0(A,B) infer 0(A~0,B~3)",reshapes a formula,True,True,proves something new in MLL,⊢ ((q ⅋ ∼q) ⅋ (q ⊗ q))@0,,True,⊢ ((p ⊙′ (∼hp ⊗ ∼hp)) ⅋ hp)@0 derivable; ⊢ ((p ⊙′ (∼hq ⊗ ∼hq)) ⅋ hq)@0 not
+"from 0(A,B) infer 0(A~1,B~0)",reshapes a formula,True,True,proves something new in MLL,⊢ ((q ⅋ ∼q) ⅋ (q ⊗ q))@0,,True,⊢ ((hp ⊗ (∼p ⊙′ p)) ⅋ p)@0 derivable; ⊢ ((hq ⊗ (∼p ⊙′ p)) ⅋ p)@0 not
+"from 0(A,B) infer 0(A~1,B~1)",reshapes a formula,True,True,proves something new in MLL,⊢ ((p ⅋ (p ⊗ q)) ⅋ q)@0,,True,⊢ (((hp ⊗ p) ⅋ p) ⊙′ ∼hp)@0 derivable; ⊢ (((hq ⊗ p) ⅋ p) ⊙′ ∼hq)@0 not
+"from 0(A,B) infer 0(A~1,B~2)",reshapes a formula,True,True,proves something new in MLL,⊢ ((q ⅋ ∼q) ⅋ (q ⊗ q))@0,,True,"⊢ p@2, ((hp ⊗ hp) ⅋ hp)@0 derivable; ⊢ p@2, ((hq ⊗ hq) ⅋ hq)@0 not"
+"from 0(A,B) infer 0(A~1,B~3)",reshapes a formula,True,True,proves something new in MLL,⊢ ((p ⅋ (p ⊗ q)) ⅋ q)@0,,True,⊢ ((hp ⊗ (∼p ⊙′ p)) ⅋ p)@0 derivable; ⊢ ((hq ⊗ (∼p ⊙′ p)) ⅋ p)@0 not
+"from 0(A,B) infer 0(A~2,B~0)",reshapes a formula,False,True,proves something new in MLL,⊢ (((q ⊗ q) ⅋ ∼q) ⅋ q)@0,,False,
+"from 0(A,B) infer 0(A~2,B~1)",reshapes a formula,True,True,proves something new in MLL,⊢ ((q ⅋ ∼q) ⅋ (q ⊗ q))@0,,True,"⊢ p@2, ((hp ⊗ hp) ⅋ hp)@0 derivable; ⊢ p@2, ((hq ⊗ hq) ⅋ hq)@0 not"
+"from 0(A,B) infer 0(A~2,B~2)",reshapes a formula,False,True,proves something new in MLL,⊢ ((p ⅋ (p ⊗ q)) ⅋ q)@0,,False,
+"from 0(A,B) infer 0(A~2,B~3)",reshapes a formula,True,True,proves something new in MLL,⊢ ((q ⅋ ∼q) ⅋ (q ⊗ q))@0,,True,"⊢ p@2, ((hp ⊗ hp) ⅋ hp)@0 derivable; ⊢ p@2, ((hq ⊗ hq) ⅋ hq)@0 not"
+"from 0(A,B) infer 0(A~3,B~0)",reshapes a formula,True,True,proves something new in MLL,⊢ ((q ⅋ ∼q) ⅋ (q ⊗ q))@0,,True,⊢ ((hp ⊗ (∼p ⊙′ p)) ⅋ p)@0 derivable; ⊢ ((hq ⊗ (∼p ⊙′ p)) ⅋ p)@0 not
+"from 0(A,B) infer 0(A~3,B~1)",reshapes a formula,True,True,proves something new in MLL,⊢ ((p ⅋ (p ⊗ q)) ⅋ q)@0,,True,⊢ ((hp ⊗ (∼p ⊙′ p)) ⅋ p)@0 derivable; ⊢ ((hq ⊗ (∼p ⊙′ p)) ⅋ p)@0 not
+"from 0(A,B) infer 0(A~3,B~2)",reshapes a formula,True,True,proves something new in MLL,⊢ ((q ⅋ ∼q) ⅋ (q ⊗ q))@0,,True,"⊢ p@2, ((hp ⊗ hp) ⅋ hp)@0 derivable; ⊢ p@2, ((hq ⊗ hq) ⅋ hq)@0 not"
+"from 0(A,B) infer 0(A~3,B~3)",reshapes a formula,True,True,proves something new in MLL,⊢ ((p ⅋ (p ⊗ q)) ⅋ q)@0,,True,⊢ (((hp ⊗ p) ⅋ p) ⊙′ ∼hp)@0 derivable; ⊢ (((hq ⊗ p) ⅋ p) ⊙′ ∼hq)@0 not
+"from 0(A,B) infer 1(A~0,B~0)",changes a connective,False,True,harmless (no link),,,False,
+"from 0(A,B) infer 1(A~0,B~1)",reshapes a formula,True,True,proves something new in MLL,⊢ ((p ⊙ (p ⊗ ∼p)) ⊙′ ∼p)@0,,True,⊢ ((∼p ⊙′ (∼p ⊙ hp)) ⊙′ p)@0 derivable; ⊢ ((∼p ⊙′ (∼p ⊙ hq)) ⊙′ p)@0 not
+"from 0(A,B) infer 1(A~0,B~2)",reshapes a formula,False,True,proves something new in MLL,⊢ (((p ⅋ ∼p) ⊙ q) ⅋ q)@0,,False,
+"from 0(A,B) infer 1(A~0,B~3)",reshapes a formula,True,True,proves something new in MLL,⊢ ((q ⊙′ ∼q) ⊙ (q ⊙ ∼q))@0,,True,⊢ (p ⊙′ (∼hp ⅋ (∼p ⊙ p)))@0 derivable; ⊢ (p ⊙′ (∼hq ⅋ (∼p ⊙ p)))@0 not
+"from 0(A,B) infer 1(A~1,B~0)",reshapes a formula,True,True,proves something new in MLL,⊢ ((∼p ⊗ p) ⊙ (∼q ⊙′ q))@0,,True,"⊢ (∼hp ⊙ hp)@0, (∼hp ⊙′ p)@0 derivable; ⊢ (∼hq ⊙ hq)@0, (∼hq ⊙′ p)@0 not"
+"from 0(A,B) infer 1(A~1,B~1)",moves a formula (shape-restricted),True,True,proves something new in MLL,⊢ ((∼p ⊗ p) ⊙ (∼q ⊙′ q))@0,,True,⊢ ((hp ⊙ ∼hp) ⅋ (∼p ⊙′ p))@0 derivable; ⊢ ((hq ⊙ ∼hq) ⅋ (∼p ⊙′ p))@0 not
+"from 0(A,B) infer 1(A~1,B~2)",reshapes a formula,True,True,proves something new in MLL,⊢ (((p ⊗ ∼p) ⊙ ∼q) ⅋ ∼q)@0,,True,⊢ (p ⊙′ (∼hp ⅋ (∼p ⊙ p)))@0 derivable; ⊢ (p ⊙′ (∼hq ⅋ (∼p ⊙ p)))@0 not
+"from 0(A,B) infer 1(A~1,B~3)",reshapes a formula,True,True,proves something new in MLL,⊢ ((q ⊙′ ∼q) ⊙ (q ⊙ ∼q))@0,,True,⊢ ((hp ⊙′ (p ⊙ p)) ⅋ ∼hp)@0 derivable; ⊢ ((hq ⊙′ (p ⊙ p)) ⅋ ∼hq)@0 not
+"from 0(A,B) infer 1(A~2,B~0)",reshapes a formula,False,True,proves something new in MLL,⊢ ((∼q ⊙ ∼q) ⅋ (q ⊙′ ∼q))@0,,False,
+"from 0(A,B) infer 1(A~2,B~1)",reshapes a formula,True,True,proves something new in MLL,⊢ ((∼p ⊗ p) ⊙ (∼q ⊙′ q))@0,,True,⊢ ((hp ⊙′ ∼hp) ⅋ (∼hp ⊙ p))@0 derivable; ⊢ ((hq ⊙′ ∼hq) ⅋ (∼hq ⊙ p))@0 not
+"from 0(A,B) infer 1(A~2,B~2)",reshapes a formula,False,True,proves something new in MLL,⊢ (((p ⊗ ∼p) ⊙ ∼q) ⅋ ∼q)@0,,False,
+"from 0(A,B) infer 1(A~2,B~3)",reshapes a formula,True,True,proves something new in MLL,⊢ (q ⊙′ (q ⊙ (p ⅋ ∼p)))@0,,True,⊢ ((p ⊙ p) ⅋ (p ⊙′ ∼hp))@0 derivable; ⊢ ((p ⊙ p) ⅋ (p ⊙′ ∼hq))@0 not
+"from 0(A,B) infer 1(A~3,B~0)",reshapes a formula,True,True,proves something new in MLL,⊢ (q ⅋ ((∼p ⊙ p) ⊙ ∼q))@0,,True,⊢ (((hp ⊙ hp) ⊙′ ∼hp) ⅋ p)@0 derivable; ⊢ (((hq ⊙ hq) ⊙′ ∼hq) ⅋ p)@0 not
+"from 0(A,B) infer 1(A~3,B~1)",reshapes a formula,True,True,proves something new in MLL,⊢ ((q ⅋ ∼q) ⊙ (∼p ⊗ p))@0,,True,⊢ ((hp ⊙′ (p ⊙ p)) ⅋ ∼hp)@0 derivable; ⊢ ((hq ⊙′ (p ⊙ p)) ⅋ ∼hq)@0 not
+"from 0(A,B) infer 1(A~3,B~2)",reshapes a formula,True,True,proves something new in MLL,⊢ (((p ⅋ ∼p) ⊙ q) ⅋ q)@0,,True,⊢ ((p ⊙ p) ⅋ (p ⊙′ ∼hp))@0 derivable; ⊢ ((p ⊙ p) ⅋ (p ⊙′ ∼hq))@0 not
+"from 0(A,B) infer 1(A~3,B~3)",reshapes a formula,True,True,proves something new in MLL,⊢ ((q ⅋ ∼q) ⊙ (∼q ⊙ q))@0,,True,⊢ ((hp ⊙ ∼hp) ⅋ (∼p ⊙′ p))@0 derivable; ⊢ ((hq ⊙ ∼hq) ⅋ (∼p ⊙′ p))@0 not
+"from 0(A,B) infer 2(A~0,B~0)",changes a connective,False,True,proves something new in MLL,⊢ (p ⅋ ((q ⅋ ∼p) ⅋ ∼q))@0,,False,
+"from 0(A,B) infer 2(A~0,B~1)",reshapes a formula,True,True,proves something new in MLL,⊢ ((q ⅋ (p ⊗ ∼p)) ⅋ ∼q)@0,,True,⊢ (∼p ⅋ ((∼p ⅋ hp) ⊙′ p))@0 derivable; ⊢ (∼p ⅋ ((∼p ⅋ hq) ⊙′ p))@0 not
+"from 0(A,B) infer 2(A~0,B~2)",reshapes a formula,False,True,proves something new in MLL,⊢ (∼p ⅋ ((∼p ⅋ p) ⅋ ∼p))@0,,False,
+"from 0(A,B) infer 2(A~0,B~3)",reshapes a formula,True,True,proves something new in MLL,⊢ (∼q ⅋ (q ⅋ (q ⅋ ∼q)))@0,,True,⊢ (((∼p ⅋ p) ⅋ ∼hp) ⅋ ∼p)@0 derivable; ⊢ (((∼p ⅋ p) ⅋ ∼hq) ⅋ ∼p)@0 not
+"from 0(A,B) infer 2(A~1,B~0)",reshapes a formula,True,True,proves something new in MLL,⊢ (p ⅋ ((q ⊗ ∼q) ⅋ ∼p))@0,,True,"⊢ (∼hp ⅋ ∼hp)@0, (hp ⊙′ p)@0 derivable; ⊢ (∼hq ⅋ ∼hq)@0, (hq ⊙′ p)@0 not"
+"from 0(A,B) infer 2(A~1,B~1)",reshapes a formula,True,True,proves something new in MLL,⊢ ((∼q ⊗ q) ⅋ (p ⊗ ∼p))@0,,True,⊢ (∼hp ⊙′ (p ⊙′ (∼p ⅋ ∼hp)))@0 derivable; ⊢ (∼hq ⊙′ (p ⊙′ (∼p ⅋ ∼hq)))@0 not
+"from 0(A,B) infer 2(A~1,B~2)",reshapes a formula,True,True,proves something new in MLL,⊢ (q ⅋ ((∼p ⊗ p) ⅋ q))@0,,True,⊢ (p ⊙′ (∼hp ⅋ (∼p ⊙ p)))@0 derivable; ⊢ (p ⊙′ (∼hq ⅋ (∼p ⊙ p)))@0 not
+"from 0(A,B) infer 2(A~1,B~3)",reshapes a formula,True,True,proves something new in MLL,⊢ ((∼q ⊗ q) ⅋ (p ⅋ ∼p))@0,,True,⊢ (p ⊙′ (∼hp ⅋ (∼p ⊙ p)))@0 derivable; ⊢ (p ⊙′ (∼hq ⅋ (∼p ⊙ p)))@0 not
+"from 0(A,B) infer 2(A~2,B~0)",reshapes a formula,False,True,proves something new in MLL,⊢ (((∼q ⅋ ∼p) ⅋ p) ⅋ ∼q)@0,,False,
+"from 0(A,B) infer 2(A~2,B~1)",reshapes a formula,True,True,proves something new in MLL,⊢ ((p ⅋ (∼q ⊗ q)) ⅋ p)@0,,True,⊢ (((hp ⅋ p) ⅋ hp) ⅋ hp)@0 derivable; ⊢ (((hq ⅋ p) ⅋ hq) ⅋ hq)@0 not
+"from 0(A,B) infer 2(A~2,B~2)",moves a formula (shape-restricted),False,True,proves something new in MLL,⊢ (q ⅋ ((∼p ⊗ p) ⅋ q))@0,,False,
+"from 0(A,B) infer 2(A~2,B~3)",reshapes a formula,True,True,proves something new in MLL,⊢ (p ⅋ (p ⅋ (q ⅋ ∼q)))@0,,True,⊢ (∼p ⅋ ((∼p ⅋ hp) ⊙′ p))@0 derivable; ⊢ (∼p ⅋ ((∼p ⅋ hq) ⊙′ p))@0 not
+"from 0(A,B) infer 2(A~3,B~0)",reshapes a formula,True,True,proves something new in MLL,⊢ (((p ⅋ ∼p) ⅋ q) ⅋ ∼q)@0,,True,"⊢ (p ⅋ ∼p)@0, (∼hp ⅋ p)@0 derivable; ⊢ (p ⅋ ∼p)@0, (∼hq ⅋ p)@0 not"
+"from 0(A,B) infer 2(A~3,B~1)",reshapes a formula,True,True,proves something new in MLL,⊢ ((∼p ⅋ p) ⅋ (∼q ⊗ q))@0,,True,⊢ ((p ⅋ p) ⊙′ (hp ⊙′ ∼hp))@0 derivable; ⊢ ((p ⅋ p) ⊙′ (hq ⊙′ ∼hq))@0 not
+"from 0(A,B) infer 2(A~3,B~2)",reshapes a formula,True,True,proves something new in MLL,⊢ (∼p ⅋ ((∼p ⅋ p) ⅋ ∼p))@0,,True,"⊢ (p ⅋ ∼p)@0, (∼hp ⅋ p)@0 derivable; ⊢ (p ⅋ ∼p)@0, (∼hq ⅋ p)@0 not"
+"from 0(A,B) infer 2(A~3,B~3)",reshapes a formula,True,True,proves something new in MLL,⊢ ((∼q ⅋ q) ⅋ (p ⅋ ∼p))@0,,True,⊢ (((∼p ⅋ p) ⅋ ∼hp) ⅋ ∼p)@0 derivable; ⊢ (((∼p ⅋ p) ⅋ ∼hq) ⅋ ∼p)@0 not
+"from 0(A,B) infer 3(A~0,B~0)",changes a connective,False,True,proves something new in MLL,⊢ ((∼p ⊙′ q) ⊙′ (p ⊙′ ∼q))@0,,False,
+"from 0(A,B) infer 3(A~0,B~1)",reshapes a formula,True,True,proves something new in MLL,⊢ ((∼p ⊙′ (q ⊙′ ∼q)) ⅋ p)@0,,True,⊢ ((p ⅋ (∼p ⊙′ ∼hp)) ⅋ p)@0 derivable; ⊢ ((p ⅋ (∼p ⊙′ ∼hq)) ⅋ p)@0 not
+"from 0(A,B) infer 3(A~0,B~2)",reshapes a formula,False,True,proves something new in MLL,⊢ (∼q ⅋ (q ⊙′ (q ⊙′ q)))@0,,False,
+"from 0(A,B) infer 3(A~0,B~3)",reshapes a formula,True,True,proves something new in MLL,⊢ ((p ⊙′ (q ⊙ ∼q)) ⅋ ∼p)@0,,True,"⊢ (∼hp ⅋ ∼hp)@0, (hp ⊙′ p)@0 derivable; ⊢ (∼hq ⅋ ∼hq)@0, (hq ⊙′ p)@0 not"
+"from 0(A,B) infer 3(A~1,B~0)",reshapes a formula,True,True,proves something new in MLL,⊢ ((p ⊙′ ∼p) ⊙′ (p ⅋ ∼p))@0,,True,⊢ (((hp ⊙′ ∼p) ⊙′ p) ⅋ ∼p)@0 derivable; ⊢ (((hq ⊙′ ∼p) ⊙′ p) ⅋ ∼p)@0 not
+"from 0(A,B) infer 3(A~1,B~1)",reshapes a formula,True,True,proves something new in MLL,⊢ ((q ⊗ ∼q) ⊙′ (∼p ⊗ p))@0,,True,⊢ ((∼p ⅋ (∼p ⊙′ hp)) ⊙′ ∼hp)@0 derivable; ⊢ ((∼p ⅋ (∼p ⊙′ hq)) ⊙′ ∼hq)@0 not
+"from 0(A,B) infer 3(A~1,B~2)",reshapes a formula,True,True,proves something new in MLL,⊢ ((∼p ⊗ p) ⊙′ (∼p ⊙ p))@0,,True,⊢ (hp ⅋ (p ⅋ (p ⊙′ p)))@0 derivable; ⊢ (hq ⅋ (p ⅋ (p ⊙′ p)))@0 not
+"from 0(A,B) infer 3(A~1,B~3)",reshapes a formula,True,True,proves something new in MLL,⊢ ((∼p ⊗ p) ⊙′ (∼p ⊙ p))@0,,True,⊢ (((hp ⊙′ ∼hp) ⊙′ ∼p) ⅋ hp)@0 derivable; ⊢ (((hq ⊙′ ∼hq) ⊙′ ∼p) ⅋ hq)@0 not
+"from 0(A,B) infer 3(A~2,B~0)",reshapes a formula,False,True,proves something new in MLL,⊢ (∼q ⅋ (q ⊙′ (q ⊙′ q)))@0,,False,
+"from 0(A,B) infer 3(A~2,B~1)",reshapes a formula,True,True,proves something new in MLL,⊢ (p ⊙′ (p ⊙′ (p ⊗ ∼p)))@0,,True,⊢ (hp ⅋ (p ⅋ (p ⊙′ p)))@0 derivable; ⊢ (hq ⅋ (p ⅋ (p ⊙′ p)))@0 not
+"from 0(A,B) infer 3(A~2,B~2)",reshapes a formula,False,True,proves something new in MLL,⊢ (((q ⊙′ p) ⅋ p) ⊙′ q)@0,,False,
+"from 0(A,B) infer 3(A~2,B~3)",reshapes a formula,True,True,proves something new in MLL,⊢ ((p ⊙′ (q ⅋ ∼q)) ⊙′ p)@0,,True,⊢ (((hp ⊙′ hp) ⊙′ p) ⅋ hp)@0 derivable; ⊢ (((hq ⊙′ hq) ⊙′ p) ⅋ hq)@0 not
+"from 0(A,B) infer 3(A~3,B~0)",reshapes a formula,True,True,proves something new in MLL,⊢ ((∼q ⊙ q) ⊙′ (p ⊙′ ∼p))@0,,True,⊢ ((p ⊙′ (p ⅋ ∼p)) ⊙′ ∼hp)@0 derivable; ⊢ ((p ⊙′ (p ⅋ ∼p)) ⊙′ ∼hq)@0 not
+"from 0(A,B) infer 3(A~3,B~1)",reshapes a formula,True,True,proves something new in MLL,⊢ ((∼q ⊙ q) ⊙′ (p ⊙′ ∼p))@0,,True,⊢ ((p ⅋ p) ⊙′ (hp ⊙′ ∼hp))@0 derivable; ⊢ ((p ⅋ p) ⊙′ (hq ⊙′ ∼hq))@0 not
+"from 0(A,B) infer 3(A~3,B~2)",reshapes a formula,True,True,proves something new in MLL,⊢ (q ⅋ ((∼q ⅋ q) ⊙′ q))@0,,True,⊢ (((hp ⊙′ hp) ⊙′ p) ⅋ hp)@0 derivable; ⊢ (((hq ⊙′ hq) ⊙′ p) ⅋ hq)@0 not
+"from 0(A,B) infer 3(A~3,B~3)",moves a formula (shape-restricted),True,True,proves something new in MLL,⊢ ((p ⅋ ∼p) ⊙′ (q ⊙ ∼q))@0,,True,⊢ ((p ⊙′ (p ⅋ ∼p)) ⊙′ ∼hp)@0 derivable; ⊢ ((p ⊙′ (p ⅋ ∼p)) ⊙′ ∼hq)@0 not
+"from 1(A,B) infer 0(A~0,B~0)",changes a connective,False,True,harmless (no link),,,False,
+"from 1(A,B) infer 0(A~0,B~1)",reshapes a formula,True,True,proves something new in MLL,⊢ ((∼q ⅋ q) ⊗ (∼p ⊗ p))@0,,True,⊢ ((p ⊙′ (∼hp ⊗ ∼hp)) ⅋ hp)@0 derivable; ⊢ ((p ⊙′ (∼hq ⊗ ∼hq)) ⅋ hq)@0 not
+"from 1(A,B) infer 0(A~0,B~2)",reshapes a formula,False,True,proves something new in MLL,⊢ (((q ⊗ q) ⅋ ∼q) ⅋ q)@0,,False,
+"from 1(A,B) infer 0(A~0,B~3)",reshapes a formula,True,True,proves something new in MLL,⊢ (∼p ⅋ (p ⊗ (q ⊙ ∼q)))@0,,True,"⊢ p@0, (∼p ⊙′ (p ⊗ hp))@0 derivable; ⊢ p@0, (∼p ⊙′ (p ⊗ hq))@0 not"
+"from 1(A,B) infer 0(A~1,B~0)",reshapes a formula,True,True,proves something new in MLL,⊢ (∼p ⅋ ((∼p ⊗ p) ⊗ p))@0,,True,⊢ ((∼p ⅋ (hp ⊗ p)) ⅋ ∼p)@0 derivable; ⊢ ((∼p ⅋ (hq ⊗ p)) ⅋ ∼p)@0 not
+"from 1(A,B) infer 0(A~1,B~1)",reshapes a formula,True,True,proves something new in MLL,⊢ ((p ⊗ ∼p) ⊗ (∼p ⊗ p))@0,,True,⊢ (hp ⊙′ ((∼hp ⊗ p) ⊙′ p))@0 derivable; ⊢ (hq ⊙′ ((∼hq ⊗ p) ⊙′ p))@0 not
+"from 1(A,B) infer 0(A~1,B~2)",reshapes a formula,True,True,proves something new in MLL,⊢ (q ⅋ ((∼p ⊗ p) ⊗ q))@0,,True,"⊢ p@2, ((hp ⊗ hp) ⅋ hp)@0 derivable; ⊢ p@2, ((hq ⊗ hq) ⅋ hq)@0 not"
+"from 1(A,B) infer 0(A~1,B~3)",reshapes a formula,True,True,proves something new in MLL,⊢ ((∼q ⊗ q) ⊗ (∼p ⅋ p))@0,,True,"⊢ p@0, (∼p ⅋ (∼hp ⊗ ∼hp))@0 derivable; ⊢ p@0, (∼p ⅋ (∼hq ⊗ ∼hq))@0 not"
+"from 1(A,B) infer 0(A~2,B~0)",reshapes a formula,False,True,proves something new in MLL,⊢ (((q ⊗ q) ⅋ ∼q) ⅋ q)@0,,False,
+"from 1(A,B) infer 0(A~2,B~1)",reshapes a formula,True,True,proves something new in MLL,⊢ (∼q ⅋ (∼q ⊗ (q ⊗ ∼q)))@0,,True,"⊢ p@2, ((hp ⊗ hp) ⅋ hp)@0 derivable; ⊢ p@2, ((hq ⊗ hq) ⅋ hq)@0 not"
+"from 1(A,B) infer 0(A~2,B~2)",reshapes a formula,False,True,proves something new in MLL,⊢ ((p ⅋ (p ⊗ q)) ⅋ q)@0,,False,
+"from 1(A,B) infer 0(A~2,B~3)",reshapes a formula,True,True,proves something new in MLL,⊢ ((∼q ⊗ q) ⊗ (∼p ⅋ p))@0,,True,⊢ (((hp ⊗ hp) ⅋ hp) ⅋ p)@0 derivable; ⊢ (((hq ⊗ hq) ⅋ hq) ⅋ p)@0 not
+"from 1(A,B) infer 0(A~3,B~0)",reshapes a formula,True,True,proves something new in MLL,⊢ (((∼q ⊙ q) ⊗ ∼q) ⊙′ q)@0,,True,⊢ ((hp ⊗ (∼p ⊙′ p)) ⅋ p)@0 derivable; ⊢ ((hq ⊗ (∼p ⊙′ p)) ⅋ p)@0 not
+"from 1(A,B) infer 0(A~3,B~1)",reshapes a formula,True,True,proves something new in MLL,⊢ ((∼q ⅋ q) ⊗ (∼p ⊗ p))@0,,True,⊢ ((hp ⊗ (∼p ⊙′ p)) ⅋ p)@0 derivable; ⊢ ((hq ⊗ (∼p ⊙′ p)) ⅋ p)@0 not
+"from 1(A,B) infer 0(A~3,B~2)",reshapes a formula,True,True,proves something new in MLL,⊢ ((∼q ⅋ q) ⊗ (∼p ⊗ p))@0,,True,⊢ (((hp ⊗ hp) ⅋ hp) ⅋ p)@0 derivable; ⊢ (((hq ⊗ hq) ⅋ hq) ⅋ p)@0 not
+"from 1(A,B) infer 0(A~3,B~3)",moves a formula (shape-restricted),True,True,proves something new in MLL,⊢ ((p ⊙ ∼p) ⊗ (∼p ⊙ p))@0,,True,⊢ (((hp ⊗ p) ⅋ p) ⊙′ ∼hp)@0 derivable; ⊢ (((hq ⊗ p) ⅋ p) ⊙′ ∼hq)@0 not
+"from 1(A,B) infer 1(A~0,B~1)",reshapes a formula,True,True,proves something new in MLL,⊢ (((p ⅋ ∼p) ⊙ q) ⅋ q)@0,,True,⊢ (p ⊙′ (∼hp ⅋ (∼p ⊙ p)))@0 derivable; ⊢ (p ⊙′ (∼hq ⅋ (∼p ⊙ p)))@0 not
+"from 1(A,B) infer 1(A~0,B~2)",reshapes a formula,False,True,proves something new in MLL,⊢ (((p ⅋ ∼p) ⊙ q) ⅋ q)@0,,False,
+"from 1(A,B) infer 1(A~0,B~3)",reshapes a formula,True,True,proves something new in MLL,⊢ (((p ⅋ ∼p) ⊙ q) ⅋ q)@0,,True,⊢ (p ⊙′ (∼hp ⅋ (∼p ⊙ p)))@0 derivable; ⊢ (p ⊙′ (∼hq ⅋ (∼p ⊙ p)))@0 not
+"from 1(A,B) infer 1(A~1,B~0)",reshapes a formula,True,True,proves something new in MLL,⊢ ((∼q ⊙ ∼q) ⅋ (q ⊙′ ∼q))@0,,True,"⊢ (∼hp ⊙ hp)@0, (∼hp ⊙′ p)@0 derivable; ⊢ (∼hq ⊙ hq)@0, (∼hq ⊙′ p)@0 not"
+"from 1(A,B) infer 1(A~1,B~1)",reshapes a formula,True,True,proves something new in MLL,⊢ (((p ⊗ ∼p) ⊙ ∼q) ⅋ ∼q)@0,,True,⊢ ((hp ⊙ ∼hp) ⅋ (∼p ⊙′ p))@0 derivable; ⊢ ((hq ⊙ ∼hq) ⅋ (∼p ⊙′ p))@0 not
+"from 1(A,B) infer 1(A~1,B~2)",reshapes a formula,True,True,proves something new in MLL,⊢ (((p ⅋ ∼p) ⊙ q) ⅋ q)@0,,True,⊢ ((p ⊙ p) ⅋ (p ⊙′ ∼hp))@0 derivable; ⊢ ((p ⊙ p) ⅋ (p ⊙′ ∼hq))@0 not
+"from 1(A,B) infer 1(A~1,B~3)",reshapes a formula,True,True,proves something new in MLL,⊢ (((p ⊗ ∼p) ⊙ ∼q) ⅋ ∼q)@0,,True,⊢ ((hp ⊙′ (p ⊙ p)) ⅋ ∼hp)@0 derivable; ⊢ ((hq ⊙′ (p ⊙ p)) ⅋ ∼hq)@0 not
+"from 1(A,B) infer 1(A~2,B~0)",reshapes a formula,False,True,proves something new in MLL,⊢ ((∼q ⊙ ∼q) ⅋ (q ⊙′ ∼q))@0,,False,
+"from 1(A,B) infer 1(A~2,B~1)",reshapes a formula,True,True,proves something new in MLL,⊢ (((p ⅋ ∼p) ⊙ q) ⅋ q)@0,,True,⊢ ((p ⊙ p) ⅋ (p ⊙′ ∼hp))@0 derivable; ⊢ ((p ⊙ p) ⅋ (p ⊙′ ∼hq))@0 not
+"from 1(A,B) infer 1(A~2,B~2)",reshapes a formula,False,True,proves something new in MLL,⊢ (((p ⊗ ∼p) ⊙ ∼q) ⅋ ∼q)@0,,False,
+"from 1(A,B) infer 1(A~2,B~3)",reshapes a formula,True,True,proves something new in MLL,⊢ (((p ⅋ ∼p) ⊙ q) ⅋ q)@0,,True,⊢ ((p ⊙ p) ⅋ (p ⊙′ ∼hp))@0 derivable; ⊢ ((p ⊙ p) ⅋ (p ⊙′ ∼hq))@0 not
+"from 1(A,B) infer 1(A~3,B~0)",reshapes a formula,True,True,proves something new in MLL,⊢ ((∼q ⊙ ∼q) ⅋ (q ⊙′ ∼q))@0,,True,"⊢ (∼hp ⊙ hp)@0, (∼hp ⊙′ p)@0 derivable; ⊢ (∼hq ⊙ hq)@0, (∼hq ⊙′ p)@0 not"
+"from 1(A,B) infer 1(A~3,B~1)",reshapes a formula,True,True,proves something new in MLL,⊢ (((p ⊗ ∼p) ⊙ ∼q) ⅋ ∼q)@0,,True,⊢ ((hp ⊙′ (p ⊙ p)) ⅋ ∼hp)@0 derivable; ⊢ ((hq ⊙′ (p ⊙ p)) ⅋ ∼hq)@0 not
+"from 1(A,B) infer 1(A~3,B~2)",reshapes a formula,True,True,proves something new in MLL,⊢ (((p ⅋ ∼p) ⊙ q) ⅋ q)@0,,True,⊢ ((p ⊙ p) ⅋ (p ⊙′ ∼hp))@0 derivable; ⊢ ((p ⊙ p) ⅋ (p ⊙′ ∼hq))@0 not
+"from 1(A,B) infer 1(A~3,B~3)",reshapes a formula,True,True,proves something new in MLL,⊢ (((p ⊗ ∼p) ⊙ ∼q) ⅋ ∼q)@0,,True,⊢ ((hp ⊙ ∼hp) ⅋ (∼p ⊙′ p))@0 derivable; ⊢ ((hq ⊙ ∼hq) ⅋ (∼p ⊙′ p))@0 not
+"from 1(A,B) infer 2(A~0,B~0)",changes a connective,False,True,proves something new in MLL,⊢ (p ⅋ ((q ⅋ ∼p) ⅋ ∼q))@0,,False,
+"from 1(A,B) infer 2(A~0,B~1)",reshapes a formula,True,True,proves something new in MLL,⊢ ((q ⅋ (p ⊗ ∼p)) ⅋ ∼q)@0,,True,⊢ (∼p ⅋ ((∼p ⅋ hp) ⊙′ p))@0 derivable; ⊢ (∼p ⅋ ((∼p ⅋ hq) ⊙′ p))@0 not
+"from 1(A,B) infer 2(A~0,B~2)",reshapes a formula,False,True,proves something new in MLL,⊢ (∼p ⅋ ((∼p ⅋ p) ⅋ ∼p))@0,,False,
+"from 1(A,B) infer 2(A~0,B~3)",reshapes a formula,True,True,proves something new in MLL,⊢ (∼q ⅋ (q ⅋ (q ⅋ ∼q)))@0,,True,⊢ (((∼p ⅋ p) ⅋ ∼hp) ⅋ ∼p)@0 derivable; ⊢ (((∼p ⅋ p) ⅋ ∼hq) ⅋ ∼p)@0 not
+"from 1(A,B) infer 2(A~1,B~0)",reshapes a formula,True,True,proves something new in MLL,⊢ (p ⅋ ((q ⊗ ∼q) ⅋ ∼p))@0,,True,"⊢ (∼hp ⅋ ∼hp)@0, (hp ⊙′ p)@0 derivable; ⊢ (∼hq ⅋ ∼hq)@0, (hq ⊙′ p)@0 not"
+"from 1(A,B) infer 2(A~1,B~1)",moves a formula (shape-restricted),True,True,proves something new in MLL,⊢ ((∼q ⊗ q) ⅋ (p ⊗ ∼p))@0,,True,⊢ (∼hp ⊙′ (p ⊙′ (∼p ⅋ ∼hp)))@0 derivable; ⊢ (∼hq ⊙′ (p ⊙′ (∼p ⅋ ∼hq)))@0 not
+"from 1(A,B) infer 2(A~1,B~2)",reshapes a formula,True,True,proves something new in MLL,⊢ (q ⅋ ((∼p ⊗ p) ⅋ q))@0,,True,⊢ (p ⊙′ (∼hp ⅋ (∼p ⊙ p)))@0 derivable; ⊢ (p ⊙′ (∼hq ⅋ (∼p ⊙ p)))@0 not
+"from 1(A,B) infer 2(A~1,B~3)",reshapes a formula,True,True,proves something new in MLL,⊢ ((∼q ⊗ q) ⅋ (p ⅋ ∼p))@0,,True,⊢ (p ⊙′ (∼hp ⅋ (∼p ⊙ p)))@0 derivable; ⊢ (p ⊙′ (∼hq ⅋ (∼p ⊙ p)))@0 not
+"from 1(A,B) infer 2(A~2,B~0)",reshapes a formula,False,True,proves something new in MLL,⊢ (((∼q ⅋ ∼p) ⅋ p) ⅋ ∼q)@0,,False,
+"from 1(A,B) infer 2(A~2,B~1)",reshapes a formula,True,True,proves something new in MLL,⊢ ((p ⅋ (∼q ⊗ q)) ⅋ p)@0,,True,⊢ (((hp ⅋ p) ⅋ hp) ⅋ hp)@0 derivable; ⊢ (((hq ⅋ p) ⅋ hq) ⅋ hq)@0 not
+"from 1(A,B) infer 2(A~2,B~2)",reshapes a formula,False,True,proves something new in MLL,⊢ (q ⅋ ((∼p ⊗ p) ⅋ q))@0,,False,
+"from 1(A,B) infer 2(A~2,B~3)",reshapes a formula,True,True,proves something new in MLL,⊢ (p ⅋ (p ⅋ (q ⅋ ∼q)))@0,,True,⊢ (∼p ⅋ ((∼p ⅋ hp) ⊙′ p))@0 derivable; ⊢ (∼p ⅋ ((∼p ⅋ hq) ⊙′ p))@0 not
+"from 1(A,B) infer 2(A~3,B~0)",reshapes a formula,True,True,proves something new in MLL,⊢ (((p ⅋ ∼p) ⅋ q) ⅋ ∼q)@0,,True,"⊢ (p ⅋ ∼p)@0, (∼hp ⅋ p)@0 derivable; ⊢ (p ⅋ ∼p)@0, (∼hq ⅋ p)@0 not"
+"from 1(A,B) infer 2(A~3,B~1)",reshapes a formula,True,True,proves something new in MLL,⊢ ((∼p ⅋ p) ⅋ (∼q ⊗ q))@0,,True,⊢ ((p ⅋ p) ⊙′ (hp ⊙′ ∼hp))@0 derivable; ⊢ ((p ⅋ p) ⊙′ (hq ⊙′ ∼hq))@0 not
+"from 1(A,B) infer 2(A~3,B~2)",reshapes a formula,True,True,proves something new in MLL,⊢ (∼p ⅋ ((∼p ⅋ p) ⅋ ∼p))@0,,True,"⊢ (p ⅋ ∼p)@0, (∼hp ⅋ p)@0 derivable; ⊢ (p ⅋ ∼p)@0, (∼hq ⅋ p)@0 not"
+"from 1(A,B) infer 2(A~3,B~3)",reshapes a formula,True,True,proves something new in MLL,⊢ ((∼q ⅋ q) ⅋ (p ⅋ ∼p))@0,,True,⊢ (((∼p ⅋ p) ⅋ ∼hp) ⅋ ∼p)@0 derivable; ⊢ (((∼p ⅋ p) ⅋ ∼hq) ⅋ ∼p)@0 not
+"from 1(A,B) infer 3(A~0,B~0)",changes a connective,False,True,proves something new in MLL,⊢ ((∼p ⊙′ q) ⊙′ (p ⊙′ ∼q))@0,,False,
+"from 1(A,B) infer 3(A~0,B~1)",reshapes a formula,True,True,proves something new in MLL,⊢ ((∼p ⊙′ (q ⊙′ ∼q)) ⅋ p)@0,,True,⊢ ((p ⅋ (∼p ⊙′ ∼hp)) ⅋ p)@0 derivable; ⊢ ((p ⅋ (∼p ⊙′ ∼hq)) ⅋ p)@0 not
+"from 1(A,B) infer 3(A~0,B~2)",reshapes a formula,False,True,proves something new in MLL,⊢ (∼q ⅋ (q ⊙′ (q ⊙′ q)))@0,,False,
+"from 1(A,B) infer 3(A~0,B~3)",reshapes a formula,True,True,proves something new in MLL,⊢ ((p ⊙′ (q ⊙ ∼q)) ⅋ ∼p)@0,,True,"⊢ (∼hp ⅋ ∼hp)@0, (hp ⊙′ p)@0 derivable; ⊢ (∼hq ⅋ ∼hq)@0, (hq ⊙′ p)@0 not"
+"from 1(A,B) infer 3(A~1,B~0)",reshapes a formula,True,True,proves something new in MLL,⊢ ((p ⊙′ ∼p) ⊙′ (p ⅋ ∼p))@0,,True,⊢ (((hp ⊙′ ∼p) ⊙′ p) ⅋ ∼p)@0 derivable; ⊢ (((hq ⊙′ ∼p) ⊙′ p) ⅋ ∼p)@0 not
+"from 1(A,B) infer 3(A~1,B~1)",reshapes a formula,True,True,proves something new in MLL,⊢ ((q ⊗ ∼q) ⊙′ (∼p ⊗ p))@0,,True,⊢ ((∼p ⅋ (∼p ⊙′ hp)) ⊙′ ∼hp)@0 derivable; ⊢ ((∼p ⅋ (∼p ⊙′ hq)) ⊙′ ∼hq)@0 not
+"from 1(A,B) infer 3(A~1,B~2)",reshapes a formula,True,True,proves something new in MLL,⊢ ((∼p ⊗ p) ⊙′ (∼p ⊙ p))@0,,True,⊢ (hp ⅋ (p ⅋ (p ⊙′ p)))@0 derivable; ⊢ (hq ⅋ (p ⅋ (p ⊙′ p)))@0 not
+"from 1(A,B) infer 3(A~1,B~3)",reshapes a formula,True,True,proves something new in MLL,⊢ ((∼p ⊗ p) ⊙′ (∼p ⊙ p))@0,,True,⊢ (((hp ⊙′ ∼hp) ⊙′ ∼p) ⅋ hp)@0 derivable; ⊢ (((hq ⊙′ ∼hq) ⊙′ ∼p) ⅋ hq)@0 not
+"from 1(A,B) infer 3(A~2,B~0)",reshapes a formula,False,True,proves something new in MLL,⊢ (∼q ⅋ (q ⊙′ (q ⊙′ q)))@0,,False,
+"from 1(A,B) infer 3(A~2,B~1)",reshapes a formula,True,True,proves something new in MLL,⊢ (p ⊙′ (p ⊙′ (p ⊗ ∼p)))@0,,True,⊢ (hp ⅋ (p ⅋ (p ⊙′ p)))@0 derivable; ⊢ (hq ⅋ (p ⅋ (p ⊙′ p)))@0 not
+"from 1(A,B) infer 3(A~2,B~2)",moves a formula (shape-restricted),False,True,proves something new in MLL,⊢ (((q ⊙′ p) ⅋ p) ⊙′ q)@0,,False,
+"from 1(A,B) infer 3(A~2,B~3)",reshapes a formula,True,True,proves something new in MLL,⊢ ((p ⊙′ (q ⅋ ∼q)) ⊙′ p)@0,,True,⊢ (((hp ⊙′ hp) ⊙′ p) ⅋ hp)@0 derivable; ⊢ (((hq ⊙′ hq) ⊙′ p) ⅋ hq)@0 not
+"from 1(A,B) infer 3(A~3,B~0)",reshapes a formula,True,True,proves something new in MLL,⊢ ((∼q ⊙ q) ⊙′ (p ⊙′ ∼p))@0,,True,⊢ ((p ⊙′ (p ⅋ ∼p)) ⊙′ ∼hp)@0 derivable; ⊢ ((p ⊙′ (p ⅋ ∼p)) ⊙′ ∼hq)@0 not
+"from 1(A,B) infer 3(A~3,B~1)",reshapes a formula,True,True,proves something new in MLL,⊢ ((∼q ⊙ q) ⊙′ (p ⊙′ ∼p))@0,,True,⊢ ((p ⅋ p) ⊙′ (hp ⊙′ ∼hp))@0 derivable; ⊢ ((p ⅋ p) ⊙′ (hq ⊙′ ∼hq))@0 not
+"from 1(A,B) infer 3(A~3,B~2)",reshapes a formula,True,True,proves something new in MLL,⊢ (q ⅋ ((∼q ⅋ q) ⊙′ q))@0,,True,⊢ (((hp ⊙′ hp) ⊙′ p) ⅋ hp)@0 derivable; ⊢ (((hq ⊙′ hq) ⊙′ p) ⅋ hq)@0 not
+"from 1(A,B) infer 3(A~3,B~3)",reshapes a formula,True,True,proves something new in MLL,⊢ ((p ⅋ ∼p) ⊙′ (q ⊙ ∼q))@0,,True,⊢ ((p ⊙′ (p ⅋ ∼p)) ⊙′ ∼hp)@0 derivable; ⊢ ((p ⊙′ (p ⅋ ∼p)) ⊙′ ∼hq)@0 not
+"from 2(A,B) infer 0(A~0,B~0)",changes a connective,False,True,proves something new in MLL,⊢ (p ⊗ ∼p)@0,,False,
+"from 2(A,B) infer 0(A~0,B~1)",reshapes a formula,True,True,loses cut-elimination,,"cut of [⊢ (hp ⊗ (∼hp ⊙′ (hp ⅋ p)))@0] with [⊢ (∼hp ⅋ (hp ⊙ (∼hp ⊗ ∼p)))@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (∼p ⊗ hp)@0 derivable; ⊢ (∼p ⊗ hq)@0 not
+"from 2(A,B) infer 0(A~0,B~2)",reshapes a formula,False,True,proves something new in MLL,⊢ (q ⊗ q)@0,,False,
+"from 2(A,B) infer 0(A~0,B~3)",reshapes a formula,True,True,loses cut-elimination,,"cut of [⊢ (∼p ⊗ (p ⊙′ (hp ⅋ ∼p)))@0] with [⊢ (p ⅋ (∼p ⊙ (∼hp ⊗ p)))@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (∼hp ⊗ p)@0 derivable; ⊢ (∼hq ⊗ p)@0 not
+"from 2(A,B) infer 0(A~1,B~0)",reshapes a formula,True,True,loses cut-elimination,,"cut of [⊢ ((∼p ⊙ (p ⅋ ∼hp)) ⊗ hp)@0] with [⊢ ((p ⊙′ (∼p ⊗ hp)) ⅋ ∼hp)@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (∼hp ⊗ p)@0 derivable; ⊢ (∼hq ⊗ p)@0 not
+"from 2(A,B) infer 0(A~1,B~1)",reshapes a formula,True,True,proves something new in MLL,⊢ (p ⊗ ∼p)@0,,True,⊢ (∼hp ⊙′ ((hp ⅋ ∼p) ⊗ ∼hp))@0 derivable; ⊢ (∼hq ⊙′ ((hq ⅋ ∼p) ⊗ ∼hq))@0 not
+"from 2(A,B) infer 0(A~1,B~2)",reshapes a formula,True,True,loses cut-elimination,,"cut of [⊢ (((∼hp ⅋ ∼p) ⊙′ p) ⊗ ∼p)@0] with [⊢ (((hp ⊗ p) ⊙ ∼p) ⅋ p)@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (∼p ⊗ hp)@0 derivable; ⊢ (∼p ⊗ hq)@0 not
+"from 2(A,B) infer 0(A~1,B~3)",reshapes a formula,True,True,proves something new in MLL,⊢ (q ⊗ q)@0,,True,"⊢ p@3, ((∼p ⊙′ ∼p) ⊗ ∼p)@0 derivable; ⊢ q@3, ((∼p ⊙′ ∼p) ⊗ ∼p)@0 not"
+"from 2(A,B) infer 0(A~2,B~0)",reshapes a formula,False,True,proves something new in MLL,⊢ (q ⊗ q)@0,,False,
+"from 2(A,B) infer 0(A~2,B~1)",reshapes a formula,True,True,loses cut-elimination,,"cut of [⊢ ((∼p ⊗ p) ⅋ (p ⊗ hp))@0] with [⊢ ((p ⅋ ∼p) ⊗ (∼p ⅋ ∼hp))@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (∼hp ⊗ p)@0 derivable; ⊢ (∼hq ⊗ p)@0 not
+"from 2(A,B) infer 0(A~2,B~2)",moves a formula (shape-restricted),False,True,proves something new in MLL,⊢ (p ⊗ ∼p)@0,,False,
+"from 2(A,B) infer 0(A~2,B~3)",reshapes a formula,True,True,loses cut-elimination,,"cut of [⊢ (q ⊗ ((q ⊗ ∼hq) ⅋ ∼q))@0] with [⊢ (∼q ⅋ ((∼q ⅋ hq) ⊗ q))@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (∼p ⊗ hp)@0 derivable; ⊢ (∼p ⊗ hq)@0 not
+"from 2(A,B) infer 0(A~3,B~0)",reshapes a formula,True,True,loses cut-elimination,,"cut of [⊢ ((hq ⊗ (∼hq ⊙′ ∼q)) ⊗ q)@0] with [⊢ ((∼hq ⅋ (hq ⊙ q)) ⅋ ∼q)@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (∼p ⊗ hp)@0 derivable; ⊢ (∼p ⊗ hq)@0 not
+"from 2(A,B) infer 0(A~3,B~1)",reshapes a formula,True,True,proves something new in MLL,⊢ (q ⊗ q)@0,,True,"⊢ p@3, ((∼p ⊙′ ∼p) ⊗ ∼p)@0 derivable; ⊢ q@3, ((∼p ⊙′ ∼p) ⊗ ∼p)@0 not"
+"from 2(A,B) infer 0(A~3,B~2)",reshapes a formula,True,True,loses cut-elimination,,"cut of [⊢ ((p ⊙ hp) ⅋ (∼p ⊗ p))@0] with [⊢ ((∼p ⊙′ ∼hp) ⊗ (p ⅋ ∼p))@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (∼hp ⊗ p)@0 derivable; ⊢ (∼hq ⊗ p)@0 not
+"from 2(A,B) infer 0(A~3,B~3)",reshapes a formula,True,True,proves something new in MLL,⊢ (p ⊗ ∼p)@0,,True,"⊢ p@2, ((p ⊗ ∼hp) ⊗ ∼p)@0 derivable; ⊢ p@2, ((p ⊗ ∼hq) ⊗ ∼p)@0 not"
+"from 2(A,B) infer 1(A~0,B~0)",changes a connective,False,True,proves something new in MLL,⊢ (∼q ⊙ q)@0,,False,
+"from 2(A,B) infer 1(A~0,B~1)",reshapes a formula,True,True,loses cut-elimination,,"cut of [⊢ (hp ⊙′ ((∼hp ⊗ ∼p) ⊙′ p))@0] with [⊢ (∼hp ⊙ ((hp ⅋ p) ⊙ ∼p))@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (∼hp ⊙ ∼p)@0 derivable; ⊢ (∼hq ⊙ ∼p)@0 not
+"from 2(A,B) infer 1(A~0,B~2)",reshapes a formula,False,True,proves something new in MLL,⊢ (p ⊙ p)@0,,False,
+"from 2(A,B) infer 1(A~0,B~3)",reshapes a formula,True,True,loses cut-elimination,,"cut of [⊢ (hq ⊙′ ((hq ⊗ ∼hq) ⊙ ∼q))@0] with [⊢ (∼hq ⊙ ((∼hq ⅋ hq) ⊙′ q))@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (∼hp ⊙ p)@0 derivable; ⊢ (∼hq ⊙ p)@0 not
+"from 2(A,B) infer 1(A~1,B~0)",reshapes a formula,True,True,loses cut-elimination,,"cut of [⊢ ((q ⊙′ (∼q ⊗ ∼hq)) ⊙′ hq)@0] with [⊢ ((∼q ⊙ (q ⅋ hq)) ⊙ ∼hq)@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (∼hp ⊙ p)@0 derivable; ⊢ (∼hq ⊙ p)@0 not
+"from 2(A,B) infer 1(A~1,B~1)",reshapes a formula,True,True,proves something new in MLL,⊢ (∼q ⊙ q)@0,,True,⊢ ((hp ⅋ (p ⊙ ∼hp)) ⅋ p)@0 derivable; ⊢ ((hq ⅋ (p ⊙ ∼hq)) ⅋ p)@0 not
+"from 2(A,B) infer 1(A~1,B~2)",reshapes a formula,True,True,loses cut-elimination,,"cut of [⊢ ((hp ⊗ (p ⅋ ∼p)) ⊙′ ∼hp)@0] with [⊢ ((∼hp ⅋ (∼p ⊗ p)) ⊙ hp)@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (∼hp ⊙ ∼p)@0 derivable; ⊢ (∼hq ⊙ ∼p)@0 not
+"from 2(A,B) infer 1(A~1,B~3)",reshapes a formula,True,True,proves something new in MLL,⊢ (p ⊙ p)@0,,True,"⊢ p@2, (∼hp ⊙ (∼hp ⅋ ∼hp))@0 derivable; ⊢ p@2, (∼hq ⊙ (∼hq ⅋ ∼hq))@0 not"
+"from 2(A,B) infer 1(A~2,B~0)",reshapes a formula,False,True,proves something new in MLL,⊢ (p ⊙ p)@0,,False,
+"from 2(A,B) infer 1(A~2,B~1)",reshapes a formula,True,True,loses cut-elimination,,"cut of [⊢ (p ⊙ ((∼p ⅋ ∼hp) ⊙ hp))@0] with [⊢ (∼p ⊙′ ((p ⊗ hp) ⊙′ ∼hp))@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (∼hp ⊙ p)@0 derivable; ⊢ (∼hq ⊙ p)@0 not
+"from 2(A,B) infer 1(A~2,B~2)",reshapes a formula,False,True,proves something new in MLL,⊢ (∼q ⊙ q)@0,,False,
+"from 2(A,B) infer 1(A~2,B~3)",reshapes a formula,True,True,loses cut-elimination,,"cut of [⊢ (∼hp ⊙ ((∼hp ⊙′ ∼p) ⅋ hp))@0] with [⊢ (hp ⊙′ ((hp ⊙ p) ⊗ ∼hp))@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (∼hp ⊙ ∼p)@0 derivable; ⊢ (∼hq ⊙ ∼p)@0 not
+"from 2(A,B) infer 1(A~3,B~0)",reshapes a formula,True,True,loses cut-elimination,,"cut of [⊢ ((∼hp ⅋ (∼p ⊙ hp)) ⊙′ p)@0] with [⊢ ((hp ⊗ (p ⊙′ ∼hp)) ⊙ ∼p)@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (∼hp ⊙ ∼p)@0 derivable; ⊢ (∼hq ⊙ ∼p)@0 not
+"from 2(A,B) infer 1(A~3,B~1)",reshapes a formula,True,True,proves something new in MLL,⊢ (p ⊙ p)@0,,True,"⊢ p@2, (∼hp ⊙ (∼hp ⅋ ∼hp))@0 derivable; ⊢ p@2, (∼hq ⊙ (∼hq ⅋ ∼hq))@0 not"
+"from 2(A,B) infer 1(A~3,B~2)",reshapes a formula,True,True,loses cut-elimination,,"cut of [⊢ (∼hq ⊙′ (q ⊙ (hq ⅋ ∼hq)))@0] with [⊢ (hq ⊙ (∼q ⊙′ (∼hq ⊗ hq)))@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (∼hp ⊙ p)@0 derivable; ⊢ (∼hq ⊙ p)@0 not
+"from 2(A,B) infer 1(A~3,B~3)",moves a formula (shape-restricted),True,True,proves something new in MLL,⊢ (∼q ⊙ q)@0,,True,⊢ (p ⊙ ((hp ⊗ hp) ⊗ ∼hp))@0 derivable; ⊢ (p ⊙ ((hq ⊗ hq) ⊗ ∼hq))@0 not
+"from 2(A,B) infer 2(A~0,B~1)",reshapes a formula,True,True,proves something new in MLL,⊢ (∼p ⅋ ∼p)@0,,True,⊢ (hp ⅋ p)@0 derivable; ⊢ (hq ⅋ p)@0 not
+"from 2(A,B) infer 2(A~0,B~2)",reshapes a formula,False,True,proves something new in MLL,⊢ (∼p ⅋ ∼p)@0,,False,
+"from 2(A,B) infer 2(A~0,B~3)",reshapes a formula,True,True,proves something new in MLL,⊢ (∼p ⅋ ∼p)@0,,True,⊢ (hp ⅋ p)@0 derivable; ⊢ (hq ⅋ p)@0 not
+"from 2(A,B) infer 2(A~1,B~0)",reshapes a formula,True,True,proves something new in MLL,⊢ (∼p ⅋ ∼p)@0,,True,⊢ (hp ⅋ p)@0 derivable; ⊢ (hq ⅋ p)@0 not
+"from 2(A,B) infer 2(A~1,B~1)",reshapes a formula,True,True,proves something new in MLL,⊢ ((∼q ⅋ (q ⅋ ∼p)) ⅋ ∼p)@0,,True,⊢ ((hp ⊙′ (p ⊙ p)) ⅋ ∼hp)@0 derivable; ⊢ ((hq ⊙′ (p ⊙ p)) ⅋ ∼hq)@0 not
+"from 2(A,B) infer 2(A~1,B~2)",reshapes a formula,True,True,proves something new in MLL,⊢ (∼p ⅋ ∼p)@0,,True,⊢ (hp ⅋ p)@0 derivable; ⊢ (hq ⅋ p)@0 not
+"from 2(A,B) infer 2(A~1,B~3)",reshapes a formula,True,True,proves something new in MLL,⊢ (∼p ⅋ ∼p)@0,,True,⊢ (((hp ⅋ p) ⅋ hp) ⅋ hp)@0 derivable; ⊢ (((hq ⅋ p) ⅋ hq) ⅋ hq)@0 not
+"from 2(A,B) infer 2(A~2,B~0)",reshapes a formula,False,True,proves something new in MLL,⊢ (∼p ⅋ ∼p)@0,,False,
+"from 2(A,B) infer 2(A~2,B~1)",reshapes a formula,True,True,proves something new in MLL,⊢ (∼p ⅋ ∼p)@0,,True,⊢ (hp ⅋ p)@0 derivable; ⊢ (hq ⅋ p)@0 not
+"from 2(A,B) infer 2(A~2,B~2)",reshapes a formula,False,True,proves something new in MLL,⊢ (((∼q ⅋ ∼p) ⅋ p) ⅋ ∼q)@0,,False,
+"from 2(A,B) infer 2(A~2,B~3)",reshapes a formula,True,True,proves something new in MLL,⊢ (∼p ⅋ ∼p)@0,,True,⊢ (hp ⅋ p)@0 derivable; ⊢ (hq ⅋ p)@0 not
+"from 2(A,B) infer 2(A~3,B~0)",reshapes a formula,True,True,proves something new in MLL,⊢ (∼p ⅋ ∼p)@0,,True,⊢ (hp ⅋ p)@0 derivable; ⊢ (hq ⅋ p)@0 not
+"from 2(A,B) infer 2(A~3,B~1)",reshapes a formula,True,True,proves something new in MLL,⊢ (∼p ⅋ ∼p)@0,,True,⊢ (((hp ⅋ p) ⅋ hp) ⅋ hp)@0 derivable; ⊢ (((hq ⅋ p) ⅋ hq) ⅋ hq)@0 not
+"from 2(A,B) infer 2(A~3,B~2)",reshapes a formula,True,True,proves something new in MLL,⊢ (∼p ⅋ ∼p)@0,,True,⊢ (hp ⅋ p)@0 derivable; ⊢ (hq ⅋ p)@0 not
+"from 2(A,B) infer 2(A~3,B~3)",reshapes a formula,True,True,proves something new in MLL,⊢ ((∼q ⅋ (q ⅋ ∼p)) ⅋ ∼p)@0,,True,⊢ ((hp ⊙′ (p ⊙ p)) ⅋ ∼hp)@0 derivable; ⊢ ((hq ⊙′ (p ⊙ p)) ⅋ ∼hq)@0 not
+"from 2(A,B) infer 3(A~0,B~0)",changes a connective,False,True,harmless (no link),,,False,
+"from 2(A,B) infer 3(A~0,B~1)",reshapes a formula,True,True,loses cut-elimination,,"cut of [⊢ ((∼hp ⊙ hp) ⊙′ (∼p ⊗ p))@0] with [⊢ ((hp ⊙′ ∼hp) ⊙ (p ⅋ ∼p))@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (hp ⊙′ p)@0 derivable; ⊢ (hq ⊙′ p)@0 not
+"from 2(A,B) infer 3(A~0,B~2)",reshapes a formula,False,True,proves something new in MLL,⊢ (∼q ⊙′ ∼q)@0,,False,
+"from 2(A,B) infer 3(A~0,B~3)",reshapes a formula,True,True,loses cut-elimination,,"cut of [⊢ ((∼hq ⊙ hq) ⊙′ (q ⊙ ∼q))@0] with [⊢ ((hq ⊙′ ∼hq) ⊙ (∼q ⊙′ q))@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (∼p ⊙′ ∼hp)@0 derivable; ⊢ (∼p ⊙′ ∼hq)@0 not
+"from 2(A,B) infer 3(A~1,B~0)",reshapes a formula,True,True,loses cut-elimination,,"cut of [⊢ ((∼hp ⊗ hp) ⊙′ (∼p ⊙ ∼hp))@0] with [⊢ ((hp ⅋ ∼hp) ⊙ (p ⊙′ hp))@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (∼p ⊙′ ∼hp)@0 derivable; ⊢ (∼p ⊙′ ∼hq)@0 not
+"from 2(A,B) infer 3(A~1,B~1)",moves a formula (shape-restricted),True,True,proves something new in MLL,⊢ ((p ⊙ (p ⊗ ∼p)) ⊙′ ∼p)@0,,True,⊢ (∼p ⅋ ((∼p ⅋ hp) ⊙′ p))@0 derivable; ⊢ (∼p ⅋ ((∼p ⅋ hq) ⊙′ p))@0 not
+"from 2(A,B) infer 3(A~1,B~2)",reshapes a formula,True,True,loses cut-elimination,,"cut of [⊢ ((q ⊙′ ∼q) ⊙ (∼q ⊙′ hq))@0] with [⊢ ((∼q ⊙ q) ⊙′ (q ⊙ ∼hq))@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (hp ⊙′ p)@0 derivable; ⊢ (hq ⊙′ p)@0 not
+"from 2(A,B) infer 3(A~1,B~3)",reshapes a formula,True,True,proves something new in MLL,⊢ (∼q ⊙′ ∼q)@0,,True,⊢ ((∼p ⊙′ (∼p ⊙ hp)) ⊙′ p)@0 derivable; ⊢ ((∼p ⊙′ (∼p ⊙ hq)) ⊙′ p)@0 not
+"from 2(A,B) infer 3(A~2,B~0)",reshapes a formula,False,True,proves something new in MLL,⊢ (∼q ⊙′ ∼q)@0,,False,
+"from 2(A,B) infer 3(A~2,B~1)",reshapes a formula,True,True,loses cut-elimination,,"cut of [⊢ ((q ⊙′ hq) ⊙ (hq ⊙′ ∼hq))@0] with [⊢ ((∼q ⊙ ∼hq) ⊙′ (∼hq ⊙ hq))@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (∼p ⊙′ ∼hp)@0 derivable; ⊢ (∼p ⊙′ ∼hq)@0 not
+"from 2(A,B) infer 3(A~2,B~2)",reshapes a formula,False,True,proves something new in MLL,⊢ ((∼p ⊗ q) ⅋ (∼p ⊙′ q))@0,,False,
+"from 2(A,B) infer 3(A~2,B~3)",reshapes a formula,True,True,loses cut-elimination,,"cut of [⊢ ((∼hq ⊙′ ∼q) ⊙ (q ⅋ ∼q))@0] with [⊢ ((hq ⊙ q) ⊙′ (∼q ⊗ q))@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (hp ⊙′ p)@0 derivable; ⊢ (hq ⊙′ p)@0 not
+"from 2(A,B) infer 3(A~3,B~0)",reshapes a formula,True,True,loses cut-elimination,,"cut of [⊢ ((q ⊙′ ∼hq) ⊙ (∼hq ⊙′ ∼q))@0] with [⊢ ((∼q ⊙ hq) ⊙′ (hq ⊙ q))@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (hp ⊙′ p)@0 derivable; ⊢ (hq ⊙′ p)@0 not
+"from 2(A,B) infer 3(A~3,B~1)",reshapes a formula,True,True,proves something new in MLL,⊢ (∼q ⊙′ ∼q)@0,,True,⊢ (∼p ⅋ ((∼p ⅋ hp) ⊙′ p))@0 derivable; ⊢ (∼p ⅋ ((∼p ⅋ hq) ⊙′ p))@0 not
+"from 2(A,B) infer 3(A~3,B~2)",reshapes a formula,True,True,loses cut-elimination,,"cut of [⊢ ((q ⅋ ∼q) ⊙ (q ⊙′ hq))@0] with [⊢ ((∼q ⊗ q) ⊙′ (∼q ⊙ ∼hq))@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (∼p ⊙′ ∼hp)@0 derivable; ⊢ (∼p ⊙′ ∼hq)@0 not
+"from 2(A,B) infer 3(A~3,B~3)",reshapes a formula,True,True,proves something new in MLL,⊢ (∼p ⊙′ ((∼q ⊙′ p) ⊙ q))@0,,True,⊢ (∼p ⅋ ((∼p ⅋ hp) ⊙′ p))@0 derivable; ⊢ (∼p ⅋ ((∼p ⅋ hq) ⊙′ p))@0 not
+"from 3(A,B) infer 0(A~0,B~0)",changes a connective,False,True,proves something new in MLL,⊢ (p ⊗ ∼p)@0,,False,
+"from 3(A,B) infer 0(A~0,B~1)",reshapes a formula,True,True,loses cut-elimination,,"cut of [⊢ (hp ⊗ (∼hp ⊙′ (hp ⅋ p)))@0] with [⊢ (∼hp ⅋ (hp ⊙ (∼hp ⊗ ∼p)))@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (∼p ⊗ hp)@0 derivable; ⊢ (∼p ⊗ hq)@0 not
+"from 3(A,B) infer 0(A~0,B~2)",reshapes a formula,False,True,proves something new in MLL,⊢ (q ⊗ q)@0,,False,
+"from 3(A,B) infer 0(A~0,B~3)",reshapes a formula,True,True,loses cut-elimination,,"cut of [⊢ (∼p ⊗ (p ⊙′ (hp ⅋ ∼p)))@0] with [⊢ (p ⅋ (∼p ⊙ (∼hp ⊗ p)))@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (∼hp ⊗ p)@0 derivable; ⊢ (∼hq ⊗ p)@0 not
+"from 3(A,B) infer 0(A~1,B~0)",reshapes a formula,True,True,loses cut-elimination,,"cut of [⊢ ((∼p ⊙ (p ⅋ ∼hp)) ⊗ hp)@0] with [⊢ ((p ⊙′ (∼p ⊗ hp)) ⅋ ∼hp)@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (∼hp ⊗ p)@0 derivable; ⊢ (∼hq ⊗ p)@0 not
+"from 3(A,B) infer 0(A~1,B~1)",moves a formula (shape-restricted),True,True,proves something new in MLL,⊢ (p ⊗ ∼p)@0,,True,⊢ (∼hp ⊙′ ((hp ⅋ ∼p) ⊗ ∼hp))@0 derivable; ⊢ (∼hq ⊙′ ((hq ⅋ ∼p) ⊗ ∼hq))@0 not
+"from 3(A,B) infer 0(A~1,B~2)",reshapes a formula,True,True,loses cut-elimination,,"cut of [⊢ (((∼hp ⅋ ∼p) ⊙′ p) ⊗ ∼p)@0] with [⊢ (((hp ⊗ p) ⊙ ∼p) ⅋ p)@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (∼p ⊗ hp)@0 derivable; ⊢ (∼p ⊗ hq)@0 not
+"from 3(A,B) infer 0(A~1,B~3)",reshapes a formula,True,True,proves something new in MLL,⊢ (q ⊗ q)@0,,True,"⊢ p@3, ((∼p ⊙′ ∼p) ⊗ ∼p)@0 derivable; ⊢ q@3, ((∼p ⊙′ ∼p) ⊗ ∼p)@0 not"
+"from 3(A,B) infer 0(A~2,B~0)",reshapes a formula,False,True,proves something new in MLL,⊢ (q ⊗ q)@0,,False,
+"from 3(A,B) infer 0(A~2,B~1)",reshapes a formula,True,True,loses cut-elimination,,"cut of [⊢ ((∼p ⊗ p) ⅋ (p ⊗ hp))@0] with [⊢ ((p ⅋ ∼p) ⊗ (∼p ⅋ ∼hp))@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (∼hp ⊗ p)@0 derivable; ⊢ (∼hq ⊗ p)@0 not
+"from 3(A,B) infer 0(A~2,B~2)",reshapes a formula,False,True,proves something new in MLL,⊢ (p ⊗ ∼p)@0,,False,
+"from 3(A,B) infer 0(A~2,B~3)",reshapes a formula,True,True,loses cut-elimination,,"cut of [⊢ (q ⊗ ((q ⊗ ∼hq) ⅋ ∼q))@0] with [⊢ (∼q ⅋ ((∼q ⅋ hq) ⊗ q))@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (∼p ⊗ hp)@0 derivable; ⊢ (∼p ⊗ hq)@0 not
+"from 3(A,B) infer 0(A~3,B~0)",reshapes a formula,True,True,loses cut-elimination,,"cut of [⊢ ((hq ⊗ (∼hq ⊙′ ∼q)) ⊗ q)@0] with [⊢ ((∼hq ⅋ (hq ⊙ q)) ⅋ ∼q)@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (∼p ⊗ hp)@0 derivable; ⊢ (∼p ⊗ hq)@0 not
+"from 3(A,B) infer 0(A~3,B~1)",reshapes a formula,True,True,proves something new in MLL,⊢ (q ⊗ q)@0,,True,"⊢ p@3, ((∼p ⊙′ ∼p) ⊗ ∼p)@0 derivable; ⊢ q@3, ((∼p ⊙′ ∼p) ⊗ ∼p)@0 not"
+"from 3(A,B) infer 0(A~3,B~2)",reshapes a formula,True,True,loses cut-elimination,,"cut of [⊢ ((p ⊙ hp) ⅋ (∼p ⊗ p))@0] with [⊢ ((∼p ⊙′ ∼hp) ⊗ (p ⅋ ∼p))@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (∼hp ⊗ p)@0 derivable; ⊢ (∼hq ⊗ p)@0 not
+"from 3(A,B) infer 0(A~3,B~3)",reshapes a formula,True,True,proves something new in MLL,⊢ (p ⊗ ∼p)@0,,True,"⊢ p@2, ((p ⊗ ∼hp) ⊗ ∼p)@0 derivable; ⊢ p@2, ((p ⊗ ∼hq) ⊗ ∼p)@0 not"
+"from 3(A,B) infer 1(A~0,B~0)",changes a connective,False,True,proves something new in MLL,⊢ (∼q ⊙ q)@0,,False,
+"from 3(A,B) infer 1(A~0,B~1)",reshapes a formula,True,True,loses cut-elimination,,"cut of [⊢ (hp ⊙′ ((∼hp ⊗ ∼p) ⊙′ p))@0] with [⊢ (∼hp ⊙ ((hp ⅋ p) ⊙ ∼p))@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (∼hp ⊙ ∼p)@0 derivable; ⊢ (∼hq ⊙ ∼p)@0 not
+"from 3(A,B) infer 1(A~0,B~2)",reshapes a formula,False,True,proves something new in MLL,⊢ (p ⊙ p)@0,,False,
+"from 3(A,B) infer 1(A~0,B~3)",reshapes a formula,True,True,loses cut-elimination,,"cut of [⊢ (hq ⊙′ ((hq ⊗ ∼hq) ⊙ ∼q))@0] with [⊢ (∼hq ⊙ ((∼hq ⅋ hq) ⊙′ q))@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (∼hp ⊙ p)@0 derivable; ⊢ (∼hq ⊙ p)@0 not
+"from 3(A,B) infer 1(A~1,B~0)",reshapes a formula,True,True,loses cut-elimination,,"cut of [⊢ ((q ⊙′ (∼q ⊗ ∼hq)) ⊙′ hq)@0] with [⊢ ((∼q ⊙ (q ⅋ hq)) ⊙ ∼hq)@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (∼hp ⊙ p)@0 derivable; ⊢ (∼hq ⊙ p)@0 not
+"from 3(A,B) infer 1(A~1,B~1)",reshapes a formula,True,True,proves something new in MLL,⊢ (∼q ⊙ q)@0,,True,⊢ ((hp ⅋ (p ⊙ ∼hp)) ⅋ p)@0 derivable; ⊢ ((hq ⅋ (p ⊙ ∼hq)) ⅋ p)@0 not
+"from 3(A,B) infer 1(A~1,B~2)",reshapes a formula,True,True,loses cut-elimination,,"cut of [⊢ ((hp ⊗ (p ⅋ ∼p)) ⊙′ ∼hp)@0] with [⊢ ((∼hp ⅋ (∼p ⊗ p)) ⊙ hp)@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (∼hp ⊙ ∼p)@0 derivable; ⊢ (∼hq ⊙ ∼p)@0 not
+"from 3(A,B) infer 1(A~1,B~3)",reshapes a formula,True,True,proves something new in MLL,⊢ (p ⊙ p)@0,,True,"⊢ p@2, (∼hp ⊙ (∼hp ⅋ ∼hp))@0 derivable; ⊢ p@2, (∼hq ⊙ (∼hq ⅋ ∼hq))@0 not"
+"from 3(A,B) infer 1(A~2,B~0)",reshapes a formula,False,True,proves something new in MLL,⊢ (p ⊙ p)@0,,False,
+"from 3(A,B) infer 1(A~2,B~1)",reshapes a formula,True,True,loses cut-elimination,,"cut of [⊢ (p ⊙ ((∼p ⅋ ∼hp) ⊙ hp))@0] with [⊢ (∼p ⊙′ ((p ⊗ hp) ⊙′ ∼hp))@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (∼hp ⊙ p)@0 derivable; ⊢ (∼hq ⊙ p)@0 not
+"from 3(A,B) infer 1(A~2,B~2)",moves a formula (shape-restricted),False,True,proves something new in MLL,⊢ (∼q ⊙ q)@0,,False,
+"from 3(A,B) infer 1(A~2,B~3)",reshapes a formula,True,True,loses cut-elimination,,"cut of [⊢ (∼hp ⊙ ((∼hp ⊙′ ∼p) ⅋ hp))@0] with [⊢ (hp ⊙′ ((hp ⊙ p) ⊗ ∼hp))@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (∼hp ⊙ ∼p)@0 derivable; ⊢ (∼hq ⊙ ∼p)@0 not
+"from 3(A,B) infer 1(A~3,B~0)",reshapes a formula,True,True,loses cut-elimination,,"cut of [⊢ ((∼hp ⅋ (∼p ⊙ hp)) ⊙′ p)@0] with [⊢ ((hp ⊗ (p ⊙′ ∼hp)) ⊙ ∼p)@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (∼hp ⊙ ∼p)@0 derivable; ⊢ (∼hq ⊙ ∼p)@0 not
+"from 3(A,B) infer 1(A~3,B~1)",reshapes a formula,True,True,proves something new in MLL,⊢ (p ⊙ p)@0,,True,"⊢ p@2, (∼hp ⊙ (∼hp ⅋ ∼hp))@0 derivable; ⊢ p@2, (∼hq ⊙ (∼hq ⅋ ∼hq))@0 not"
+"from 3(A,B) infer 1(A~3,B~2)",reshapes a formula,True,True,loses cut-elimination,,"cut of [⊢ (∼hq ⊙′ (q ⊙ (hq ⅋ ∼hq)))@0] with [⊢ (hq ⊙ (∼q ⊙′ (∼hq ⊗ hq)))@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (∼hp ⊙ p)@0 derivable; ⊢ (∼hq ⊙ p)@0 not
+"from 3(A,B) infer 1(A~3,B~3)",reshapes a formula,True,True,proves something new in MLL,⊢ (∼q ⊙ q)@0,,True,⊢ (p ⊙ ((hp ⊗ hp) ⊗ ∼hp))@0 derivable; ⊢ (p ⊙ ((hq ⊗ hq) ⊗ ∼hq))@0 not
+"from 3(A,B) infer 2(A~0,B~0)",changes a connective,False,True,harmless (no link),,,False,
+"from 3(A,B) infer 2(A~0,B~1)",reshapes a formula,True,True,loses cut-elimination,,"cut of [⊢ ((∼hp ⅋ ∼p) ⊗ (∼p ⅋ hp))@0] with [⊢ ((hp ⊗ p) ⅋ (p ⊗ ∼hp))@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (p ⅋ ∼hp)@0 derivable; ⊢ (p ⅋ ∼hq)@0 not
+"from 3(A,B) infer 2(A~0,B~2)",reshapes a formula,False,True,proves something new in MLL,⊢ (∼p ⅋ ∼p)@0,,False,
+"from 3(A,B) infer 2(A~0,B~3)",reshapes a formula,True,True,loses cut-elimination,,"cut of [⊢ ((∼p ⊗ p) ⅋ (hp ⊙ ∼hp))@0] with [⊢ ((p ⅋ ∼p) ⊗ (∼hp ⊙′ hp))@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (hp ⅋ ∼p)@0 derivable; ⊢ (hq ⅋ ∼p)@0 not
+"from 3(A,B) infer 2(A~1,B~0)",reshapes a formula,True,True,loses cut-elimination,,"cut of [⊢ ((∼p ⊗ p) ⅋ (hp ⊙ ∼hp))@0] with [⊢ ((p ⅋ ∼p) ⊗ (∼hp ⊙′ hp))@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (hp ⅋ ∼p)@0 derivable; ⊢ (hq ⅋ ∼p)@0 not
+"from 3(A,B) infer 2(A~1,B~1)",reshapes a formula,True,True,proves something new in MLL,⊢ (∼p ⅋ ((p ⅋ ∼q) ⊗ q))@0,,True,⊢ (∼p ⅋ ((∼p ⅋ hp) ⊙′ p))@0 derivable; ⊢ (∼p ⅋ ((∼p ⅋ hq) ⊙′ p))@0 not
+"from 3(A,B) infer 2(A~1,B~2)",reshapes a formula,True,True,loses cut-elimination,,"cut of [⊢ ((hq ⊙ ∼hq) ⅋ (hq ⊗ q))@0] with [⊢ ((∼hq ⊙′ hq) ⊗ (∼hq ⅋ ∼q))@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (p ⅋ ∼hp)@0 derivable; ⊢ (p ⅋ ∼hq)@0 not
+"from 3(A,B) infer 2(A~1,B~3)",reshapes a formula,True,True,proves something new in MLL,⊢ (∼p ⅋ ∼p)@0,,True,"⊢ p@2, ((hp ⊗ hp) ⅋ hp)@0 derivable; ⊢ p@2, ((hq ⊗ hq) ⅋ hq)@0 not"
+"from 3(A,B) infer 2(A~2,B~0)",reshapes a formula,False,True,proves something new in MLL,⊢ (∼p ⅋ ∼p)@0,,False,
+"from 3(A,B) infer 2(A~2,B~1)",reshapes a formula,True,True,loses cut-elimination,,"cut of [⊢ ((∼p ⊗ p) ⅋ (hp ⊙ ∼hp))@0] with [⊢ ((p ⅋ ∼p) ⊗ (∼hp ⊙′ hp))@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (hp ⅋ ∼p)@0 derivable; ⊢ (hq ⅋ ∼p)@0 not
+"from 3(A,B) infer 2(A~2,B~2)",reshapes a formula,False,True,proves something new in MLL,⊢ (((∼q ⅋ ∼p) ⅋ p) ⅋ ∼q)@0,,False,
+"from 3(A,B) infer 2(A~2,B~3)",reshapes a formula,True,True,loses cut-elimination,,"cut of [⊢ ((∼hp ⅋ ∼p) ⊗ (∼p ⅋ hp))@0] with [⊢ ((hp ⊗ p) ⅋ (p ⊗ ∼hp))@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (p ⅋ ∼hp)@0 derivable; ⊢ (p ⅋ ∼hq)@0 not
+"from 3(A,B) infer 2(A~3,B~0)",reshapes a formula,True,True,loses cut-elimination,,"cut of [⊢ ((hp ⊙ ∼hp) ⅋ (∼p ⊗ hp))@0] with [⊢ ((∼hp ⊙′ hp) ⊗ (p ⅋ ∼hp))@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (p ⅋ ∼hp)@0 derivable; ⊢ (p ⅋ ∼hq)@0 not
+"from 3(A,B) infer 2(A~3,B~1)",reshapes a formula,True,True,proves something new in MLL,⊢ (∼p ⅋ ∼p)@0,,True,⊢ (((hp ⊗ hp) ⅋ hp) ⅋ p)@0 derivable; ⊢ (((hq ⊗ hq) ⅋ hq) ⅋ p)@0 not
+"from 3(A,B) infer 2(A~3,B~2)",reshapes a formula,True,True,loses cut-elimination,,"cut of [⊢ ((∼p ⊗ p) ⅋ (p ⊗ hp))@0] with [⊢ ((p ⅋ ∼p) ⊗ (∼p ⅋ ∼hp))@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (hp ⅋ ∼p)@0 derivable; ⊢ (hq ⅋ ∼p)@0 not
+"from 3(A,B) infer 2(A~3,B~3)",moves a formula (shape-restricted),True,True,proves something new in MLL,⊢ (∼q ⅋ ((q ⊗ ∼p) ⊙ p))@0,,True,⊢ ((hp ⊙ ∼hp) ⅋ (∼p ⊙′ p))@0 derivable; ⊢ ((hq ⊙ ∼hq) ⅋ (∼p ⊙′ p))@0 not
+"from 3(A,B) infer 3(A~0,B~1)",reshapes a formula,True,True,proves something new in MLL,⊢ (∼q ⊙′ ∼q)@0,,True,⊢ (hp ⊙′ ∼p)@0 derivable; ⊢ (hq ⊙′ ∼p)@0 not
+"from 3(A,B) infer 3(A~0,B~2)",reshapes a formula,False,True,proves something new in MLL,⊢ (∼q ⊙′ ∼q)@0,,False,
+"from 3(A,B) infer 3(A~0,B~3)",reshapes a formula,True,True,proves something new in MLL,⊢ (∼q ⊙′ ∼q)@0,,True,⊢ (hp ⊙′ ∼p)@0 derivable; ⊢ (hq ⊙′ ∼p)@0 not
+"from 3(A,B) infer 3(A~1,B~0)",reshapes a formula,True,True,proves something new in MLL,⊢ (∼q ⊙′ ∼q)@0,,True,⊢ (hp ⊙′ ∼p)@0 derivable; ⊢ (hq ⊙′ ∼p)@0 not
+"from 3(A,B) infer 3(A~1,B~1)",reshapes a formula,True,True,proves something new in MLL,⊢ ((p ⊙ (p ⊗ ∼p)) ⊙′ ∼p)@0,,True,⊢ ((hp ⊙′ (p ⊙ p)) ⅋ ∼hp)@0 derivable; ⊢ ((hq ⊙′ (p ⊙ p)) ⅋ ∼hq)@0 not
+"from 3(A,B) infer 3(A~1,B~2)",reshapes a formula,True,True,proves something new in MLL,⊢ (∼q ⊙′ ∼q)@0,,True,⊢ (hp ⊙′ ∼p)@0 derivable; ⊢ (hq ⊙′ ∼p)@0 not
+"from 3(A,B) infer 3(A~1,B~3)",reshapes a formula,True,True,proves something new in MLL,⊢ (∼q ⊙′ ∼q)@0,,True,⊢ ((p ⊙′ (p ⅋ ∼p)) ⊙′ ∼hp)@0 derivable; ⊢ ((p ⊙′ (p ⅋ ∼p)) ⊙′ ∼hq)@0 not
+"from 3(A,B) infer 3(A~2,B~0)",reshapes a formula,False,True,proves something new in MLL,⊢ (∼q ⊙′ ∼q)@0,,False,
+"from 3(A,B) infer 3(A~2,B~1)",reshapes a formula,True,True,proves something new in MLL,⊢ (∼q ⊙′ ∼q)@0,,True,⊢ (hp ⊙′ ∼p)@0 derivable; ⊢ (hq ⊙′ ∼p)@0 not
+"from 3(A,B) infer 3(A~2,B~2)",reshapes a formula,False,True,proves something new in MLL,⊢ ((∼p ⊗ q) ⅋ (∼p ⊙′ q))@0,,False,
+"from 3(A,B) infer 3(A~2,B~3)",reshapes a formula,True,True,proves something new in MLL,⊢ (∼q ⊙′ ∼q)@0,,True,⊢ (hp ⊙′ ∼p)@0 derivable; ⊢ (hq ⊙′ ∼p)@0 not
+"from 3(A,B) infer 3(A~3,B~0)",reshapes a formula,True,True,proves something new in MLL,⊢ (∼q ⊙′ ∼q)@0,,True,⊢ (hp ⊙′ ∼p)@0 derivable; ⊢ (hq ⊙′ ∼p)@0 not
+"from 3(A,B) infer 3(A~3,B~1)",reshapes a formula,True,True,proves something new in MLL,⊢ (∼q ⊙′ ∼q)@0,,True,⊢ ((p ⊙′ (p ⅋ ∼p)) ⊙′ ∼hp)@0 derivable; ⊢ ((p ⊙′ (p ⅋ ∼p)) ⊙′ ∼hq)@0 not
+"from 3(A,B) infer 3(A~3,B~2)",reshapes a formula,True,True,proves something new in MLL,⊢ (∼q ⊙′ ∼q)@0,,True,⊢ (hp ⊙′ ∼p)@0 derivable; ⊢ (hq ⊙′ ∼p)@0 not
+"from 3(A,B) infer 3(A~3,B~3)",reshapes a formula,True,True,proves something new in MLL,⊢ ((p ⊙ (p ⊗ ∼p)) ⊙′ ∼p)@0,,True,⊢ ((hp ⊙′ (p ⊙ p)) ⅋ ∼hp)@0 derivable; ⊢ ((hq ⊙′ (p ⊙ p)) ⅋ ∼hq)@0 not
+"from A,B infer 0(A~0,B~0)",one-premise rule introducing an 'and' connective,False,True,proves something new in MLL,⊢ (p ⊗ ∼p)@0,,False,
+"from A,B infer 0(A~0,B~1)",one-premise rule introducing an 'and' connective,True,True,loses cut-elimination,,"cut of [⊢ (hp ⊗ (∼hp ⊙′ (hp ⅋ p)))@0] with [⊢ (∼hp ⅋ (hp ⊙ (∼hp ⊗ ∼p)))@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (∼p ⊗ hp)@0 derivable; ⊢ (∼p ⊗ hq)@0 not
+"from A,B infer 0(A~0,B~2)",one-premise rule introducing an 'and' connective,False,True,proves something new in MLL,⊢ (q ⊗ q)@0,,False,
+"from A,B infer 0(A~0,B~3)",one-premise rule introducing an 'and' connective,True,True,loses cut-elimination,,"cut of [⊢ (∼p ⊗ (p ⊙′ (hp ⅋ ∼p)))@0] with [⊢ (p ⅋ (∼p ⊙ (∼hp ⊗ p)))@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (∼hp ⊗ p)@0 derivable; ⊢ (∼hq ⊗ p)@0 not
+"from A,B infer 0(A~1,B~0)",one-premise rule introducing an 'and' connective,True,True,loses cut-elimination,,"cut of [⊢ ((∼p ⊙ (p ⅋ ∼hp)) ⊗ hp)@0] with [⊢ ((p ⊙′ (∼p ⊗ hp)) ⅋ ∼hp)@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (∼hp ⊗ p)@0 derivable; ⊢ (∼hq ⊗ p)@0 not
+"from A,B infer 0(A~1,B~1)",one-premise rule introducing an 'and' connective,True,True,proves something new in MLL,⊢ (p ⊗ ∼p)@0,,True,⊢ (∼hp ⊙′ ((hp ⅋ ∼p) ⊗ ∼hp))@0 derivable; ⊢ (∼hq ⊙′ ((hq ⅋ ∼p) ⊗ ∼hq))@0 not
+"from A,B infer 0(A~1,B~2)",one-premise rule introducing an 'and' connective,True,True,loses cut-elimination,,"cut of [⊢ (((∼hp ⅋ ∼p) ⊙′ p) ⊗ ∼p)@0] with [⊢ (((hp ⊗ p) ⊙ ∼p) ⅋ p)@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (∼p ⊗ hp)@0 derivable; ⊢ (∼p ⊗ hq)@0 not
+"from A,B infer 0(A~1,B~3)",one-premise rule introducing an 'and' connective,True,True,proves something new in MLL,⊢ (q ⊗ q)@0,,True,"⊢ p@3, ((∼p ⊙′ ∼p) ⊗ ∼p)@0 derivable; ⊢ q@3, ((∼p ⊙′ ∼p) ⊗ ∼p)@0 not"
+"from A,B infer 0(A~2,B~0)",one-premise rule introducing an 'and' connective,False,True,proves something new in MLL,⊢ (q ⊗ q)@0,,False,
+"from A,B infer 0(A~2,B~1)",one-premise rule introducing an 'and' connective,True,True,loses cut-elimination,,"cut of [⊢ ((∼p ⊗ p) ⅋ (p ⊗ hp))@0] with [⊢ ((p ⅋ ∼p) ⊗ (∼p ⅋ ∼hp))@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (∼hp ⊗ p)@0 derivable; ⊢ (∼hq ⊗ p)@0 not
+"from A,B infer 0(A~2,B~2)",one-premise rule introducing an 'and' connective,False,True,proves something new in MLL,⊢ (p ⊗ ∼p)@0,,False,
+"from A,B infer 0(A~2,B~3)",one-premise rule introducing an 'and' connective,True,True,loses cut-elimination,,"cut of [⊢ (q ⊗ ((q ⊗ ∼hq) ⅋ ∼q))@0] with [⊢ (∼q ⅋ ((∼q ⅋ hq) ⊗ q))@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (∼p ⊗ hp)@0 derivable; ⊢ (∼p ⊗ hq)@0 not
+"from A,B infer 0(A~3,B~0)",one-premise rule introducing an 'and' connective,True,True,loses cut-elimination,,"cut of [⊢ ((hq ⊗ (∼hq ⊙′ ∼q)) ⊗ q)@0] with [⊢ ((∼hq ⅋ (hq ⊙ q)) ⅋ ∼q)@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (∼p ⊗ hp)@0 derivable; ⊢ (∼p ⊗ hq)@0 not
+"from A,B infer 0(A~3,B~1)",one-premise rule introducing an 'and' connective,True,True,proves something new in MLL,⊢ (q ⊗ q)@0,,True,"⊢ p@3, ((∼p ⊙′ ∼p) ⊗ ∼p)@0 derivable; ⊢ q@3, ((∼p ⊙′ ∼p) ⊗ ∼p)@0 not"
+"from A,B infer 0(A~3,B~2)",one-premise rule introducing an 'and' connective,True,True,loses cut-elimination,,"cut of [⊢ ((p ⊙ hp) ⅋ (∼p ⊗ p))@0] with [⊢ ((∼p ⊙′ ∼hp) ⊗ (p ⅋ ∼p))@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (∼hp ⊗ p)@0 derivable; ⊢ (∼hq ⊗ p)@0 not
+"from A,B infer 0(A~3,B~3)",one-premise rule introducing an 'and' connective,True,True,proves something new in MLL,⊢ (p ⊗ ∼p)@0,,True,"⊢ p@2, ((p ⊗ ∼hp) ⊗ ∼p)@0 derivable; ⊢ p@2, ((p ⊗ ∼hq) ⊗ ∼p)@0 not"
+"from A,B infer 1(A~0,B~0)",one-premise rule introducing an 'and' connective,False,True,proves something new in MLL,⊢ (∼q ⊙ q)@0,,False,
+"from A,B infer 1(A~0,B~1)",one-premise rule introducing an 'and' connective,True,True,loses cut-elimination,,"cut of [⊢ (hp ⊙′ ((∼hp ⊗ ∼p) ⊙′ p))@0] with [⊢ (∼hp ⊙ ((hp ⅋ p) ⊙ ∼p))@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (∼hp ⊙ ∼p)@0 derivable; ⊢ (∼hq ⊙ ∼p)@0 not
+"from A,B infer 1(A~0,B~2)",one-premise rule introducing an 'and' connective,False,True,proves something new in MLL,⊢ (p ⊙ p)@0,,False,
+"from A,B infer 1(A~0,B~3)",one-premise rule introducing an 'and' connective,True,True,loses cut-elimination,,"cut of [⊢ (hq ⊙′ ((hq ⊗ ∼hq) ⊙ ∼q))@0] with [⊢ (∼hq ⊙ ((∼hq ⅋ hq) ⊙′ q))@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (∼hp ⊙ p)@0 derivable; ⊢ (∼hq ⊙ p)@0 not
+"from A,B infer 1(A~1,B~0)",one-premise rule introducing an 'and' connective,True,True,loses cut-elimination,,"cut of [⊢ ((q ⊙′ (∼q ⊗ ∼hq)) ⊙′ hq)@0] with [⊢ ((∼q ⊙ (q ⅋ hq)) ⊙ ∼hq)@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (∼hp ⊙ p)@0 derivable; ⊢ (∼hq ⊙ p)@0 not
+"from A,B infer 1(A~1,B~1)",one-premise rule introducing an 'and' connective,True,True,proves something new in MLL,⊢ (∼q ⊙ q)@0,,True,⊢ ((hp ⅋ (p ⊙ ∼hp)) ⅋ p)@0 derivable; ⊢ ((hq ⅋ (p ⊙ ∼hq)) ⅋ p)@0 not
+"from A,B infer 1(A~1,B~2)",one-premise rule introducing an 'and' connective,True,True,loses cut-elimination,,"cut of [⊢ ((hp ⊗ (p ⅋ ∼p)) ⊙′ ∼hp)@0] with [⊢ ((∼hp ⅋ (∼p ⊗ p)) ⊙ hp)@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (∼hp ⊙ ∼p)@0 derivable; ⊢ (∼hq ⊙ ∼p)@0 not
+"from A,B infer 1(A~1,B~3)",one-premise rule introducing an 'and' connective,True,True,proves something new in MLL,⊢ (p ⊙ p)@0,,True,"⊢ p@2, (∼hp ⊙ (∼hp ⅋ ∼hp))@0 derivable; ⊢ p@2, (∼hq ⊙ (∼hq ⅋ ∼hq))@0 not"
+"from A,B infer 1(A~2,B~0)",one-premise rule introducing an 'and' connective,False,True,proves something new in MLL,⊢ (p ⊙ p)@0,,False,
+"from A,B infer 1(A~2,B~1)",one-premise rule introducing an 'and' connective,True,True,loses cut-elimination,,"cut of [⊢ (p ⊙ ((∼p ⅋ ∼hp) ⊙ hp))@0] with [⊢ (∼p ⊙′ ((p ⊗ hp) ⊙′ ∼hp))@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (∼hp ⊙ p)@0 derivable; ⊢ (∼hq ⊙ p)@0 not
+"from A,B infer 1(A~2,B~2)",one-premise rule introducing an 'and' connective,False,True,proves something new in MLL,⊢ (∼q ⊙ q)@0,,False,
+"from A,B infer 1(A~2,B~3)",one-premise rule introducing an 'and' connective,True,True,loses cut-elimination,,"cut of [⊢ (∼hp ⊙ ((∼hp ⊙′ ∼p) ⅋ hp))@0] with [⊢ (hp ⊙′ ((hp ⊙ p) ⊗ ∼hp))@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (∼hp ⊙ ∼p)@0 derivable; ⊢ (∼hq ⊙ ∼p)@0 not
+"from A,B infer 1(A~3,B~0)",one-premise rule introducing an 'and' connective,True,True,loses cut-elimination,,"cut of [⊢ ((∼hp ⅋ (∼p ⊙ hp)) ⊙′ p)@0] with [⊢ ((hp ⊗ (p ⊙′ ∼hp)) ⊙ ∼p)@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (∼hp ⊙ ∼p)@0 derivable; ⊢ (∼hq ⊙ ∼p)@0 not
+"from A,B infer 1(A~3,B~1)",one-premise rule introducing an 'and' connective,True,True,proves something new in MLL,⊢ (p ⊙ p)@0,,True,"⊢ p@2, (∼hp ⊙ (∼hp ⅋ ∼hp))@0 derivable; ⊢ p@2, (∼hq ⊙ (∼hq ⅋ ∼hq))@0 not"
+"from A,B infer 1(A~3,B~2)",one-premise rule introducing an 'and' connective,True,True,loses cut-elimination,,"cut of [⊢ (∼hq ⊙′ (q ⊙ (hq ⅋ ∼hq)))@0] with [⊢ (hq ⊙ (∼q ⊙′ (∼hq ⊗ hq)))@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (∼hp ⊙ p)@0 derivable; ⊢ (∼hq ⊙ p)@0 not
+"from A,B infer 1(A~3,B~3)",one-premise rule introducing an 'and' connective,True,True,proves something new in MLL,⊢ (∼q ⊙ q)@0,,True,⊢ (p ⊙ ((hp ⊗ hp) ⊗ ∼hp))@0 derivable; ⊢ (p ⊙ ((hq ⊗ hq) ⊗ ∼hq))@0 not
+"from A,B infer 2(A~0,B~1)",'or' rule that also moves,True,True,loses cut-elimination,,"cut of [⊢ ((∼hp ⅋ ∼p) ⊗ (∼p ⅋ hp))@0] with [⊢ ((hp ⊗ p) ⅋ (p ⊗ ∼hp))@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (p ⅋ ∼hp)@0 derivable; ⊢ (p ⅋ ∼hq)@0 not
+"from A,B infer 2(A~0,B~2)",'or' rule that also moves,False,True,proves something new in MLL,⊢ (∼p ⅋ ∼p)@0,,False,
+"from A,B infer 2(A~0,B~3)",'or' rule that also moves,True,True,loses cut-elimination,,"cut of [⊢ ((∼p ⊗ p) ⅋ (hp ⊙ ∼hp))@0] with [⊢ ((p ⅋ ∼p) ⊗ (∼hp ⊙′ hp))@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (hp ⅋ ∼p)@0 derivable; ⊢ (hq ⅋ ∼p)@0 not
+"from A,B infer 2(A~1,B~0)",'or' rule that also moves,True,True,loses cut-elimination,,"cut of [⊢ ((∼p ⊗ p) ⅋ (hp ⊙ ∼hp))@0] with [⊢ ((p ⅋ ∼p) ⊗ (∼hp ⊙′ hp))@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (hp ⅋ ∼p)@0 derivable; ⊢ (hq ⅋ ∼p)@0 not
+"from A,B infer 2(A~1,B~1)",'or' rule that also moves,True,True,proves something new in MLL,⊢ (∼p ⅋ ((p ⅋ ∼q) ⊗ q))@0,,True,⊢ (∼p ⅋ ((∼p ⅋ hp) ⊙′ p))@0 derivable; ⊢ (∼p ⅋ ((∼p ⅋ hq) ⊙′ p))@0 not
+"from A,B infer 2(A~1,B~2)",'or' rule that also moves,True,True,loses cut-elimination,,"cut of [⊢ ((hq ⊙ ∼hq) ⅋ (hq ⊗ q))@0] with [⊢ ((∼hq ⊙′ hq) ⊗ (∼hq ⅋ ∼q))@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (p ⅋ ∼hp)@0 derivable; ⊢ (p ⅋ ∼hq)@0 not
+"from A,B infer 2(A~1,B~3)",'or' rule that also moves,True,True,proves something new in MLL,⊢ (∼p ⅋ ∼p)@0,,True,"⊢ p@2, ((hp ⊗ hp) ⅋ hp)@0 derivable; ⊢ p@2, ((hq ⊗ hq) ⅋ hq)@0 not"
+"from A,B infer 2(A~2,B~0)",'or' rule that also moves,False,True,proves something new in MLL,⊢ (∼p ⅋ ∼p)@0,,False,
+"from A,B infer 2(A~2,B~1)",'or' rule that also moves,True,True,loses cut-elimination,,"cut of [⊢ ((∼p ⊗ p) ⅋ (hp ⊙ ∼hp))@0] with [⊢ ((p ⅋ ∼p) ⊗ (∼hp ⊙′ hp))@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (hp ⅋ ∼p)@0 derivable; ⊢ (hq ⅋ ∼p)@0 not
+"from A,B infer 2(A~2,B~2)",'or' rule that also moves,False,True,proves something new in MLL,⊢ (((∼q ⅋ ∼p) ⅋ p) ⅋ ∼q)@0,,False,
+"from A,B infer 2(A~2,B~3)",'or' rule that also moves,True,True,loses cut-elimination,,"cut of [⊢ ((∼hp ⅋ ∼p) ⊗ (∼p ⅋ hp))@0] with [⊢ ((hp ⊗ p) ⅋ (p ⊗ ∼hp))@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (p ⅋ ∼hp)@0 derivable; ⊢ (p ⅋ ∼hq)@0 not
+"from A,B infer 2(A~3,B~0)",'or' rule that also moves,True,True,loses cut-elimination,,"cut of [⊢ ((hp ⊙ ∼hp) ⅋ (∼p ⊗ hp))@0] with [⊢ ((∼hp ⊙′ hp) ⊗ (p ⅋ ∼hp))@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (p ⅋ ∼hp)@0 derivable; ⊢ (p ⅋ ∼hq)@0 not
+"from A,B infer 2(A~3,B~1)",'or' rule that also moves,True,True,proves something new in MLL,⊢ (∼p ⅋ ∼p)@0,,True,⊢ (((hp ⊗ hp) ⅋ hp) ⅋ p)@0 derivable; ⊢ (((hq ⊗ hq) ⅋ hq) ⅋ p)@0 not
+"from A,B infer 2(A~3,B~2)",'or' rule that also moves,True,True,loses cut-elimination,,"cut of [⊢ ((∼p ⊗ p) ⅋ (p ⊗ hp))@0] with [⊢ ((p ⅋ ∼p) ⊗ (∼p ⅋ ∼hp))@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (hp ⅋ ∼p)@0 derivable; ⊢ (hq ⅋ ∼p)@0 not
+"from A,B infer 2(A~3,B~3)",'or' rule that also moves,True,True,proves something new in MLL,⊢ (∼q ⅋ ((q ⊗ ∼p) ⊙ p))@0,,True,⊢ ((hp ⊙ ∼hp) ⅋ (∼p ⊙′ p))@0 derivable; ⊢ ((hq ⊙ ∼hq) ⅋ (∼p ⊙′ p))@0 not
+"from A,B infer 3(A~0,B~1)",'or' rule that also moves,True,True,loses cut-elimination,,"cut of [⊢ ((∼hp ⊙ hp) ⊙′ (∼p ⊗ p))@0] with [⊢ ((hp ⊙′ ∼hp) ⊙ (p ⅋ ∼p))@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (hp ⊙′ p)@0 derivable; ⊢ (hq ⊙′ p)@0 not
+"from A,B infer 3(A~0,B~2)",'or' rule that also moves,False,True,proves something new in MLL,⊢ (∼q ⊙′ ∼q)@0,,False,
+"from A,B infer 3(A~0,B~3)",'or' rule that also moves,True,True,loses cut-elimination,,"cut of [⊢ ((∼hq ⊙ hq) ⊙′ (q ⊙ ∼q))@0] with [⊢ ((hq ⊙′ ∼hq) ⊙ (∼q ⊙′ q))@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (∼p ⊙′ ∼hp)@0 derivable; ⊢ (∼p ⊙′ ∼hq)@0 not
+"from A,B infer 3(A~1,B~0)",'or' rule that also moves,True,True,loses cut-elimination,,"cut of [⊢ ((∼hp ⊗ hp) ⊙′ (∼p ⊙ ∼hp))@0] with [⊢ ((hp ⅋ ∼hp) ⊙ (p ⊙′ hp))@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (∼p ⊙′ ∼hp)@0 derivable; ⊢ (∼p ⊙′ ∼hq)@0 not
+"from A,B infer 3(A~1,B~1)",'or' rule that also moves,True,True,proves something new in MLL,⊢ ((p ⊙ (p ⊗ ∼p)) ⊙′ ∼p)@0,,True,⊢ (∼p ⅋ ((∼p ⅋ hp) ⊙′ p))@0 derivable; ⊢ (∼p ⅋ ((∼p ⅋ hq) ⊙′ p))@0 not
+"from A,B infer 3(A~1,B~2)",'or' rule that also moves,True,True,loses cut-elimination,,"cut of [⊢ ((q ⊙′ ∼q) ⊙ (∼q ⊙′ hq))@0] with [⊢ ((∼q ⊙ q) ⊙′ (q ⊙ ∼hq))@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (hp ⊙′ p)@0 derivable; ⊢ (hq ⊙′ p)@0 not
+"from A,B infer 3(A~1,B~3)",'or' rule that also moves,True,True,proves something new in MLL,⊢ (∼q ⊙′ ∼q)@0,,True,⊢ ((∼p ⊙′ (∼p ⊙ hp)) ⊙′ p)@0 derivable; ⊢ ((∼p ⊙′ (∼p ⊙ hq)) ⊙′ p)@0 not
+"from A,B infer 3(A~2,B~0)",'or' rule that also moves,False,True,proves something new in MLL,⊢ (∼q ⊙′ ∼q)@0,,False,
+"from A,B infer 3(A~2,B~1)",'or' rule that also moves,True,True,loses cut-elimination,,"cut of [⊢ ((q ⊙′ hq) ⊙ (hq ⊙′ ∼hq))@0] with [⊢ ((∼q ⊙ ∼hq) ⊙′ (∼hq ⊙ hq))@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (∼p ⊙′ ∼hp)@0 derivable; ⊢ (∼p ⊙′ ∼hq)@0 not
+"from A,B infer 3(A~2,B~2)",'or' rule that also moves,False,True,proves something new in MLL,⊢ ((∼p ⊗ q) ⅋ (∼p ⊙′ q))@0,,False,
+"from A,B infer 3(A~2,B~3)",'or' rule that also moves,True,True,loses cut-elimination,,"cut of [⊢ ((∼hq ⊙′ ∼q) ⊙ (q ⅋ ∼q))@0] with [⊢ ((hq ⊙ q) ⊙′ (∼q ⊗ q))@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (hp ⊙′ p)@0 derivable; ⊢ (hq ⊙′ p)@0 not
+"from A,B infer 3(A~3,B~0)",'or' rule that also moves,True,True,loses cut-elimination,,"cut of [⊢ ((q ⊙′ ∼hq) ⊙ (∼hq ⊙′ ∼q))@0] with [⊢ ((∼q ⊙ hq) ⊙′ (hq ⊙ q))@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (hp ⊙′ p)@0 derivable; ⊢ (hq ⊙′ p)@0 not
+"from A,B infer 3(A~3,B~1)",'or' rule that also moves,True,True,proves something new in MLL,⊢ (∼q ⊙′ ∼q)@0,,True,⊢ (∼p ⅋ ((∼p ⅋ hp) ⊙′ p))@0 derivable; ⊢ (∼p ⅋ ((∼p ⅋ hq) ⊙′ p))@0 not
+"from A,B infer 3(A~3,B~2)",'or' rule that also moves,True,True,loses cut-elimination,,"cut of [⊢ ((q ⅋ ∼q) ⊙ (q ⊙′ hq))@0] with [⊢ ((∼q ⊗ q) ⊙′ (∼q ⊙ ∼hq))@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (∼p ⊙′ ∼hp)@0 derivable; ⊢ (∼p ⊙′ ∼hq)@0 not
+"from A,B infer 3(A~3,B~3)",'or' rule that also moves,True,True,proves something new in MLL,⊢ (∼p ⊙′ ((∼q ⊙′ p) ⊙ q))@0,,True,⊢ (∼p ⅋ ((∼p ⅋ hp) ⊙′ p))@0 derivable; ⊢ (∼p ⅋ ((∼p ⅋ hq) ⊙′ p))@0 not
+"from 0(A,B) infer A~0, B~0",removes a connective,False,True,proves something new in MLL,⊢ (p ⅋ ((q ⅋ ∼p) ⅋ ∼q))@0,,False,
+"from 0(A,B) infer A~0, B~1",removes a connective,True,True,proves something new in MLL,⊢ (q ⅋ (∼q ⅋ (p ⊗ ∼p)))@0,,True,⊢ (∼p ⅋ ((∼p ⅋ hp) ⊙′ p))@0 derivable; ⊢ (∼p ⅋ ((∼p ⅋ hq) ⊙′ p))@0 not
+"from 0(A,B) infer A~0, B~2",removes a connective,False,True,proves something new in MLL,⊢ (p ⅋ (q ⅋ (∼p ⅋ q)))@0,,False,
+"from 0(A,B) infer A~0, B~3",removes a connective,True,True,proves something new in MLL,⊢ ((∼q ⅋ q) ⅋ (p ⅋ ∼p))@0,,True,⊢ (∼p ⅋ ((∼p ⅋ hp) ⊙′ p))@0 derivable; ⊢ (∼p ⅋ ((∼p ⅋ hq) ⊙′ p))@0 not
+"from 0(A,B) infer A~1, B~0",removes a connective,True,True,proves something new in MLL,⊢ (q ⅋ (∼q ⅋ (p ⊗ ∼p)))@0,,True,⊢ (∼p ⅋ ((∼p ⅋ hp) ⊙′ p))@0 derivable; ⊢ (∼p ⅋ ((∼p ⅋ hq) ⊙′ p))@0 not
+"from 0(A,B) infer A~1, B~1",removes a connective,True,True,proves something new in MLL,⊢ (p ⅋ ((∼p ⅋ ∼q) ⅋ q))@0,,True,⊢ ((∼p ⅋ (∼p ⊙′ hp)) ⊙′ ∼hp)@0 derivable; ⊢ ((∼p ⅋ (∼p ⊙′ hq)) ⊙′ ∼hq)@0 not
+"from 0(A,B) infer A~1, B~2",removes a connective,True,True,proves something new in MLL,⊢ ((p ⅋ (∼q ⊗ q)) ⅋ p)@0,,True,⊢ (((hp ⊙′ hp) ⊙′ p) ⅋ hp)@0 derivable; ⊢ (((hq ⊙′ hq) ⊙′ p) ⅋ hq)@0 not
+"from 0(A,B) infer A~1, B~3",removes a connective,True,True,proves something new in MLL,⊢ ((∼q ⅋ q) ⅋ (p ⅋ p))@0,,True,⊢ (((hp ⊙′ hp) ⊙′ p) ⅋ hp)@0 derivable; ⊢ (((hq ⊙′ hq) ⊙′ p) ⅋ hq)@0 not
+"from 0(A,B) infer A~2, B~0",removes a connective,False,True,proves something new in MLL,⊢ (p ⅋ (q ⅋ (∼p ⅋ q)))@0,,False,
+"from 0(A,B) infer A~2, B~1",removes a connective,True,True,proves something new in MLL,⊢ ((p ⅋ (∼q ⊗ q)) ⅋ p)@0,,True,⊢ (((hp ⊙′ hp) ⊙′ p) ⅋ hp)@0 derivable; ⊢ (((hq ⊙′ hq) ⊙′ p) ⅋ hq)@0 not
+"from 0(A,B) infer A~2, B~2",removes a connective,False,True,proves something new in MLL,⊢ (q ⅋ ((∼p ⅋ ∼p) ⅋ q))@0,,False,
+"from 0(A,B) infer A~2, B~3",removes a connective,True,True,proves something new in MLL,⊢ ((∼q ⅋ q) ⅋ (p ⅋ p))@0,,True,⊢ (((hp ⊙′ hp) ⊙′ p) ⅋ hp)@0 derivable; ⊢ (((hq ⊙′ hq) ⊙′ p) ⅋ hq)@0 not
+"from 0(A,B) infer A~3, B~0",removes a connective,True,True,proves something new in MLL,⊢ ((∼q ⅋ q) ⅋ (p ⅋ ∼p))@0,,True,⊢ (∼p ⅋ ((∼p ⅋ hp) ⊙′ p))@0 derivable; ⊢ (∼p ⅋ ((∼p ⅋ hq) ⊙′ p))@0 not
+"from 0(A,B) infer A~3, B~1",removes a connective,True,True,proves something new in MLL,⊢ ((∼q ⅋ q) ⅋ (p ⅋ p))@0,,True,⊢ (((hp ⊙′ hp) ⊙′ p) ⅋ hp)@0 derivable; ⊢ (((hq ⊙′ hq) ⊙′ p) ⅋ hq)@0 not
+"from 0(A,B) infer A~3, B~2",removes a connective,True,True,proves something new in MLL,⊢ ((∼q ⅋ q) ⅋ (p ⅋ p))@0,,True,⊢ (((hp ⊙′ hp) ⊙′ p) ⅋ hp)@0 derivable; ⊢ (((hq ⊙′ hq) ⊙′ p) ⅋ hq)@0 not
+"from 0(A,B) infer A~3, B~3",removes a connective,True,True,proves something new in MLL,⊢ ((∼q ⅋ q) ⅋ (p ⅋ ∼p))@0,,True,⊢ (p ⊙′ (∼hp ⅋ (∼p ⊙ p)))@0 derivable; ⊢ (p ⊙′ (∼hq ⅋ (∼p ⊙ p)))@0 not
+"from 1(A,B) infer A~0, B~0",removes a connective,False,True,proves something new in MLL,⊢ (p ⅋ ((q ⅋ ∼p) ⅋ ∼q))@0,,False,
+"from 1(A,B) infer A~0, B~1",removes a connective,True,True,proves something new in MLL,⊢ (q ⅋ (∼q ⅋ (p ⊗ ∼p)))@0,,True,⊢ (∼p ⅋ ((∼p ⅋ hp) ⊙′ p))@0 derivable; ⊢ (∼p ⅋ ((∼p ⅋ hq) ⊙′ p))@0 not
+"from 1(A,B) infer A~0, B~2",removes a connective,False,True,proves something new in MLL,⊢ (p ⅋ (q ⅋ (∼p ⅋ q)))@0,,False,
+"from 1(A,B) infer A~0, B~3",removes a connective,True,True,proves something new in MLL,⊢ ((∼q ⅋ q) ⅋ (p ⅋ ∼p))@0,,True,⊢ (∼p ⅋ ((∼p ⅋ hp) ⊙′ p))@0 derivable; ⊢ (∼p ⅋ ((∼p ⅋ hq) ⊙′ p))@0 not
+"from 1(A,B) infer A~1, B~0",removes a connective,True,True,proves something new in MLL,⊢ (q ⅋ (∼q ⅋ (p ⊗ ∼p)))@0,,True,⊢ (∼p ⅋ ((∼p ⅋ hp) ⊙′ p))@0 derivable; ⊢ (∼p ⅋ ((∼p ⅋ hq) ⊙′ p))@0 not
+"from 1(A,B) infer A~1, B~1",removes a connective,True,True,proves something new in MLL,⊢ ((p ⊗ ∼p) ⅋ (p ⊗ ∼p))@0,,True,⊢ ((∼p ⅋ (∼p ⊙′ hp)) ⊙′ ∼hp)@0 derivable; ⊢ ((∼p ⅋ (∼p ⊙′ hq)) ⊙′ ∼hq)@0 not
+"from 1(A,B) infer A~1, B~2",removes a connective,True,True,proves something new in MLL,⊢ ((p ⅋ (∼q ⊗ q)) ⅋ p)@0,,True,⊢ (((hp ⊙′ hp) ⊙′ p) ⅋ hp)@0 derivable; ⊢ (((hq ⊙′ hq) ⊙′ p) ⅋ hq)@0 not
+"from 1(A,B) infer A~1, B~3",removes a connective,True,True,proves something new in MLL,⊢ ((p ⅋ (∼q ⊗ q)) ⅋ p)@0,,True,⊢ (((hp ⊙′ hp) ⊙′ p) ⅋ hp)@0 derivable; ⊢ (((hq ⊙′ hq) ⊙′ p) ⅋ hq)@0 not
+"from 1(A,B) infer A~2, B~0",removes a connective,False,True,proves something new in MLL,⊢ (p ⅋ (q ⅋ (∼p ⅋ q)))@0,,False,
+"from 1(A,B) infer A~2, B~1",removes a connective,True,True,proves something new in MLL,⊢ ((p ⅋ (∼q ⊗ q)) ⅋ p)@0,,True,⊢ (((hp ⊙′ hp) ⊙′ p) ⅋ hp)@0 derivable; ⊢ (((hq ⊙′ hq) ⊙′ p) ⅋ hq)@0 not
+"from 1(A,B) infer A~2, B~2",removes a connective,False,True,proves something new in MLL,⊢ (q ⅋ ((∼p ⅋ ∼p) ⅋ q))@0,,False,
+"from 1(A,B) infer A~2, B~3",removes a connective,True,True,proves something new in MLL,⊢ ((∼q ⅋ q) ⅋ (p ⅋ p))@0,,True,⊢ (((hp ⊙′ hp) ⊙′ p) ⅋ hp)@0 derivable; ⊢ (((hq ⊙′ hq) ⊙′ p) ⅋ hq)@0 not
+"from 1(A,B) infer A~3, B~0",removes a connective,True,True,proves something new in MLL,⊢ ((∼q ⅋ q) ⅋ (p ⅋ ∼p))@0,,True,⊢ (∼p ⅋ ((∼p ⅋ hp) ⊙′ p))@0 derivable; ⊢ (∼p ⅋ ((∼p ⅋ hq) ⊙′ p))@0 not
+"from 1(A,B) infer A~3, B~1",removes a connective,True,True,proves something new in MLL,⊢ ((p ⅋ (∼q ⊗ q)) ⅋ p)@0,,True,⊢ (((hp ⊙′ hp) ⊙′ p) ⅋ hp)@0 derivable; ⊢ (((hq ⊙′ hq) ⊙′ p) ⅋ hq)@0 not
+"from 1(A,B) infer A~3, B~2",removes a connective,True,True,proves something new in MLL,⊢ ((∼q ⅋ q) ⅋ (p ⅋ p))@0,,True,⊢ (((hp ⊙′ hp) ⊙′ p) ⅋ hp)@0 derivable; ⊢ (((hq ⊙′ hq) ⊙′ p) ⅋ hq)@0 not
+"from 1(A,B) infer A~3, B~3",removes a connective,True,True,proves something new in MLL,⊢ (p ⅋ ((∼p ⅋ ∼q) ⅋ q))@0,,True,⊢ ((p ⊙′ (p ⅋ ∼p)) ⊙′ ∼hp)@0 derivable; ⊢ ((p ⊙′ (p ⅋ ∼p)) ⊙′ ∼hq)@0 not
+"from 2(A,B) infer A~0, B~0",removes a connective,False,True,harmless (no link),,,False,
+"from 2(A,B) infer A~0, B~1",removes a connective,True,True,proves something new in MLL,"⊢ p@0, p@0",,,(closure exploded)
+"from 2(A,B) infer A~0, B~2",removes a connective,False,True,proves something new in MLL,⊢ (∼p ⅋ ∼p)@0,,False,
+"from 2(A,B) infer A~0, B~3",removes a connective,True,True,proves something new in MLL,"⊢ p@0, p@0",,,(closure exploded)
+"from 2(A,B) infer A~1, B~0",removes a connective,True,True,proves something new in MLL,"⊢ p@2, p@2",,,(closure exploded)
+"from 2(A,B) infer A~1, B~1",removes a connective,True,True,proves something new in MLL,"⊢ p@0, (∼p ⅋ (∼p ⊙′ p))@0",,,(closure exploded)
+"from 2(A,B) infer A~1, B~2",removes a connective,True,True,proves something new in MLL,"⊢ p@2, p@2",,,(closure exploded)
+"from 2(A,B) infer A~1, B~3",removes a connective,True,True,proves something new in MLL,"⊢ p@2, p@2",,,(closure exploded)
+"from 2(A,B) infer A~2, B~0",removes a connective,False,True,proves something new in MLL,⊢ (∼p ⅋ ∼p)@0,,False,
+"from 2(A,B) infer A~2, B~1",removes a connective,True,True,proves something new in MLL,"⊢ p@0, p@0",,,(closure exploded)
+"from 2(A,B) infer A~2, B~2",removes a connective,False,True,proves something new in MLL,⊢ ((p ⅋ (p ⊗ q)) ⅋ q)@0,,False,
+"from 2(A,B) infer A~2, B~3",removes a connective,True,True,proves something new in MLL,"⊢ p@0, p@0",,,(closure exploded)
+"from 2(A,B) infer A~3, B~0",removes a connective,True,True,proves something new in MLL,"⊢ p@2, p@2",,,(closure exploded)
+"from 2(A,B) infer A~3, B~1",removes a connective,True,True,proves something new in MLL,"⊢ p@0, p@0",,,(closure exploded)
+"from 2(A,B) infer A~3, B~2",removes a connective,True,True,proves something new in MLL,"⊢ p@2, p@2",,,(closure exploded)
+"from 2(A,B) infer A~3, B~3",removes a connective,True,True,proves something new in MLL,"⊢ p@2, (p ⊗ (p ⊙ ∼p))@0",,,(closure exploded)
+"from 3(A,B) infer A~0, B~0",removes a connective,False,True,harmless (no link),,,False,
+"from 3(A,B) infer A~0, B~1",removes a connective,True,True,proves something new in MLL,"⊢ p@0, p@0",,,(closure exploded)
+"from 3(A,B) infer A~0, B~2",removes a connective,False,True,proves something new in MLL,⊢ (∼p ⅋ ∼p)@0,,False,
+"from 3(A,B) infer A~0, B~3",removes a connective,True,True,proves something new in MLL,"⊢ p@0, p@0",,,(closure exploded)
+"from 3(A,B) infer A~1, B~0",removes a connective,True,True,proves something new in MLL,"⊢ p@2, p@2",,,(closure exploded)
+"from 3(A,B) infer A~1, B~1",removes a connective,True,True,proves something new in MLL,"⊢ p@0, (∼p ⅋ (∼p ⊙′ p))@0",,,(closure exploded)
+"from 3(A,B) infer A~1, B~2",removes a connective,True,True,proves something new in MLL,"⊢ p@2, p@2",,,(closure exploded)
+"from 3(A,B) infer A~1, B~3",removes a connective,True,True,proves something new in MLL,"⊢ p@2, p@2",,,(closure exploded)
+"from 3(A,B) infer A~2, B~0",removes a connective,False,True,proves something new in MLL,⊢ (∼p ⅋ ∼p)@0,,False,
+"from 3(A,B) infer A~2, B~1",removes a connective,True,True,proves something new in MLL,"⊢ p@0, p@0",,,(closure exploded)
+"from 3(A,B) infer A~2, B~2",removes a connective,False,True,proves something new in MLL,⊢ ((p ⅋ (p ⊗ q)) ⅋ q)@0,,False,
+"from 3(A,B) infer A~2, B~3",removes a connective,True,True,proves something new in MLL,"⊢ p@0, p@0",,,(closure exploded)
+"from 3(A,B) infer A~3, B~0",removes a connective,True,True,proves something new in MLL,"⊢ p@2, p@2",,,(closure exploded)
+"from 3(A,B) infer A~3, B~1",removes a connective,True,True,proves something new in MLL,"⊢ p@0, p@0",,,(closure exploded)
+"from 3(A,B) infer A~3, B~2",removes a connective,True,True,proves something new in MLL,"⊢ p@2, p@2",,,(closure exploded)
+"from 3(A,B) infer A~3, B~3",removes a connective,True,True,proves something new in MLL,"⊢ p@2, (p ⊗ (p ⊙ ∼p))@0",,,(closure exploded)
+"from G,A and D,B infer G,D,0(A~0,B~1)",'and' rule that also moves,True,True,proves something new in MLL,⊢ ((∼q ⅋ q) ⊗ (∼p ⊗ p))@0,,True,⊢ ((p ⊙′ (∼hp ⊗ ∼hp)) ⅋ hp)@0 derivable; ⊢ ((p ⊙′ (∼hq ⊗ ∼hq)) ⅋ hq)@0 not
+"from G,A and D,B infer G,D,0(A~0,B~2)",'and' rule that also moves,False,True,proves something new in MLL,⊢ (((q ⊗ q) ⅋ ∼q) ⅋ q)@0,,False,
+"from G,A and D,B infer G,D,0(A~0,B~3)",'and' rule that also moves,True,True,proves something new in MLL,⊢ (∼p ⅋ (p ⊗ (q ⊙ ∼q)))@0,,True,"⊢ p@0, (∼p ⊙′ (p ⊗ hp))@0 derivable; ⊢ p@0, (∼p ⊙′ (p ⊗ hq))@0 not"
+"from G,A and D,B infer G,D,0(A~1,B~0)",'and' rule that also moves,True,True,proves something new in MLL,⊢ (∼p ⅋ ((∼p ⊗ p) ⊗ p))@0,,True,⊢ ((∼p ⅋ (hp ⊗ p)) ⅋ ∼p)@0 derivable; ⊢ ((∼p ⅋ (hq ⊗ p)) ⅋ ∼p)@0 not
+"from G,A and D,B infer G,D,0(A~1,B~1)",'and' rule that also moves,True,True,proves something new in MLL,⊢ ((p ⊗ ∼p) ⊗ (∼p ⊗ p))@0,,True,⊢ (hp ⊙′ ((∼hp ⊗ p) ⊙′ p))@0 derivable; ⊢ (hq ⊙′ ((∼hq ⊗ p) ⊙′ p))@0 not
+"from G,A and D,B infer G,D,0(A~1,B~2)",'and' rule that also moves,True,True,proves something new in MLL,⊢ (q ⅋ ((∼p ⊗ p) ⊗ q))@0,,True,"⊢ p@2, ((hp ⊗ hp) ⅋ hp)@0 derivable; ⊢ p@2, ((hq ⊗ hq) ⅋ hq)@0 not"
+"from G,A and D,B infer G,D,0(A~1,B~3)",'and' rule that also moves,True,True,proves something new in MLL,⊢ ((∼q ⊗ q) ⊗ (∼p ⅋ p))@0,,True,"⊢ p@0, (∼p ⅋ (∼hp ⊗ ∼hp))@0 derivable; ⊢ p@0, (∼p ⅋ (∼hq ⊗ ∼hq))@0 not"
+"from G,A and D,B infer G,D,0(A~2,B~0)",'and' rule that also moves,False,True,proves something new in MLL,⊢ (((q ⊗ q) ⅋ ∼q) ⅋ q)@0,,False,
+"from G,A and D,B infer G,D,0(A~2,B~1)",'and' rule that also moves,True,True,proves something new in MLL,⊢ (∼q ⅋ (∼q ⊗ (q ⊗ ∼q)))@0,,True,"⊢ p@2, ((hp ⊗ hp) ⅋ hp)@0 derivable; ⊢ p@2, ((hq ⊗ hq) ⅋ hq)@0 not"
+"from G,A and D,B infer G,D,0(A~2,B~2)",'and' rule that also moves,False,True,proves something new in MLL,⊢ ((p ⅋ (p ⊗ q)) ⅋ q)@0,,False,
+"from G,A and D,B infer G,D,0(A~2,B~3)",'and' rule that also moves,True,True,proves something new in MLL,⊢ ((∼q ⊗ q) ⊗ (∼p ⅋ p))@0,,True,⊢ (((hp ⊗ hp) ⅋ hp) ⅋ p)@0 derivable; ⊢ (((hq ⊗ hq) ⅋ hq) ⅋ p)@0 not
+"from G,A and D,B infer G,D,0(A~3,B~0)",'and' rule that also moves,True,True,proves something new in MLL,⊢ (((∼q ⊙ q) ⊗ ∼q) ⊙′ q)@0,,True,⊢ ((hp ⊗ (∼p ⊙′ p)) ⅋ p)@0 derivable; ⊢ ((hq ⊗ (∼p ⊙′ p)) ⅋ p)@0 not
+"from G,A and D,B infer G,D,0(A~3,B~1)",'and' rule that also moves,True,True,proves something new in MLL,⊢ ((∼q ⅋ q) ⊗ (∼p ⊗ p))@0,,True,⊢ ((hp ⊗ (∼p ⊙′ p)) ⅋ p)@0 derivable; ⊢ ((hq ⊗ (∼p ⊙′ p)) ⅋ p)@0 not
+"from G,A and D,B infer G,D,0(A~3,B~2)",'and' rule that also moves,True,True,proves something new in MLL,⊢ ((∼q ⅋ q) ⊗ (∼p ⊗ p))@0,,True,⊢ (((hp ⊗ hp) ⅋ hp) ⅋ p)@0 derivable; ⊢ (((hq ⊗ hq) ⅋ hq) ⅋ p)@0 not
+"from G,A and D,B infer G,D,0(A~3,B~3)",'and' rule that also moves,True,True,proves something new in MLL,⊢ ((p ⊙ ∼p) ⊗ (∼p ⊙ p))@0,,True,⊢ (((hp ⊗ p) ⅋ p) ⊙′ ∼hp)@0 derivable; ⊢ (((hq ⊗ p) ⅋ p) ⊙′ ∼hq)@0 not
+"from G,A and D,B infer G,D,1(A~0,B~1)",'and' rule that also moves,True,True,proves something new in MLL,⊢ ((p ⊙ (p ⊗ ∼p)) ⊙′ ∼p)@0,,True,⊢ ((∼p ⊙′ (∼p ⊙ hp)) ⊙′ p)@0 derivable; ⊢ ((∼p ⊙′ (∼p ⊙ hq)) ⊙′ p)@0 not
+"from G,A and D,B infer G,D,1(A~0,B~2)",'and' rule that also moves,False,True,proves something new in MLL,⊢ (((p ⅋ ∼p) ⊙ q) ⅋ q)@0,,False,
+"from G,A and D,B infer G,D,1(A~0,B~3)",'and' rule that also moves,True,True,proves something new in MLL,⊢ ((q ⊙′ ∼q) ⊙ (q ⊙ ∼q))@0,,True,⊢ (p ⊙′ (∼hp ⅋ (∼p ⊙ p)))@0 derivable; ⊢ (p ⊙′ (∼hq ⅋ (∼p ⊙ p)))@0 not
+"from G,A and D,B infer G,D,1(A~1,B~0)",'and' rule that also moves,True,True,proves something new in MLL,⊢ ((∼p ⊗ p) ⊙ (∼q ⊙′ q))@0,,True,"⊢ (∼hp ⊙ hp)@0, (∼hp ⊙′ p)@0 derivable; ⊢ (∼hq ⊙ hq)@0, (∼hq ⊙′ p)@0 not"
+"from G,A and D,B infer G,D,1(A~1,B~1)",'and' rule that also moves,True,True,proves something new in MLL,⊢ ((∼p ⊗ p) ⊙ (∼q ⊙′ q))@0,,True,⊢ ((hp ⊙ ∼hp) ⅋ (∼p ⊙′ p))@0 derivable; ⊢ ((hq ⊙ ∼hq) ⅋ (∼p ⊙′ p))@0 not
+"from G,A and D,B infer G,D,1(A~1,B~2)",'and' rule that also moves,True,True,proves something new in MLL,⊢ (((p ⊗ ∼p) ⊙ ∼q) ⅋ ∼q)@0,,True,⊢ (p ⊙′ (∼hp ⅋ (∼p ⊙ p)))@0 derivable; ⊢ (p ⊙′ (∼hq ⅋ (∼p ⊙ p)))@0 not
+"from G,A and D,B infer G,D,1(A~1,B~3)",'and' rule that also moves,True,True,proves something new in MLL,⊢ ((q ⊙′ ∼q) ⊙ (q ⊙ ∼q))@0,,True,⊢ ((hp ⊙′ (p ⊙ p)) ⅋ ∼hp)@0 derivable; ⊢ ((hq ⊙′ (p ⊙ p)) ⅋ ∼hq)@0 not
+"from G,A and D,B infer G,D,1(A~2,B~0)",'and' rule that also moves,False,True,proves something new in MLL,⊢ ((∼q ⊙ ∼q) ⅋ (q ⊙′ ∼q))@0,,False,
+"from G,A and D,B infer G,D,1(A~2,B~1)",'and' rule that also moves,True,True,proves something new in MLL,⊢ ((∼p ⊗ p) ⊙ (∼q ⊙′ q))@0,,True,⊢ ((hp ⊙′ ∼hp) ⅋ (∼hp ⊙ p))@0 derivable; ⊢ ((hq ⊙′ ∼hq) ⅋ (∼hq ⊙ p))@0 not
+"from G,A and D,B infer G,D,1(A~2,B~2)",'and' rule that also moves,False,True,proves something new in MLL,⊢ (((p ⊗ ∼p) ⊙ ∼q) ⅋ ∼q)@0,,False,
+"from G,A and D,B infer G,D,1(A~2,B~3)",'and' rule that also moves,True,True,proves something new in MLL,⊢ (q ⊙′ (q ⊙ (p ⅋ ∼p)))@0,,True,⊢ ((p ⊙ p) ⅋ (p ⊙′ ∼hp))@0 derivable; ⊢ ((p ⊙ p) ⅋ (p ⊙′ ∼hq))@0 not
+"from G,A and D,B infer G,D,1(A~3,B~0)",'and' rule that also moves,True,True,proves something new in MLL,⊢ (q ⅋ ((∼p ⊙ p) ⊙ ∼q))@0,,True,⊢ (((hp ⊙ hp) ⊙′ ∼hp) ⅋ p)@0 derivable; ⊢ (((hq ⊙ hq) ⊙′ ∼hq) ⅋ p)@0 not
+"from G,A and D,B infer G,D,1(A~3,B~1)",'and' rule that also moves,True,True,proves something new in MLL,⊢ ((q ⅋ ∼q) ⊙ (∼p ⊗ p))@0,,True,⊢ ((hp ⊙′ (p ⊙ p)) ⅋ ∼hp)@0 derivable; ⊢ ((hq ⊙′ (p ⊙ p)) ⅋ ∼hq)@0 not
+"from G,A and D,B infer G,D,1(A~3,B~2)",'and' rule that also moves,True,True,proves something new in MLL,⊢ (((p ⅋ ∼p) ⊙ q) ⅋ q)@0,,True,⊢ ((p ⊙ p) ⅋ (p ⊙′ ∼hp))@0 derivable; ⊢ ((p ⊙ p) ⅋ (p ⊙′ ∼hq))@0 not
+"from G,A and D,B infer G,D,1(A~3,B~3)",'and' rule that also moves,True,True,proves something new in MLL,⊢ ((q ⅋ ∼q) ⊙ (∼q ⊙ q))@0,,True,⊢ ((hp ⊙ ∼hp) ⅋ (∼p ⊙′ p))@0 derivable; ⊢ ((hq ⊙ ∼hq) ⅋ (∼p ⊙′ p))@0 not
+"from G,A and D,B infer G,D,2(A~0,B~0)","two premises, not an 'and' rule",False,True,proves something new in MLL,⊢ (p ⅋ ((q ⅋ ∼p) ⅋ ∼q))@0,,False,
+"from G,A and D,B infer G,D,2(A~0,B~1)","two premises, not an 'and' rule",True,True,proves something new in MLL,⊢ ((q ⅋ (p ⊗ ∼p)) ⅋ ∼q)@0,,True,⊢ (∼p ⅋ ((∼p ⅋ hp) ⊙′ p))@0 derivable; ⊢ (∼p ⅋ ((∼p ⅋ hq) ⊙′ p))@0 not
+"from G,A and D,B infer G,D,2(A~0,B~2)","two premises, not an 'and' rule",False,True,proves something new in MLL,⊢ (∼p ⅋ ((∼p ⅋ p) ⅋ ∼p))@0,,False,
+"from G,A and D,B infer G,D,2(A~0,B~3)","two premises, not an 'and' rule",True,True,proves something new in MLL,⊢ (∼q ⅋ (q ⅋ (q ⅋ ∼q)))@0,,True,⊢ (((∼p ⅋ p) ⅋ ∼hp) ⅋ ∼p)@0 derivable; ⊢ (((∼p ⅋ p) ⅋ ∼hq) ⅋ ∼p)@0 not
+"from G,A and D,B infer G,D,2(A~1,B~0)","two premises, not an 'and' rule",True,True,proves something new in MLL,⊢ (p ⅋ ((q ⊗ ∼q) ⅋ ∼p))@0,,True,"⊢ (∼hp ⅋ ∼hp)@0, (hp ⊙′ p)@0 derivable; ⊢ (∼hq ⅋ ∼hq)@0, (hq ⊙′ p)@0 not"
+"from G,A and D,B infer G,D,2(A~1,B~1)","two premises, not an 'and' rule",True,True,proves something new in MLL,⊢ ((∼q ⊗ q) ⅋ (p ⊗ ∼p))@0,,True,⊢ (∼hp ⊙′ (p ⊙′ (∼p ⅋ ∼hp)))@0 derivable; ⊢ (∼hq ⊙′ (p ⊙′ (∼p ⅋ ∼hq)))@0 not
+"from G,A and D,B infer G,D,2(A~1,B~2)","two premises, not an 'and' rule",True,True,proves something new in MLL,⊢ (q ⅋ ((∼p ⊗ p) ⅋ q))@0,,True,⊢ (p ⊙′ (∼hp ⅋ (∼p ⊙ p)))@0 derivable; ⊢ (p ⊙′ (∼hq ⅋ (∼p ⊙ p)))@0 not
+"from G,A and D,B infer G,D,2(A~1,B~3)","two premises, not an 'and' rule",True,True,proves something new in MLL,⊢ ((∼q ⊗ q) ⅋ (p ⅋ ∼p))@0,,True,⊢ (p ⊙′ (∼hp ⅋ (∼p ⊙ p)))@0 derivable; ⊢ (p ⊙′ (∼hq ⅋ (∼p ⊙ p)))@0 not
+"from G,A and D,B infer G,D,2(A~2,B~0)","two premises, not an 'and' rule",False,True,proves something new in MLL,⊢ (((∼q ⅋ ∼p) ⅋ p) ⅋ ∼q)@0,,False,
+"from G,A and D,B infer G,D,2(A~2,B~1)","two premises, not an 'and' rule",True,True,proves something new in MLL,⊢ ((p ⅋ (∼q ⊗ q)) ⅋ p)@0,,True,⊢ (((hp ⅋ p) ⅋ hp) ⅋ hp)@0 derivable; ⊢ (((hq ⅋ p) ⅋ hq) ⅋ hq)@0 not
+"from G,A and D,B infer G,D,2(A~2,B~2)","two premises, not an 'and' rule",False,True,proves something new in MLL,⊢ (q ⅋ ((∼p ⊗ p) ⅋ q))@0,,False,
+"from G,A and D,B infer G,D,2(A~2,B~3)","two premises, not an 'and' rule",True,True,proves something new in MLL,⊢ (p ⅋ (p ⅋ (q ⅋ ∼q)))@0,,True,⊢ (∼p ⅋ ((∼p ⅋ hp) ⊙′ p))@0 derivable; ⊢ (∼p ⅋ ((∼p ⅋ hq) ⊙′ p))@0 not
+"from G,A and D,B infer G,D,2(A~3,B~0)","two premises, not an 'and' rule",True,True,proves something new in MLL,⊢ (((p ⅋ ∼p) ⅋ q) ⅋ ∼q)@0,,True,"⊢ (p ⅋ ∼p)@0, (∼hp ⅋ p)@0 derivable; ⊢ (p ⅋ ∼p)@0, (∼hq ⅋ p)@0 not"
+"from G,A and D,B infer G,D,2(A~3,B~1)","two premises, not an 'and' rule",True,True,proves something new in MLL,⊢ ((∼p ⅋ p) ⅋ (∼q ⊗ q))@0,,True,⊢ ((p ⅋ p) ⊙′ (hp ⊙′ ∼hp))@0 derivable; ⊢ ((p ⅋ p) ⊙′ (hq ⊙′ ∼hq))@0 not
+"from G,A and D,B infer G,D,2(A~3,B~2)","two premises, not an 'and' rule",True,True,proves something new in MLL,⊢ (∼p ⅋ ((∼p ⅋ p) ⅋ ∼p))@0,,True,"⊢ (p ⅋ ∼p)@0, (∼hp ⅋ p)@0 derivable; ⊢ (p ⅋ ∼p)@0, (∼hq ⅋ p)@0 not"
+"from G,A and D,B infer G,D,2(A~3,B~3)","two premises, not an 'and' rule",True,True,proves something new in MLL,⊢ ((∼q ⅋ q) ⅋ (p ⅋ ∼p))@0,,True,⊢ (((∼p ⅋ p) ⅋ ∼hp) ⅋ ∼p)@0 derivable; ⊢ (((∼p ⅋ p) ⅋ ∼hq) ⅋ ∼p)@0 not
+"from G,A and D,B infer G,D,3(A~0,B~0)","two premises, not an 'and' rule",False,True,proves something new in MLL,⊢ ((∼p ⊙′ q) ⊙′ (p ⊙′ ∼q))@0,,False,
+"from G,A and D,B infer G,D,3(A~0,B~1)","two premises, not an 'and' rule",True,True,proves something new in MLL,⊢ ((∼p ⊙′ (q ⊙′ ∼q)) ⅋ p)@0,,True,⊢ ((p ⅋ (∼p ⊙′ ∼hp)) ⅋ p)@0 derivable; ⊢ ((p ⅋ (∼p ⊙′ ∼hq)) ⅋ p)@0 not
+"from G,A and D,B infer G,D,3(A~0,B~2)","two premises, not an 'and' rule",False,True,proves something new in MLL,⊢ (∼q ⅋ (q ⊙′ (q ⊙′ q)))@0,,False,
+"from G,A and D,B infer G,D,3(A~0,B~3)","two premises, not an 'and' rule",True,True,proves something new in MLL,⊢ ((p ⊙′ (q ⊙ ∼q)) ⅋ ∼p)@0,,True,"⊢ (∼hp ⅋ ∼hp)@0, (hp ⊙′ p)@0 derivable; ⊢ (∼hq ⅋ ∼hq)@0, (hq ⊙′ p)@0 not"
+"from G,A and D,B infer G,D,3(A~1,B~0)","two premises, not an 'and' rule",True,True,proves something new in MLL,⊢ ((p ⊙′ ∼p) ⊙′ (p ⅋ ∼p))@0,,True,⊢ (((hp ⊙′ ∼p) ⊙′ p) ⅋ ∼p)@0 derivable; ⊢ (((hq ⊙′ ∼p) ⊙′ p) ⅋ ∼p)@0 not
+"from G,A and D,B infer G,D,3(A~1,B~1)","two premises, not an 'and' rule",True,True,proves something new in MLL,⊢ ((q ⊗ ∼q) ⊙′ (∼p ⊗ p))@0,,True,⊢ ((∼p ⅋ (∼p ⊙′ hp)) ⊙′ ∼hp)@0 derivable; ⊢ ((∼p ⅋ (∼p ⊙′ hq)) ⊙′ ∼hq)@0 not
+"from G,A and D,B infer G,D,3(A~1,B~2)","two premises, not an 'and' rule",True,True,proves something new in MLL,⊢ ((∼p ⊗ p) ⊙′ (∼p ⊙ p))@0,,True,⊢ (hp ⅋ (p ⅋ (p ⊙′ p)))@0 derivable; ⊢ (hq ⅋ (p ⅋ (p ⊙′ p)))@0 not
+"from G,A and D,B infer G,D,3(A~1,B~3)","two premises, not an 'and' rule",True,True,proves something new in MLL,⊢ ((∼p ⊗ p) ⊙′ (∼p ⊙ p))@0,,True,⊢ (((hp ⊙′ ∼hp) ⊙′ ∼p) ⅋ hp)@0 derivable; ⊢ (((hq ⊙′ ∼hq) ⊙′ ∼p) ⅋ hq)@0 not
+"from G,A and D,B infer G,D,3(A~2,B~0)","two premises, not an 'and' rule",False,True,proves something new in MLL,⊢ (∼q ⅋ (q ⊙′ (q ⊙′ q)))@0,,False,
+"from G,A and D,B infer G,D,3(A~2,B~1)","two premises, not an 'and' rule",True,True,proves something new in MLL,⊢ (p ⊙′ (p ⊙′ (p ⊗ ∼p)))@0,,True,⊢ (hp ⅋ (p ⅋ (p ⊙′ p)))@0 derivable; ⊢ (hq ⅋ (p ⅋ (p ⊙′ p)))@0 not
+"from G,A and D,B infer G,D,3(A~2,B~2)","two premises, not an 'and' rule",False,True,proves something new in MLL,⊢ (((q ⊙′ p) ⅋ p) ⊙′ q)@0,,False,
+"from G,A and D,B infer G,D,3(A~2,B~3)","two premises, not an 'and' rule",True,True,proves something new in MLL,⊢ ((p ⊙′ (q ⅋ ∼q)) ⊙′ p)@0,,True,⊢ (((hp ⊙′ hp) ⊙′ p) ⅋ hp)@0 derivable; ⊢ (((hq ⊙′ hq) ⊙′ p) ⅋ hq)@0 not
+"from G,A and D,B infer G,D,3(A~3,B~0)","two premises, not an 'and' rule",True,True,proves something new in MLL,⊢ ((∼q ⊙ q) ⊙′ (p ⊙′ ∼p))@0,,True,⊢ ((p ⊙′ (p ⅋ ∼p)) ⊙′ ∼hp)@0 derivable; ⊢ ((p ⊙′ (p ⅋ ∼p)) ⊙′ ∼hq)@0 not
+"from G,A and D,B infer G,D,3(A~3,B~1)","two premises, not an 'and' rule",True,True,proves something new in MLL,⊢ ((∼q ⊙ q) ⊙′ (p ⊙′ ∼p))@0,,True,⊢ ((p ⅋ p) ⊙′ (hp ⊙′ ∼hp))@0 derivable; ⊢ ((p ⅋ p) ⊙′ (hq ⊙′ ∼hq))@0 not
+"from G,A and D,B infer G,D,3(A~3,B~2)","two premises, not an 'and' rule",True,True,proves something new in MLL,⊢ (q ⅋ ((∼q ⅋ q) ⊙′ q))@0,,True,⊢ (((hp ⊙′ hp) ⊙′ p) ⅋ hp)@0 derivable; ⊢ (((hq ⊙′ hq) ⊙′ p) ⅋ hq)@0 not
+"from G,A and D,B infer G,D,3(A~3,B~3)","two premises, not an 'and' rule",True,True,proves something new in MLL,⊢ ((p ⅋ ∼p) ⊙′ (q ⊙ ∼q))@0,,True,⊢ ((p ⊙′ (p ⅋ ∼p)) ⊙′ ∼hp)@0 derivable; ⊢ ((p ⊙′ (p ⅋ ∼p)) ⊙′ ∼hq)@0 not
+"from G,A and D,B infer G,D,A~0,B~0","two premises, not an 'and' rule",False,True,proves something new in MLL,⊢ (p ⅋ ((q ⅋ ∼p) ⅋ ∼q))@0,,False,
+"from G,A and D,B infer G,D,A~0,B~1","two premises, not an 'and' rule",True,True,proves something new in MLL,⊢ (q ⅋ (∼q ⅋ (p ⊗ ∼p)))@0,,True,⊢ (∼p ⅋ ((∼p ⅋ hp) ⊙′ p))@0 derivable; ⊢ (∼p ⅋ ((∼p ⅋ hq) ⊙′ p))@0 not
+"from G,A and D,B infer G,D,A~0,B~2","two premises, not an 'and' rule",False,True,proves something new in MLL,⊢ (p ⅋ (q ⅋ (∼p ⅋ q)))@0,,False,
+"from G,A and D,B infer G,D,A~0,B~3","two premises, not an 'and' rule",True,True,proves something new in MLL,⊢ ((∼q ⅋ q) ⅋ (p ⅋ ∼p))@0,,True,⊢ (∼p ⅋ ((∼p ⅋ hp) ⊙′ p))@0 derivable; ⊢ (∼p ⅋ ((∼p ⅋ hq) ⊙′ p))@0 not
+"from G,A and D,B infer G,D,A~1,B~1","two premises, not an 'and' rule",True,True,proves something new in MLL,⊢ ((p ⊗ ∼p) ⅋ (p ⊗ ∼p))@0,,True,⊢ ((∼p ⅋ (∼p ⊙′ hp)) ⊙′ ∼hp)@0 derivable; ⊢ ((∼p ⅋ (∼p ⊙′ hq)) ⊙′ ∼hq)@0 not
+"from G,A and D,B infer G,D,A~1,B~2","two premises, not an 'and' rule",True,True,proves something new in MLL,⊢ ((p ⅋ (∼q ⊗ q)) ⅋ p)@0,,True,⊢ (((hp ⊙′ hp) ⊙′ p) ⅋ hp)@0 derivable; ⊢ (((hq ⊙′ hq) ⊙′ p) ⅋ hq)@0 not
+"from G,A and D,B infer G,D,A~1,B~3","two premises, not an 'and' rule",True,True,proves something new in MLL,⊢ ((p ⅋ ∼p) ⅋ (q ⊗ ∼q))@0,,True,⊢ (p ⊙′ (∼hp ⅋ (∼p ⊙ p)))@0 derivable; ⊢ (p ⊙′ (∼hq ⅋ (∼p ⊙ p)))@0 not
+"from G,A and D,B infer G,D,A~2,B~2","two premises, not an 'and' rule",False,True,proves something new in MLL,⊢ (q ⅋ ((∼p ⅋ ∼p) ⅋ q))@0,,False,
+"from G,A and D,B infer G,D,A~2,B~3","two premises, not an 'and' rule",True,True,proves something new in MLL,⊢ ((∼q ⅋ q) ⅋ (p ⅋ p))@0,,True,⊢ (((hp ⊙′ hp) ⊙′ p) ⅋ hp)@0 derivable; ⊢ (((hq ⊙′ hq) ⊙′ p) ⅋ hq)@0 not
+"from G,A and D,B infer G,D,A~3,B~3","two premises, not an 'and' rule",True,True,proves something new in MLL,⊢ ((∼q ⅋ q) ⅋ (p ⅋ ∼p))@0,,True,⊢ (p ⊙′ (∼hp ⅋ (∼p ⊙ p)))@0 derivable; ⊢ (p ⊙′ (∼hq ⅋ (∼p ⊙ p)))@0 not
+|- A (no premise),no premise,False,True,proves something new in MLL,⊢ p@0,,,(closure exploded)
+"|- A, B (no premise)",no premise,False,True,proves something new in MLL,"⊢ p@0, p@0",,,(closure exploded)
+"|- 0(A,B) (no premise)",no premise,False,True,proves something new in MLL,⊢ (p ⊗ q)@0,,False,
+"|- 1(A,B) (no premise)",no premise,False,True,proves something new in MLL,⊢ (∼q ⊙ q)@0,,False,
+"|- 2(A,B) (no premise)",no premise,False,True,proves something new in MLL,⊢ (q ⅋ p)@0,,False,
+"|- 3(A,B) (no premise)",no premise,False,True,proves something new in MLL,⊢ (p ⊙′ ∼q)@0,,False,
+"|- A, A~0 (identity schema)",not linear,False,False,proves something new in MLL,⊢ (∼p ⅋ ∼p)@0,,False,
+"|- A, A~1 (identity schema)",not linear,True,False,loses cut-elimination,,"cut of [⊢ ((q ⊙ hq) ⊙′ (∼hq ⊗ q))@0] with [⊢ ((∼q ⊙′ ∼hq) ⊙ (hq ⅋ ∼q))@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (hp ⊙′ ∼p)@0 derivable; ⊢ (hq ⊙′ ∼p)@0 not
+"|- A, A~3 (identity schema)",not linear,True,False,loses cut-elimination,,"cut of [⊢ ((q ⊙ hq) ⊙′ (∼hq ⊗ q))@0] with [⊢ ((∼q ⊙′ ∼hq) ⊙ (hq ⅋ ∼q))@0] gives [⊢ ], which has no cut-free derivation",True,⊢ (hp ⊙′ ∼p)@0 derivable; ⊢ (hq ⊙′ ∼p)@0 not
+"|- A, A~1, A~2, A~3 (four-side identity schema)",not linear,True,False,harmless (no link),,,False,
+contraction of A with A~0,not linear,False,False,proves something new in MLL,⊢ ((∼p ⊗ ∼p) ⅋ p)@0,,False,
+contraction of A with A~1,not linear,True,False,loses cut-elimination,,"cut of [⊢ p@0, (∼hp ⊗ ∼p)@0] with [⊢ p@2, (hp ⊙ p)@0] gives [⊢ (∼hp ⊗ ∼p)@0, (hp ⊙ p)@0], which has no cut-free derivation",,(closure exploded)
+contraction of A with A~2,not linear,False,False,proves something new in MLL,⊢ p@0,,,(closure exploded)
+contraction of A with A~3,not linear,True,False,loses cut-elimination,,"cut of [⊢ p@1, (∼hp ⊙ ∼p)@0] with [⊢ p@3, (p ⊗ hp)@0] gives [⊢ (p ⊗ hp)@0, (∼hp ⊙ ∼p)@0], which has no cut-free derivation",,(closure exploded)
+cut of A against A~0,not linear,False,False,proves something new in MLL,,,False,
+cut of A against A~1,not linear,True,False,proves something new in MLL,,,True,⊢ (hp ⊙′ p)@0 derivable; ⊢ (hq ⊙′ p)@0 not
+cut of A against A~3,not linear,True,False,proves something new in MLL,,,True,⊢ (hp ⊙′ p)@0 derivable; ⊢ (hq ⊙′ p)@0 not
