@@ -1,0 +1,22 @@
+P0: rule violations on the 60 x 60 patch: 0
+
+P1, P2: corners passed from the star centre (1, 0), k = 1..36
+  cycles for m - n = 1 (mod 3): [('BR', 'BL', 'apex')]
+  cycles for m - n = 2 (mod 3): [('BL', 'BR', 'apex')]
+  examples: (1, 0): ['BR', 'BL', 'apex']; (0, 1): ['BL', 'BR', 'apex']; (2, 1): ['BR', 'BL', 'apex']; (1, 1): ['apex', 'apex', 'apex']; (4, 1): ['apex', 'apex', 'apex']
+
+P3, P4: 3600 points checked, 1200 star centres
+P5: alternating rows: rule violations 0; odd corners of up triangles: ['apex']
+
+P6 sqrt2: cf [1, 2, 2, 2, 2, 2, 2, 2, 2, 2]; corners at the convergents (a, b) = (q, p): apex BL BR BR apex BR BL BL apex BL BR BR apex BR BL
+P6 1 + sqrt5: cf [3, 4, 4, 4, 4, 4, 4, 4, 4, 4]; corners at the convergents (a, b) = (q, p): BR apex BR BR BL apex BL BL BR apex BR BR BL apex BL
+P6 e - 2 slope: cf [5, 10, 14, 18, 22, 26, 30, 34, 38, 42]; corners at the convergents (a, b) = (q, p): BL BR BR BR BL BL BL BR BR BR BL BL BL BR BR
+P6 pi - 3 slope: cf [0, 3, 31, 1, 145, 1, 4, 2, 8, 1]; corners at the convergents (a, b) = (q, p): BR BL apex BL BL BR apex BR BL apex BL BL apex BL BL
+
+P0: held
+P1: held
+P2: held
+P3: held
+P4: held
+P5: held
+P6: FAILED: e - 2 slope {'BR', 'BL'}
