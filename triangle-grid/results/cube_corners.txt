@@ -1,0 +1,9 @@
+trapping corners over all 1,296 arrangements: {0: 790, 1: 128, 2: 224, 4: 128, 8: 26}
+kept by quarter-turn with flip and dual: [8, 8] trapping corners
+kept by plain quarter-turn and dual: [0, 0] trapping corners
+self-dual arrangements (36): trapping corners {0: 18, 8: 18}
+
+K1: held
+K2: held
+K3: held
+K4: held
