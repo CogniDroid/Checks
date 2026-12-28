@@ -1,0 +1,48 @@
+Stellar returns, diagrams up to N = 7 stars
+
+Exact walks p/q: Eng results, failed closings, bound reached | Girard trees complete | Girard loops complete
+   1/1  g=1 L=1  s = 1/3, t = 1             Eng {[] x7}      fails 0 bound True | trees 0 | loops 7   (predicted 7)
+   2/1  g=1 L=1  s = 1/2, t = 2             Eng {[] x7}      fails 0 bound True | trees 0 | loops 7   (predicted 7)
+   4/3  g=1 L=3  s = 2/5, t = 4/3           Eng {[] x2}      fails 0 bound True | trees 0 | loops 2   (predicted 2)
+   1/2  g=1 L=2                             Eng {[] x3}      fails 0 bound True | trees 0 | loops 3   (predicted 3)
+   2/4  g=2 L=2                             Eng {[] x6}      fails 0 bound True | trees 0 | loops 6   (predicted 6)
+   3/6  g=3 L=2                             Eng {[] x9}      fails 0 bound True | trees 0 | loops 9   (predicted 9)
+   1/3  g=1 L=3                             Eng {[] x2}      fails 0 bound True | trees 0 | loops 2   (predicted 2)
+   2/6  g=2 L=3                             Eng {[] x4}      fails 0 bound True | trees 0 | loops 4   (predicted 4)
+   1/5  g=1 L=5                             Eng {[] x1}      fails 0 bound True | trees 0 | loops 1   (predicted 1)
+   2/5  g=1 L=5                             Eng {[] x1}      fails 0 bound True | trees 0 | loops 1   (predicted 1)
+   1/7  g=1 L=7                             Eng {[] x1}      fails 0 bound True | trees 0 | loops 1   (predicted 1)
+   3/2  g=1 L=2  convergent of t = sqrt2    Eng {[] x3}      fails 0 bound True | trees 0 | loops 3   (predicted 3)
+   7/5  g=1 L=5  convergent of t = sqrt2    Eng {[] x1}      fails 0 bound True | trees 0 | loops 1   (predicted 1)
+  17/12 g=1 L=12 convergent of t = sqrt2    Eng {}           fails 0 bound True | trees 0 | loops 0   (predicted 0)
+   3/8  g=1 L=8                             Eng {}           fails 0 bound True | trees 0 | loops 0   (predicted 0)
+   1/9  g=1 L=9                             Eng {}           fails 0 bound True | trees 0 | loops 0   (predicted 0)
+
+Counting walk [-h(X), +h(s(X))]: Eng {}, failed closings 7, bound True | trees 0 | loops 0
+
+Near misses (last step to h(off)):
+  4/3: Eng {[+(h off) -(h z0)] x1}, bound False | trees 0 | loops 0
+  1/5: Eng {[+(h off) -(h z0)] x1}, bound False | trees 0 | loops 0
+  1/9: Eng {}, bound True | trees 0 | loops 0
+
+Rho shapes (last step to h(z_(jp))):
+  1/5 j=1 loop 4: Eng {[] x1} | loops 1   (predicted 1)
+  1/5 j=2 loop 3: Eng {[] x2} | loops 2   (predicted 2)
+  1/5 j=4 loop 1: Eng {[] x7} | loops 7   (predicted 7)
+  2/5 j=3 loop 2: Eng {[] x3} | loops 3   (predicted 3)
+
+Correct tree diagrams by size (Girard trees):
+  walk 4/3       {1: 3, 2: 3, 3: 3, 4: 3, 5: 3, 6: 3, 7: 3}
+  counting walk  {1: 1, 2: 1, 3: 1, 4: 1, 5: 1, 6: 1, 7: 1}
+  rho 1/5 j=2    {1: 5, 2: 5, 3: 5, 4: 5, 5: 5, 6: 5, 7: 5}
+  near miss 1/5  {1: 5, 2: 4, 3: 3, 4: 2, 5: 1}
+
+Guess 1: held
+Guess 2: held
+Guess 3: held
+Guess 4: held
+Guess 5: held
+Guess 6: held
+Guess 7: held
+Guess 8: held
+Guess 9: held
