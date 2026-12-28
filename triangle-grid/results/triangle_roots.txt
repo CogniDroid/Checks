@@ -1,0 +1,22 @@
+All 8 patterns (BL, BR, apex): root from apex; roots from BL, BR, apex; sum
+  (1, 1, 1)  root +3  corner roots [3, 3, 3]  sum +9  all equal
+  (1, 1, -1)  root -1  corner roots [2, 2, -1]  sum +3  rule
+  (1, -1, 1)  root +2  corner roots [2, -1, 2]  sum +3  rule
+  (1, -1, -1)  root -2  corner roots [1, -2, -2]  sum -3  rule
+  (-1, 1, 1)  root +2  corner roots [-1, 2, 2]  sum +3  rule
+  (-1, 1, -1)  root -2  corner roots [-2, 1, -2]  sum -3  rule
+  (-1, -1, 1)  root +1  corner roots [-2, -2, 1]  sum -3  rule
+  (-1, -1, -1)  root -3  corner roots [-3, -3, -3]  sum -9  all equal
+
+field: up roots by kind {0: [2], 1: [-1], 2: [2]}; down roots by kind {0: [-2], 1: [1], 2: [-2]}
+line (1, 0): [2, 2, -1, 2, 2, -1]; line (1, 1): [-1, -1, -1, -1, -1, -1]
+strips along first (rows, j): corner on the far line and its root, by kind: {0: [('apex', 2)], 1: [('apex', 2)], 2: [('apex', -1)]}
+strips along second (i): corner on the far line and its root, by kind: {0: [('BR', -1)], 1: [('BR', 2)], 2: [('BR', 2)]}
+strips along third (i + j): corner on the far line and its root, by kind: {0: [('BL', 2)], 1: [('BL', -1)], 2: [('BL', 2)]}
+
+T1: held
+T2: held
+T3: held
+T4: held
+T5: held
+T6: held
