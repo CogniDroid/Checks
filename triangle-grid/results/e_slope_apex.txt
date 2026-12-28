@@ -1,0 +1,9 @@
+continued fraction of t: [5; 10, 14, 18, 22, 26, 30, 34, 38, 42, 46, 50, ...]
+q_200 has 499 digits; |t - p_200/q_200| q_200^2 = 0.001 (a convergent must give < 1)
+d_n, n = 0..23: 2 1 1 1 2 2 2 1 1 1 2 2 2 1 1 1 2 2 2 1 1 1 2 2
+corners, n = 0..23: BL BR BR BR BL BL BL BR BR BR BL BL BL BR BR BR BL BL BL BR BR BR BL BL
+counts over n = 0..200: {'apex': 0, 'BL': 100, 'BR': 101}
+
+A1: held
+A2: held
+A3: held
