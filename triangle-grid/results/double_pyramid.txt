@@ -1,0 +1,25 @@
+D1: 1296 arrangements
+D2: kept by R with signs kept: 4, with signs flipped: 4; all with odd sign at every apex: True
+D3: kept by T (mirror top-bottom, every sign flipped): 36; base points all attracted in each: True
+D4: fusable at all six points: 26; attracted at all six: 26; fusable everywhere and kept by T: 0
+D5: kept by R (signs kept) and T: 2; by R (signs flipped) and T: 2
+
+fusable points, counted over all 1,296 arrangements: {0: 26, 1: 128, 2: 298, 3: 392, 4: 298, 5: 128, 6: 26}
+  R kept          {'U1': (1, -1, -1), 'U2': (1, -1, -1), 'L1': (1, -1, -1), 'L2': (1, -1, -1)}  fusable: ['U', 'D', 'b1', 'b2', 'b3', 'b4']
+  R kept          {'U1': (1, -1, -1), 'U2': (1, -1, -1), 'L1': (-1, 1, 1), 'L2': (-1, 1, 1)}  fusable: ['U', 'D']
+  R kept          {'U1': (-1, 1, 1), 'U2': (-1, 1, 1), 'L1': (1, -1, -1), 'L2': (1, -1, -1)}  fusable: ['U', 'D']
+  R kept          {'U1': (-1, 1, 1), 'U2': (-1, 1, 1), 'L1': (-1, 1, 1), 'L2': (-1, 1, 1)}  fusable: ['U', 'D', 'b1', 'b2', 'b3', 'b4']
+  R flipped       {'U1': (1, -1, -1), 'U2': (-1, 1, 1), 'L1': (1, -1, -1), 'L2': (-1, 1, 1)}  fusable: ['b1', 'b2', 'b3', 'b4']
+  R flipped       {'U1': (1, -1, -1), 'U2': (-1, 1, 1), 'L1': (-1, 1, 1), 'L2': (1, -1, -1)}  fusable: []
+  R flipped       {'U1': (-1, 1, 1), 'U2': (1, -1, -1), 'L1': (1, -1, -1), 'L2': (-1, 1, 1)}  fusable: []
+  R flipped       {'U1': (-1, 1, 1), 'U2': (1, -1, -1), 'L1': (-1, 1, 1), 'L2': (1, -1, -1)}  fusable: ['b1', 'b2', 'b3', 'b4']
+  R kept and T    {'U1': (1, -1, -1), 'U2': (1, -1, -1), 'L1': (-1, 1, 1), 'L2': (-1, 1, 1)}  fusable: ['U', 'D']
+  R kept and T    {'U1': (-1, 1, 1), 'U2': (-1, 1, 1), 'L1': (1, -1, -1), 'L2': (1, -1, -1)}  fusable: ['U', 'D']
+  R flipped and T {'U1': (1, -1, -1), 'U2': (-1, 1, 1), 'L1': (-1, 1, 1), 'L2': (1, -1, -1)}  fusable: []
+  R flipped and T {'U1': (-1, 1, 1), 'U2': (1, -1, -1), 'L1': (1, -1, -1), 'L2': (-1, 1, 1)}  fusable: []
+
+D1: held
+D2: held
+D3: held
+D4: held
+D5: held
