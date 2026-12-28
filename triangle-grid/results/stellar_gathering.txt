@@ -1,0 +1,67 @@
+sqrt2 - 1 at 12 digits: r = 5741, bins 4096, growth rate 1.515738
+  start bin: ways in 1, out 1; share of long walks through it 10^-3.49; median bin 10^-3.71; highest 10^-3.07; rank 0.7258 (share of bins below it)
+  single track: 1 steps ahead to a bin with two ways out, 1 behind to a bin with two ways in; (a + b) * log10(rho) = 0.36 of the shortfall -0.22 below the median
+  by height (16 sectors centred on multiples of 1/16; the start is at height 0, sector 0):
+    sector  0:  257 bins,  101 with two ways out, median share 10^  -3.71, highest 10^  -3.08
+    sector  1:  255 bins,  102 with two ways out, median share 10^  -3.75, highest 10^  -3.10
+    sector  2:  257 bins,  100 with two ways out, median share 10^  -3.70, highest 10^  -3.07
+    sector  3:  255 bins,  101 with two ways out, median share 10^  -3.71, highest 10^  -3.10
+    sector  4:  257 bins,  102 with two ways out, median share 10^  -3.72, highest 10^  -3.11
+    sector  5:  255 bins,  100 with two ways out, median share 10^  -3.72, highest 10^  -3.09
+    sector  6:  257 bins,  100 with two ways out, median share 10^  -3.72, highest 10^  -3.10
+    sector  7:  255 bins,  103 with two ways out, median share 10^  -3.70, highest 10^  -3.07
+    sector  8:  257 bins,  100 with two ways out, median share 10^  -3.71, highest 10^  -3.12
+    sector  9:  255 bins,  100 with two ways out, median share 10^  -3.71, highest 10^  -3.10
+    sector 10:  257 bins,  103 with two ways out, median share 10^  -3.71, highest 10^  -3.10
+    sector 11:  255 bins,  100 with two ways out, median share 10^  -3.69, highest 10^  -3.10
+    sector 12:  257 bins,  100 with two ways out, median share 10^  -3.72, highest 10^  -3.10
+    sector 13:  255 bins,  100 with two ways out, median share 10^  -3.72, highest 10^  -3.07
+    sector 14:  257 bins,  103 with two ways out, median share 10^  -3.70, highest 10^  -3.12
+    sector 15:  255 bins,   99 with two ways out, median share 10^  -3.71, highest 10^  -3.10
+
+(sqrt5 - 1)/2 at 12 digits: r = 5473, bins 4096, growth rate 1.105338
+  start bin: ways in 1, out 1; share of long walks through it 10^-3.83; median bin 10^-3.83; highest 10^-3.32; rank 0.4734 (share of bins below it)
+  single track: 7 steps ahead to a bin with two ways out, 5 behind to a bin with two ways in; (a + b) * log10(rho) = 0.52 of the shortfall 0.00 below the median
+  by height (16 sectors centred on multiples of 1/16; the start is at height 0, sector 0):
+    sector  0:  257 bins,   21 with two ways out, median share 10^  -3.83, highest 10^  -3.32
+    sector  1:  255 bins,   25 with two ways out, median share 10^  -3.83, highest 10^  -3.32
+    sector  2:  257 bins,   24 with two ways out, median share 10^  -3.83, highest 10^  -3.32
+    sector  3:  255 bins,   25 with two ways out, median share 10^  -3.82, highest 10^  -3.32
+    sector  4:  257 bins,   23 with two ways out, median share 10^  -3.83, highest 10^  -3.32
+    sector  5:  255 bins,   23 with two ways out, median share 10^  -3.83, highest 10^  -3.32
+    sector  6:  257 bins,   24 with two ways out, median share 10^  -3.83, highest 10^  -3.33
+    sector  7:  255 bins,   23 with two ways out, median share 10^  -3.83, highest 10^  -3.32
+    sector  8:  257 bins,   24 with two ways out, median share 10^  -3.83, highest 10^  -3.32
+    sector  9:  255 bins,   22 with two ways out, median share 10^  -3.83, highest 10^  -3.32
+    sector 10:  257 bins,   24 with two ways out, median share 10^  -3.83, highest 10^  -3.33
+    sector 11:  255 bins,   22 with two ways out, median share 10^  -3.83, highest 10^  -3.32
+    sector 12:  257 bins,   24 with two ways out, median share 10^  -3.83, highest 10^  -3.32
+    sector 13:  255 bins,   20 with two ways out, median share 10^  -3.83, highest 10^  -3.32
+    sector 14:  257 bins,   17 with two ways out, median share 10^  -3.83, highest 10^  -3.32
+    sector 15:  255 bins,   18 with two ways out, median share 10^  -3.83, highest 10^  -3.32
+
+e - 2 at 11 digits: r = 2548, bins 2048, growth rate 1.322259
+  start bin: ways in 1, out 1; share of long walks through it 10^-3.85; median bin 10^-3.36; highest 10^-2.85; rank 0.0522 (share of bins below it)
+  single track: 1 steps ahead to a bin with two ways out, 1 behind to a bin with two ways in; (a + b) * log10(rho) = 0.24 of the shortfall 0.49 below the median
+  by height (16 sectors centred on multiples of 1/16; the start is at height 0, sector 0):
+    sector  0:  129 bins,   32 with two ways out, median share 10^  -3.36, highest 10^  -2.85
+    sector  1:  127 bins,   31 with two ways out, median share 10^  -3.36, highest 10^  -2.86
+    sector  2:  129 bins,   31 with two ways out, median share 10^  -3.34, highest 10^  -2.87
+    sector  3:  127 bins,   31 with two ways out, median share 10^  -3.36, highest 10^  -2.86
+    sector  4:  129 bins,   32 with two ways out, median share 10^  -3.37, highest 10^  -2.87
+    sector  5:  127 bins,   31 with two ways out, median share 10^  -3.35, highest 10^  -2.85
+    sector  6:  129 bins,   31 with two ways out, median share 10^  -3.35, highest 10^  -2.87
+    sector  7:  127 bins,   31 with two ways out, median share 10^  -3.34, highest 10^  -2.87
+    sector  8:  129 bins,   32 with two ways out, median share 10^  -3.36, highest 10^  -2.85
+    sector  9:  127 bins,   31 with two ways out, median share 10^  -3.36, highest 10^  -2.85
+    sector 10:  129 bins,   31 with two ways out, median share 10^  -3.37, highest 10^  -2.86
+    sector 11:  127 bins,   31 with two ways out, median share 10^  -3.37, highest 10^  -2.88
+    sector 12:  129 bins,   32 with two ways out, median share 10^  -3.35, highest 10^  -2.88
+    sector 13:  127 bins,   31 with two ways out, median share 10^  -3.36, highest 10^  -2.87
+    sector 14:  129 bins,   31 with two ways out, median share 10^  -3.36, highest 10^  -2.85
+    sector 15:  127 bins,   31 with two ways out, median share 10^  -3.36, highest 10^  -2.86
+
+Y1: FAILED: sqrt2 - 1 share 10^-3.49; (sqrt5 - 1)/2 share 10^-3.83
+Y2: FAILED: sqrt2 - 1 rank 0.7258; (sqrt5 - 1)/2 rank 0.4734
+Y3: FAILED: sqrt2 - 1 a+b=2, track 0.36 of -0.22; (sqrt5 - 1)/2 a+b=12, track 0.52 of 0.00
+Y4: held

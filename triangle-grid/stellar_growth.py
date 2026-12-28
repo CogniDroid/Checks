@@ -22,6 +22,13 @@
 #      path itself lives at most r(k)(r(k) + 1)/2 loops.
 # Counts above 30 steps are estimates from the growth rate (about d * rho^m / m for the largest m <= r(k) that is a
 # multiple of the graph's period d); counts up to 30 steps are exact.
+# Rerun on 28 Dec: the first run took the growth rate of graphs with more than 2,100 bins (sqrt2 - 1 and
+# (sqrt5 - 1)/2 at 12 digits) from a power method, suspected of stopping early; all growth rates now come from the
+# eigenvalues (the power method is kept only as the control at 11 digits). Prediction for the rerun, stated before
+# it: at 12 digits the growth rate is between 1.500 and 1.508 for sqrt2 - 1 and between 1.092 and 1.100 for
+# (sqrt5 - 1)/2. It failed: the eigenvalues give 1.515738 and 1.105338, as the power method did; the suspicion
+# was wrong and the results are unchanged. The estimates of counts above 30 steps assume the counts already grow
+# like rho^m; at these lengths that is not established (see stellar_growth_exact.py).
 import os
 from decimal import Decimal, getcontext, ROUND_FLOOR
 from math import gcd, comb, log10, log2
@@ -95,7 +102,7 @@ def rho_power(E, tol=1e-13, cap=400000):
     return lam - 1, it
 def rho(E):
     V = len({u for e in E for u in e})
-    return (rho_dense(E), 'eig') if V <= 2100 else (rho_power(E)[0], 'power')
+    return (rho_dense(E), 'eig')   # every graph here has at most 4096 bins
 def period(E):
     adj = adjacency(E); s = min(adj); lev = {s: 0}; fr = [s]
     while fr:

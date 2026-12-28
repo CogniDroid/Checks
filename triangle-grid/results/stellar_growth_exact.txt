@@ -1,8 +1,12 @@
 sqrt2 - 1 at 12 digits: r = 5741; closed walks of length r through the start bin: a 1015-digit number; closed diagrams of exactly r stars at least 10^1010 (estimate 10^1033)
+   growth rate from the eigenvalues 1.515738350; estimate 10^1033.2; gap to the exact lower bound 22.60 powers of ten
 (sqrt5 - 1)/2 at 12 digits: r = 5473; closed walks of length r through the start bin: a 215-digit number; closed diagrams of exactly r stars at least 10^210 (estimate 10^234)
+   growth rate from the eigenvalues 1.105337668; estimate 10^234.3; gap to the exact lower bound 23.74 powers of ten
 e - 2 at 11 digits: r = 2548; closed walks of length r through the start bin: a 307-digit number; closed diagrams of exactly r stars at least 10^303 (estimate 10^306)
+   growth rate from the eigenvalues 1.322258759; estimate 10^305.7; gap to the exact lower bound 2.20 powers of ten
 sqrt2 - 1 at 7 digits: r = 169; closed diagrams of at most r stars, exactly: 36 (about 10^1); loops the path lives: 42
 sqrt2 - 1 at 8 digits: r = 408; closed diagrams of at most r stars, exactly: 473374311 (about 10^8); loops the path lives: 153
 
 X1: FAILED: sqrt2 - 1: 10^1010 vs 10^1033; (sqrt5 - 1)/2: 10^210 vs 10^234
 X2: FAILED: total 36 below 42
+X3: FAILED: sqrt2 - 1 gap 22.60; (sqrt5 - 1)/2 gap 23.74; e - 2 gap 2.20
