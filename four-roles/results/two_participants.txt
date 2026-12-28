@@ -1,0 +1,6 @@
+participants: 40 | ordered pairs: 1600 | never settle: 12
+never settles is symmetric in the two participants: True
+in every non-settling pair the groupings differ: True
+in every non-settling pair neither perfect form returns exactly through the other: True
+settling pairs: 1588 | both return exactly: 268 | at least one: 940
+example {a,b}->a, {c,d}->c against {a,d}->d, {b,c}->b, round on a..d: (2, 0, 0, 2)

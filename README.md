@@ -18,6 +18,7 @@ Each script names, in its first line (`# Refers to: …`), the document and the 
 | `four-sided-calculus/` | Weighted nets, the cut-free prover, schema families and crossings |
 | `cycle-and-direction/` | Nets with a cycle and a direction: the cyclic and directed readings |
 | `triangle-grid/` | Signs on split pyramids and on the polytopes of the 3-sphere |
+| `four-roles/` | The small models of the four roles: two participants sharing clay |
 
 Each folder has its own README with what each script checks, how big the run is, and its seed.
 Results sit in a `results/` folder next to the scripts that make them.

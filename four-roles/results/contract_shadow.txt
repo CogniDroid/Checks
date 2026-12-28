@@ -1,0 +1,11 @@
+contracts (groupings with at most 3 groups): 14 | ordered pairs: 196
+choices = one example per group: {'always': 190, 'depends on the choice': 6}
+choices = all local moves (doing nothing and swapping inside a group included, so trivial): {'depends on the choice': 196}
+  depends: ab|cd against ac|bd | settling example choices: 14 of 16
+  depends: ab|cd against ad|bc | settling example choices: 14 of 16
+  depends: ac|bd against ab|cd | settling example choices: 14 of 16
+  depends: ac|bd against ad|bc | settling example choices: 14 of 16
+  depends: ad|bc against ab|cd | settling example choices: 14 of 16
+  depends: ad|bc against ac|bd | settling example choices: 14 of 16
+the pairs where the choice decides are exactly the ordered pairs of two different 2+2 groupings: True
+pairs of contracts whose join is one block (free moves can reach every state): 117
