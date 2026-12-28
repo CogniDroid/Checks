@@ -1,0 +1,35 @@
+sqrt2 - 1 at 12 digits: r = 5741; v = 0.414199100885, alpha = 0.414213562373, |v - alpha| = 1.446e-05
+  convergent denominators of v: [2, 5, 12, 29, 70, 99, 169, 2803, 11381, 25565]
+  convergent denominators of alpha: [2, 5, 12, 29, 70, 169, 408, 985, 2378, 5741]
+  they agree for the first 5 (up to 70)
+  delta 0.002: 5 lengths, gaps [169]
+  delta 0.005: 5 lengths, gaps [169]
+  delta 0.010: 14 lengths, gaps [29, 70]
+  delta 0.020: 32 lengths, gaps [12, 29]
+  highest lengths: 5437 (d 0.0005), 5507 (d 0.0056), 5606 (d 0.0002), 5676 (d 0.0059), 5775 (d 0.0002), 5944 (d 0.0005), 6043 (d 0.0052), 6113 (d 0.0009)
+
+(sqrt5 - 1)/2 at 12 digits: r = 5473; v = 0.236055770652, alpha = 0.236067977500, |v - alpha| = 1.221e-05
+  convergent denominators of v: [4, 17, 72, 233, 1004, 158865, 159869, 478603, 638472, 2394019]
+  convergent denominators of alpha: [4, 17, 72, 305, 1292, 5473, 23184, 98209, 416020, 1762289]
+  they agree for the first 3 (up to 72)
+  delta 0.002: 3 lengths, gaps [233, 305]
+  delta 0.005: 8 lengths, gaps [72, 89, 161]
+  delta 0.010: 17 lengths, gaps [17, 55, 72]
+  delta 0.020: 34 lengths, gaps [17, 38, 55]
+  highest lengths: 5092 (d 0.0040), 5164 (d 0.0080), 5236 (d 0.0120), 5397 (d 0.0070), 5469 (d 0.0110), 5630 (d 0.0060), 5702 (d 0.0100), 5774 (d 0.0140)
+
+e - 2 at 11 digits: r = 2548; v = 0.099292896019, alpha = 0.099293556608, |v - alpha| = 6.606e-07
+  convergent denominators of v: [10, 141, 3253, 3394, 10041, 23476, 33517, 224578, 258095, 482673]
+  convergent denominators of alpha: [10, 141, 2548, 56197, 1463670, 43966297, 1496317768, 56904041481, 2391466059970, 110064342800101]
+  they agree for the first 2 (up to 141)
+  delta 0.002: 4 lengths, gaps [141]
+  delta 0.005: 6 lengths, gaps [10, 141]
+  delta 0.010: 15 lengths, gaps [10, 121]
+  delta 0.020: 29 lengths, gaps [10, 91, 101]
+  highest lengths: 2256 (d 0.0048), 2266 (d 0.0023), 2397 (d 0.0051), 2407 (d 0.0020), 2538 (d 0.0054), 2548 (d 0.0017), 2689 (d 0.0014), 2830 (d 0.0011)
+
+Q1: held
+Q2: held
+Q3: held
+Q4: held
+Q5: held
