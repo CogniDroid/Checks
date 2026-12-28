@@ -1,0 +1,21 @@
+sqrt2 - 1 at 12 digits: r = 5741, M = 4096, c = 1696; the point: 3552 big steps, rate f = 0.618708, 2378 whole turns at r
+  the walks: big-step rate mu = 0.559517; speed v = 0.414199101 turns per step (the point 0.414213552); offset at r = 0.0830 turns = 339.8 bins
+  closed walks through the start, m = 5341..6141 (687 of 801 lengths nonzero): normalised count at r -22.60, peak -1.82 at m = 5437 (d = 0.00051, rank 2), lowest -733.32; swing 731.50; start share 10^-3.49; rank correlation of n and d -0.994
+  highest lengths: 5437 (n -1.8, d 0.0005), 5606 (n -1.8, d 0.0002), 5775 (n -1.8, d 0.0002), 5944 (n -1.8, d 0.0005), 6113 (n -1.8, d 0.0009), 5507 (n -1.9, d 0.0056), 5676 (n -1.9, d 0.0059), 6043 (n -1.9, d 0.0052)
+
+(sqrt5 - 1)/2 at 12 digits: r = 5473, M = 4096, c = 966; the point: 5114 big steps, rate f = 0.934405, 1292 whole turns at r
+  the walks: big-step rate mu = 0.884437; speed v = 0.236055771 turns per step (the point 0.236067970); offset at r = 0.0668 turns = 273.5 bins
+  closed walks through the start, m = 5073..5873 (278 of 801 lengths nonzero): normalised count at r -23.74, peak -2.02 at m = 5164 (d = 0.00800, rank 13), lowest -250.40; swing 248.37; start share 10^-3.83; rank correlation of n and d -0.990
+  highest lengths: 5164 (n -2.0, d 0.0080), 5702 (n -2.0, d 0.0100), 5469 (n -2.1, d 0.0110), 5397 (n -2.1, d 0.0070), 5236 (n -2.1, d 0.0120), 5630 (n -2.1, d 0.0060), 5092 (n -2.1, d 0.0040), 5774 (n -2.2, d 0.0140)
+
+e - 2 at 11 digits: r = 2548, M = 2048, c = 203; the point: 900 big steps, rate f = 0.353218, 253 whole turns at r
+  the walks: big-step rate mu = 0.351851; speed v = 0.099292896 turns per step (the point 0.099293564); offset at r = 0.0017 turns = 3.5 bins
+  closed walks through the start, m = 2148..2948 (294 of 801 lengths nonzero): normalised count at r -2.20, peak -2.19 at m = 2266 (d = 0.00230, rank 4), lowest -124.38; swing 122.19; start share 10^-3.85; rank correlation of n and d -0.987
+  highest lengths: 2266 (n -2.2, d 0.0023), 2407 (n -2.2, d 0.0020), 2548 (n -2.2, d 0.0017), 2689 (n -2.2, d 0.0014), 2830 (n -2.2, d 0.0011), 2256 (n -2.2, d 0.0048), 2397 (n -2.3, d 0.0051), 2538 (n -2.3, d 0.0054)
+
+R1: held
+R2: held
+R3: FAILED: (sqrt5 - 1)/2 rank 13, correlation -0.990
+R4: held
+R5: held
+R6: held
