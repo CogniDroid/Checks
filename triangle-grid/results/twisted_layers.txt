@@ -1,0 +1,12 @@
+W1. (orientation, number of +) over all triangles: [('dn', 1), ('up', 2)]
+W1. translations that flip every sign: 0; that keep it: 208, all with m - n = 0 mod 3: True
+W2. turn by 60 degrees about star centre (1, 0): kept 0, flipped 5118, neither 0
+W2. turn by 60 degrees about kind (i - j) = 0 (0, 0): kept 0, flipped 0, neither 5118
+W2. turn by 60 degrees about kind (i - j) = 2 (2, 0): kept 0, flipped 0, neither 5118
+W3. theta = 30: g(first) = second: True; g(second) = first flipped: True; g(second) = first: False
+W4. g^2 = turn by 2 theta about the star centre, on the first layer: [(10, 'neither'), (20, 'neither'), (30, 'flips'), (40, 'neither'), (50, 'neither'), (60, 'keeps')]
+
+W1: held
+W2: held
+W3: held
+W4: held
