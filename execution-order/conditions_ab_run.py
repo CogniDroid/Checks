@@ -1,4 +1,5 @@
-# Refers to: Self-Duality and Half-Duality, section 21, "The core, proved"; the computer checks named in FourSided/FusionLoops.lean.
+# Refers to: Before and Together: Execution Order in Stellar Resolution, section 4; the computer checks
+# named in StellarExecution/FusionLoops.lean.
 
 # Run conditions (a), (b) and the multiplicity comparison (expanded size up to 6) on every case of the
 # 1500-case draw (seed 2026) that has no competition under Eng's duality, for both splits.

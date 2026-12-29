@@ -1,4 +1,5 @@
-# Refers to: Self-Duality and Half-Duality, section 21 (staging by colours); Eng, Exegesis, Theorem 64.10.
+# Refers to: Before and Together: Execution Order in Stellar Resolution, section 4, "Eng's confluence by
+# colours"; Eng, Exegesis, Theorem 64.10.
 
 # Check of Eng, Exegesis, Theorem 64.10 (confluence by colours) on the late-clash constellation.
 # Uses eng_exec.py (Eng's definition: correct saturated diagrams, copies allowed), links restricted to colours C.

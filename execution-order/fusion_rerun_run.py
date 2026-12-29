@@ -1,4 +1,5 @@
-# Refers to: Self-Duality and Half-Duality, section 21 (the fusion-order tables).
+# Refers to: Before and Together: Execution Order in Stellar Resolution, section 3 (the fusion-order
+# tables).
 # Draw 1500 three-part cases (seed 2026, neutral share 0.2) and judge them with Eng's execution:
 # all at once, (A+M) then B, A then (M+B); neutral rays inert, then connecting; loop cases settled
 # at 4, 5 and 6 stars (60 s limit per case). Writes results/fusion_rerun_draw.json and

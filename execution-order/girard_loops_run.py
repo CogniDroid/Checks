@@ -1,5 +1,5 @@
-# Refers to: Self-Duality and Half-Duality, section 21 (staging; Girard's reading with loops);
-# FourSided/GirardReading.lean (cut_complete).
+# Refers to: Before and Together: Execution Order in Stellar Resolution, section 5, "Tested on the random
+# draw" (loops and copies allowed); StellarExecution/GirardReading.lean (cut_complete).
 # Girard's completeness with loops allowed (girard_loops.py) on every case of the seed-2026 draw, q first and
 # p first, against all at once; 60 s per case for both orders together. Writes
 # results/girard_loops_results.jsonl with, per case: Girard-admissible, the number of complete joint diagrams

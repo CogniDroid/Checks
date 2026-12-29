@@ -1,4 +1,5 @@
-# Refers to: Self-Duality and Half-Duality, section 21, "The core, proved" (with mirrors).
+# Refers to: Before and Together: Execution Order in Stellar Resolution, section 4, "Diagrams one to one,
+# and multiplicities" (with mirrors).
 
 # Conditions (a), (b) and multiplicities (expanded size up to 6) with mirrors: connecting neutral rays,
 # which meet neutral rays with a common instance, the same ray in a copy of its own star included.

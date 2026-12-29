@@ -1,4 +1,5 @@
-# Refers to: Self-Duality and Half-Duality, section 21 (staging by colours; Girard's reading against Eng's);
+# Refers to: Before and Together: Execution Order in Stellar Resolution, section 5 (Girard's reading against
+# Eng's, staged by colours);
 # Girard, Transcendental syntax I, sections 2.2-2.4 (diagrams are trees, normal form = uncoloured residuals).
 # Girard's execution: diagrams are trees (every link joins a new occurrence; no link inside the diagram),
 # correct when the links unify, kept when no free ray of the active colours is left (complete); no

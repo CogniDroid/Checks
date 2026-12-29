@@ -1,4 +1,5 @@
-# Refers to: Self-Duality and Half-Duality, section 21 (the tables this cell made).
+# Refers to: Before and Together: Execution Order in Stellar Resolution, section 4 (the tables this cell
+# made).
 # Kept verbatim from a recorded notebook cell (cell 300 of the session export, 27 Dec 2026).
 # NOT standalone: it uses names that earlier cells left in memory. Kept so that the file it
 # made (results/conditions_ab_table.csv) has its code beside it. Paths are as they were then ('.cache/' = results/).

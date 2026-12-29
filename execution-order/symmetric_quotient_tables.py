@@ -1,5 +1,5 @@
-# Refers to: Self-Duality and Half-Duality, section 21, "The core, proved" (multiplicities up to the
-# symmetries of the pieces).
+# Refers to: Before and Together: Execution Order in Stellar Resolution, section 4, "Diagrams one to one,
+# and multiplicities" (multiplicities up to the symmetries of the pieces).
 # Crosses results/symmetric_quotient_results.jsonl with the earlier runs (conditions_ab_results.jsonl,
 # colours_ab_results.jsonl, colours_ab_competition.jsonl) and writes results/symmetric_quotient_table.csv.
 import os, json, csv, collections

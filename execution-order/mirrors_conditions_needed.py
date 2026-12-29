@@ -1,4 +1,5 @@
-# Refers to: Self-Duality and Half-Duality, section 21, "The core, proved" (the conditions stay needed with mirrors).
+# Refers to: Before and Together: Execution Order in Stellar Resolution, section 4, "Both conditions are
+# needed" (with mirrors).
 
 # Are conditions (a) and (b) still needed with mirrors? The late-clash constellation and the
 # vanished-partner case (H2), each with a mirror (m Z) or (m shared variable) added to one star,

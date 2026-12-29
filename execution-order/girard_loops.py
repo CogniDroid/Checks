@@ -1,5 +1,5 @@
-# Refers to: Self-Duality and Half-Duality, section 21 (staging; Girard's reading against Eng's);
-# FourSided/GirardReading.lean (cut_complete, PartnerClosed).
+# Refers to: Before and Together: Execution Order in Stellar Resolution, section 5 (Girard's reading with
+# loops and copies); StellarExecution/GirardReading.lean (cut_complete, PartnerClosed).
 # Girard's completeness with Eng's diagrams: loops and copies allowed (a link may join two free rays already in
 # the diagram, also two rays of one occurrence), correct when the links unify, kept when no free ray of the
 # active colours is left (complete); no saturation. A diagram that fails is not extended (more links only add

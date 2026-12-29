@@ -1,5 +1,5 @@
-# Refers to: Self-Duality and Half-Duality, section 21, "The core, proved" ("Not covered: staging by
-# colours"); Eng, Exegesis, Theorem 64.10.
+# Refers to: Before and Together: Execution Order in Stellar Resolution, section 4, "Staging by colours";
+# Eng, Exegesis, Theorem 64.10.
 # Staging by colours: Ex_C first (links only between rays whose colour is in C), then Ex_D on the
 # result stars, against Ex_{C u D} all at once; results compared with multiplicities, each diagram
 # counted by its size once expanded (cut at N), as for staging by stars (conditions_ab.py).

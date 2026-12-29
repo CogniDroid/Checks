@@ -1,5 +1,6 @@
-# Refers to: Self-Duality and Half-Duality, section 21, "The core, proved" (multiplicities: do the
-# diagrams of the two runs match up to the symmetries of the pieces?).
+# Refers to: Before and Together: Execution Order in Stellar Resolution, section 4, "Diagrams one to one,
+# and multiplicities" (multiplicities: do the diagrams of the two runs match up to the symmetries of the
+# pieces?).
 # Staged diagrams are counted up to isomorphism and, for each occurrence of a first-stage result
 # star, up to the symmetries of its piece: the automorphisms of the piece (relabellings of its
 # occurrences that keep stars and links) permute its free rays, hence the rays of its result star.

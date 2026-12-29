@@ -1,5 +1,5 @@
-# Refers to: Self-Duality and Half-Duality, section 21, "The core, proved" (is competition needed besides
-# conditions (a) and (b)?).
+# Refers to: Before and Together: Execution Order in Stellar Resolution, section 4, "With or without
+# competition".
 # Hand-built constellations with competition, staged by stars. For each: (a) no lost partner and (b) no
 # vanished partner as in conditions_ab.py (b: every first-part partner of a rest ray appears free, still
 # matching, in some correct first-stage result), a weaker (b) asking only for some partner of the ray,

@@ -1,5 +1,5 @@
-# Refers to: Self-Duality and Half-Duality, section 21, "The core, proved" (whether the diagrams of
-# the two runs match one to one, so that multiplicities agree).
+# Refers to: Before and Together: Execution Order in Stellar Resolution, section 4, "Diagrams one to one,
+# and multiplicities" (whether the diagrams of the two runs match one to one, so that multiplicities agree).
 # Symmetric pieces. S = [+c(X), -c(X), +p(X)]: its copies close into c-cycles of any length (a
 # first-stage piece with a rotation symmetry); each copy has a free +p(X). B = [-p(Y), +b(Y), -b(Y)]:
 # each B meets one S by p, and the B copies close b-cycles among themselves. No competition: every

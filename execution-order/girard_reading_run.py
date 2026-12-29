@@ -1,4 +1,5 @@
-# Refers to: Self-Duality and Half-Duality, section 21 (Girard's reading against Eng's).
+# Refers to: Before and Together: Execution Order in Stellar Resolution, section 5, "Tested on the random
+# draw" (trees only).
 # Girard's reading (girard_reading.py) on every case of the seed-2026 draw, q first and p first, against all at
 # once; 60 s per run. Writes results/girard_reading_results.jsonl with, per case and order: Girard-admissible,
 # same set, same multiset. Eng's reading on the same cases is in colours_ab_results.jsonl and

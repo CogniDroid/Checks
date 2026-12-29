@@ -1,4 +1,5 @@
-# Refers to: Self-Duality and Half-Duality, section 21 (the fusion-order tables, neutral rays connecting).
+# Refers to: Before and Together: Execution Order in Stellar Resolution, section 3 (the fusion-order tables,
+# neutral rays connecting).
 
 # Settle the connecting-neutral cases that grew at four stars (same draw, seed 2026; same settle as the inert run: 4, 5, 6 stars, 60 s limit).
 import os, sys, json, multiprocessing as mp, importlib.util

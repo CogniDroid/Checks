@@ -1,4 +1,5 @@
-# Refers to: Self-Duality and Half-Duality, section 21 (the fusion-order tables).
+# Refers to: Before and Together: Execution Order in Stellar Resolution, section 3 (the fusion-order
+# tables).
 import os
 
 import random, signal, time, json

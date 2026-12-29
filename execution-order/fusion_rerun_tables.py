@@ -1,4 +1,5 @@
-# Refers to: Self-Duality and Half-Duality, section 21 (the fusion-order tables).
+# Refers to: Before and Together: Execution Order in Stellar Resolution, section 3 (the fusion-order
+# tables).
 # Tables of the seed-2026 rerun (Self-Duality 21, fusion order): judged at four stars, loops that
 # settle, neutral rays inert against connecting. Reads results/fusion_rerun_draw.json and
 # results/fusion_rerun_results.json; writes results/fusion_rerun_kinds.json.

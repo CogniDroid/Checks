@@ -3,7 +3,8 @@
 Computer checks behind a set of documents on duality and half-duality in linear logic and
 stellar resolution: *Self-Duality and Half-Duality*, *The Triangle Grid: Mirrors, Flips and
 Half-Turns*, *Four-Sided Calculus: First Draft*, *A Cycle and a Direction: Cyclic Linear Logic
-with Arrows* and *Finite and Infinite: Rules, Games and the Self*. Where a document says
+with Arrows*, *Finite and Infinite: Rules, Games and the Self* and *Before and Together: Execution
+Order in Stellar Resolution*. Where a document says
 "Checked by computer", the check is here: every case up to a stated size, or a stated number of
 cases drawn at random with a fixed seed.
 
@@ -14,7 +15,7 @@ Each script names, in its first line (`# Refers to: …`), the document and the 
 | Folder | Topic |
 |---|---|
 | `engine/` | Execution of constellations (unification, diagrams, saturation, correctness), shared by the stellar checks |
-| `execution-order/` | Fusion order, loops and copies; conditions for staging; Eng's Theorem 64.10 |
+| `execution-order/` | Fusion order, loops and copies; conditions for staging; Eng's Theorem 64.10; Girard's reading (*Before and Together*) |
 | `mirrors-and-groups/` | Mirrors carried by data: swaps and signed counters, the cube's reflection groups |
 | `four-sided-calculus/` | Weighted nets, the cut-free prover, schema families and crossings |
 | `cycle-and-direction/` | Nets with a cycle and a direction: the cyclic and directed readings |

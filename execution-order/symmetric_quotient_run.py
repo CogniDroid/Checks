@@ -1,5 +1,5 @@
-# Refers to: Self-Duality and Half-Duality, section 21, "The core, proved" (multiplicities up to the
-# symmetries of the pieces, on the seed-2026 draw).
+# Refers to: Before and Together: Execution Order in Stellar Resolution, section 4, "Diagrams one to one,
+# and multiplicities" (multiplicities up to the symmetries of the pieces, on the seed-2026 draw).
 # Runs symmetric_quotient.random_case on all 1,500 cases (4 processes, 60 s per staging), writes
 # results/symmetric_quotient_results.jsonl; about 72 minutes. Tables: symmetric_quotient_tables.py.
 

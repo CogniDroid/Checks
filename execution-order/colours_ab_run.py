@@ -1,4 +1,4 @@
-# Refers to: Self-Duality and Half-Duality, section 21, "The core, proved" ("Not covered: staging by colours").
+# Refers to: Before and Together: Execution Order in Stellar Resolution, section 4, "Staging by colours".
 # Staging by colours on every case of the seed-2026 draw (results/fusion_rerun_draw.json): q first then p,
 # and p first then q, against all at once; neutral rays inert; expanded size up to 6; 60 s per run.
 # Writes results/colours_ab_results.jsonl.

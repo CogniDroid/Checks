@@ -1,4 +1,5 @@
-# Refers to: Self-Duality and Half-Duality, section 21, "The core, proved"; the computer checks named in FourSided/FusionLoops.lean.
+# Refers to: Before and Together: Execution Order in Stellar Resolution, section 4; the computer checks
+# named in StellarExecution/FusionLoops.lean.
 
 # Conditions (a) no lost partner and (b) no vanished partner, and a comparison of joint and staged runs
 # with multiplicities, counting each diagram by its size once expanded (cut at N).
