@@ -1,0 +1,32 @@
+C1: 1296 arrangements; triangles through each point {'a1': 1, 'a2': 1, 'a3': 1, 'a4': 1, 't1': 1, 't2': 1, 't3': 1, 't4': 1, 'T': 2, 'O': 2}; points shared by the pyramid and its dual: []
+C2: kept by R with signs kept: 4; with every sign flipped: 4; odd sign at every apex in all: True
+C3: kept by M: 36; by C: 36; by both: 4 (all four triangles odd at the apex in each: True); M: every vertical edge reversed: True; C: vertical edge at a_k reversed exactly when its triangle is odd at the apex: True
+C4: apexes (T, O) over all 1,296: {('fused', 'fused'): 324, ('fused', 'attracted'): 324, ('attracted', 'fused'): 324, ('attracted', 'attracted'): 324}; among those kept by M: {('fused', 'fused'): 18, ('attracted', 'attracted'): 18}; by C: {('fused', 'fused'): 18, ('attracted', 'attracted'): 18}
+C5: kept by R (signs kept) and M: 2; R (flipped) and M: 2; R (kept) and C: 2; R (flipped) and C: 2; these are the 4 kept by M and C: True
+C6: corner sign patterns that occur: 256; trapping corners over all 1,296: {0: 742, 1: 320, 2: 200, 4: 32, 8: 2}
+    all 8 trap in 2 arrangements; these are the ones kept by R flipped and both duals: True; kept by plain R and the duals: trapping [0, 0]
+    trapping sets that are not a box (24 kinds), e.g. [('a1', 't3'), ('a1', 't2'), ('a1', 't4'), ('a1', 't1', 't2', 't4'), ('a3', 't1'), ('a3', 't4')]
+C7: trapping corners among those kept by M: {0: 18, 2: 16, 8: 2}; by C: {0: 34, 8: 2}
+C8: arrangements with Figure 15 corner signs: 16; kept by C: 4; by M: 0; trapping corners [0]; reversed edges per corner [1]
+
+  R kept and M         {'P1': (1, -1, -1), 'P2': (1, -1, -1), 'Q1': (-1, 1, 1), 'Q2': (-1, 1, 1)}  apexes ('fused', 'fused')  trapping []
+  R kept and M         {'P1': (-1, 1, 1), 'P2': (-1, 1, 1), 'Q1': (1, -1, -1), 'Q2': (1, -1, -1)}  apexes ('fused', 'fused')  trapping []
+  R flipped and M      {'P1': (1, -1, -1), 'P2': (-1, 1, 1), 'Q1': (-1, 1, 1), 'Q2': (1, -1, -1)}  apexes ('attracted', 'attracted')  trapping ['a1', 'a2', 'a3', 'a4', 't1', 't2', 't3', 't4']
+  R flipped and M      {'P1': (-1, 1, 1), 'P2': (1, -1, -1), 'Q1': (1, -1, -1), 'Q2': (-1, 1, 1)}  apexes ('attracted', 'attracted')  trapping ['a1', 'a2', 'a3', 'a4', 't1', 't2', 't3', 't4']
+  R kept and C         {'P1': (1, -1, -1), 'P2': (1, -1, -1), 'Q1': (-1, 1, 1), 'Q2': (-1, 1, 1)}  apexes ('fused', 'fused')  trapping []
+  R kept and C         {'P1': (-1, 1, 1), 'P2': (-1, 1, 1), 'Q1': (1, -1, -1), 'Q2': (1, -1, -1)}  apexes ('fused', 'fused')  trapping []
+  R flipped and C      {'P1': (1, -1, -1), 'P2': (-1, 1, 1), 'Q1': (-1, 1, 1), 'Q2': (1, -1, -1)}  apexes ('attracted', 'attracted')  trapping ['a1', 'a2', 'a3', 'a4', 't1', 't2', 't3', 't4']
+  R flipped and C      {'P1': (-1, 1, 1), 'P2': (1, -1, -1), 'Q1': (1, -1, -1), 'Q2': (-1, 1, 1)}  apexes ('attracted', 'attracted')  trapping ['a1', 'a2', 'a3', 'a4', 't1', 't2', 't3', 't4']
+  Figure 15, kept by C {'P1': (1, 1, -1), 'P2': (1, 1, -1), 'Q1': (-1, 1, -1), 'Q2': (-1, 1, -1)}  apexes ('fused', 'fused')  trapping []
+  Figure 15, kept by C {'P1': (1, 1, -1), 'P2': (-1, 1, -1), 'Q1': (-1, 1, -1), 'Q2': (1, 1, -1)}  apexes ('attracted', 'attracted')  trapping []
+  Figure 15, kept by C {'P1': (-1, 1, -1), 'P2': (1, 1, -1), 'Q1': (1, 1, -1), 'Q2': (-1, 1, -1)}  apexes ('attracted', 'attracted')  trapping []
+  Figure 15, kept by C {'P1': (-1, 1, -1), 'P2': (-1, 1, -1), 'Q1': (1, 1, -1), 'Q2': (1, 1, -1)}  apexes ('fused', 'fused')  trapping []
+
+C1: held
+C2: held
+C3: held
+C4: held
+C5: held
+C6: held
+C7: held
+C8: held
