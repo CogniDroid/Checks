@@ -1,6 +1,9 @@
 # Refers to: The Triangle Grid: Mirrors, Flips and Half-Turns, section 3 ("Two triangles a quarter-turn apart", Figure 8;
 # "The cube and its two spheres", Figure 15). Redoes, for the document's cube, what double_pyramid.py and cube_corners.py
 # did for two pyramids placed base to base, which is not the cube of the document (29 Dec 2026).
+# Those two scripts were removed on 29 Dec 2026, since no document uses two pyramids base to base; the predictions
+# below still name them. They are in the repository history: commits 7b745b6 (double_pyramid.py) and 9cc7a85
+# (cube_corners.py).
 # The figure, as in the document: a pyramid P made of two triangles a quarter-turn apart sharing their apex, each triangle
 # keeping its own three signs; its dual P', turned upside down and shifted half a height, so that the two pass through
 # each other. P's base is the bottom face of a cube and P's apex the centre of the top face; P''s base is the top face and
