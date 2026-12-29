@@ -13,6 +13,7 @@ line (1, 0): [2, 2, -1, 2, 2, -1]; line (1, 1): [-1, -1, -1, -1, -1, -1]
 strips along first (rows, j): corner on the far line and its root, by kind: {0: [('apex', 2)], 1: [('apex', 2)], 2: [('apex', -1)]}
 strips along second (i): corner on the far line and its root, by kind: {0: [('BR', -1)], 1: [('BR', 2)], 2: [('BR', 2)]}
 strips along third (i + j): corner on the far line and its root, by kind: {0: [('BL', 2)], 1: [('BL', -1)], 2: [('BL', 2)]}
+control, alternating-rows field: up-triangle roots [-1, 1]
 
 T1: held
 T2: held
@@ -20,3 +21,4 @@ T3: held
 T4: held
 T5: held
 T6: held
+T7: held

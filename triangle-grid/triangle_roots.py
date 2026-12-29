@@ -21,6 +21,9 @@
 #      corner on the far line, its apex for the strips along the first grid direction; for strips along the other two
 #      directions that corner is a base corner, and the up triangles' roots taken from it are again -1, +2, +2 by kind,
 #      in a different assignment to the kinds.
+#  T7. (control) in the alternating-rows field (rows of + and - in turn) every up triangle has root +1 or -1, never 2.
+#      Moved here on 29 Dec 2026 from the first draft of this file (triangle_root.py, now deleted), where it was
+#      stated as its T6 before its run of 28 Dec and held; the prediction is unchanged.
 import os, itertools
 from math import gcd
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -29,7 +32,7 @@ def root(signs, c):
     s = signs[c]; return s * (1 + sum(1 for k in range(3) if k != c and signs[k] == s))
 def rule(signs): return len(set(signs)) == 2
 APEX, BL, BR = 2, 0, 1   # signs as (BL, BR, apex)
-out = []; ok = {k: True for k in range(1, 7)}; bad = {k: [] for k in range(1, 7)}
+out = []; ok = {k: True for k in range(1, 8)}; bad = {k: [] for k in range(1, 8)}
 def fail(k, m): ok[k] = False; bad[k].append(m)
 def line(s): out.append(s); print(s, flush=True)
 line('All 8 patterns (BL, BR, apex): root from apex; roots from BL, BR, apex; sum')
@@ -91,7 +94,11 @@ for nm, L in FORMS.items():
     roots = sorted(r for v in vals.values() for c, r in v)
     if len(corners_used) != 1 or roots != [-1, 2, 2] or any(len(v) != 1 for v in vals.values()): fail(6, nm)
     if nm.startswith('first') and corners_used != {APEX}: fail(6, 'first not apex')
+def brows(i, j): return 1 if j % 2 == 0 else -1
+ctl = {root((brows(i, j), brows(i + 1, j), brows(i, j + 1)), APEX) for i in range(-20, 20) for j in range(-20, 20)}
+line('control, alternating-rows field: up-triangle roots %s' % sorted(ctl))
+if ctl - {1, -1}: fail(7, str(sorted(ctl)))
 line('')
-for k in range(1, 7): line('T%d: %s' % (k, 'held' if ok[k] else 'FAILED: ' + '; '.join(bad[k][:5])))
+for k in range(1, 8): line('T%d: %s' % (k, 'held' if ok[k] else 'FAILED: ' + '; '.join(bad[k][:5])))
 os.makedirs(os.path.join(HERE, 'results'), exist_ok=True)
 with open(os.path.join(HERE, 'results', 'triangle_roots.txt'), 'w') as fh: fh.write('\n'.join(out) + '\n')
