@@ -1,0 +1,15 @@
+sqrt(2) - 1: t = 1.4142135623; letters 200000; 2 alternates with 0/1: True (frequency of 2: 0.500000); erasing 2 = mechanical word: True; p3(n) - n for n = 1..30: [2]; p2(n) - n: [1]
+(sqrt(5) - 1)/2: t = 3.2360679774; letters 200000; 2 alternates with 0/1: True (frequency of 2: 0.500000); erasing 2 = mechanical word: True; p3(n) - n for n = 1..30: [2]; p2(n) - n: [1]
+e - 2: t = 5.0992935566; letters 200000; 2 alternates with 0/1: True (frequency of 2: 0.500000); erasing 2 = mechanical word: True; p3(n) - n for n = 1..30: [2]; p2(n) - n: [1]
+pi - 3: t = 0.3298961831; letters 200000; 2 alternates with 0/1: True (frequency of 2: 0.500000); erasing 2 = mechanical word: True; p3(n) - n for n = 1..30: [2]; p2(n) - n: [1]
+T4. sqrt(2) - 1: substitutions with images of length <= 12 fixing the two-letter word: 2, e.g. {'1': '10', '0': '101'}; tau' fixes the three-letter word: {'0': '12021', '1': '120', '2': '2'}
+T4. (sqrt(5) - 1)/2: substitutions with images of length <= 12 fixing the two-letter word: 1, e.g. {'1': '1110', '0': '11101'}; tau' fixes the three-letter word: {'0': '121212021', '1': '1212120', '2': '2'}
+T4. e - 2: substitutions with images of length <= 12 fixing the two-letter word: 0
+T4. pi - 3: substitutions with images of length <= 12 fixing the two-letter word: 0
+T5. s = 2/5 (t = 1.33333333333333333333333333333333333333333333333333333333333): 2 alternates: True; p3(n) for n = 1..40: [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14]
+
+T1: held
+T2: held
+T3: held
+T4: held
+T5: held
