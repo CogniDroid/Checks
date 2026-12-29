@@ -1,0 +1,17 @@
+M1. middles on the grid: 6561; keep every closed record: 8 (predicted 8, same set: True); of these self-dual: 6 (predicted 6, same set: True): k1 = 1, k1 = -1, k1 = 1j, k1 = (-0-1j), k1 = (0.5+0.866j), k1 = (0.5-0.866j)
+M2. swapping the sides reverses the phase: True; the swapped mirror equals the original in 2 of 6
+M3. dim, 0.6 both ways: closed and open record both differ in 25 of 25
+M3. own loop x->x 0.5: closed and open record both differ in 25 of 25
+M3. own loop y->y 0.5i: closed and open record both differ in 25 of 25
+M4. reflector and perfect mirror with a star behind: same records, only u left, in 25 of 25
+M5. one loop of weight r + k1 k2 beta/(1 - beta s): 25 of 25; same records as a plain reflector: 25; total = (1 - beta s) x reflector record: 25; outlet gives u->v: 25
+M6. u' keeps the conjugate of u: 25 of 25; closed record 1 - |alpha|^2: 25; with a plain copy 1 - alpha^2: 25; result self-dual up to the swap, bonds real: 25; A not self-dual: 25
+M7. F::G and G::F, same closed and open record: 25 of 25; lossless meeting its flipped image (phi, closed record 0, nonzero terms of 200, all of modulus 0.25): [(0.3, True, 100, True), (1.0, True, 100, True), (2.0, True, 100, True), (1.571, True, 100, True), (3.142, True, 100, True)]
+
+M1: held
+M2: held
+M3: held
+M4: held
+M5: held
+M6: held
+M7: held

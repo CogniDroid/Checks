@@ -11,6 +11,8 @@ O1. U U = 0, D D = 0, U D + D U = 1: True
 O2. chains of 1 to 9 links: 29523, mismatches between the operator product and the traced wires: 0
 O3. every wire joins dual names: True; h moves the names one side: True; h twice is negation: True; four times the identity: True
 O4. the bad cut: no edge left and nothing closed, in 25 of 25 weightings
+O5. sides 0 and 2, operator values against a one-sided MLL prover: 600 sequents (107 provable), 0 disagree; the prover agrees with the net test on 600 of 600
+O6. chains of 1 to 9 links from a side to itself: 7376, with operator 0: 7376; with the swap matrix in place of U: 5248 of 7376 are 0
 
 W1: held
 W2: held
@@ -21,3 +23,5 @@ O1: held
 O2: held
 O3: held
 O4: held
+O5: held
+O6: held

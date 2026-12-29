@@ -25,12 +25,20 @@
 #      negation, four times the identity.
 #  O4. The bad cut is the empty graph: cutting |- p@0, p@1 against |- p@3, p@0 on half-slots leaves no edge and
 #      closes no cycle (measurement 0), for any nonzero weights on the links (25 random draws).
+# Added later on 29 Dec 2026, predictions written before their first run:
+#  O5. Section 6.6, "The tests": on sides 0 and 2 without h, the operator value of a sequent (the sum over its
+#      correct nets of the tensor product of its chains' operator series, each chain of up to 4 links a product of
+#      U, D and the identity in order) is nonzero exactly when an independent one-sided MLL prover finds a proof, on
+#      the 600 random sequents of W1 and W2: none disagree (the document: 551, none disagree).
+#  O6. Section 6.6, "Every derivation of the bad sequent is zero by itself": the chains of 1 to 9 links from a side
+#      to itself number 7,376 ((3^k - 2 + (-1)^k)/4 of k links) and every one has operator 0; with the swap matrix
+#      M = [[0, 1], [1, 0]] in place of U, some are not 0.
 import os, sys, random, itertools
 import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE); sys.path.insert(0, os.path.join(HERE, '..', 'interaction-graphs'))
 import nets
 from igraphs import graph, execute, det_record
-out = []; ok = {k: True for k in ('W1', 'W2', 'W3', 'W4', 'W5', 'O1', 'O2', 'O3', 'O4')}
+out = []; ok = {k: True for k in ('W1', 'W2', 'W3', 'W4', 'W5', 'O1', 'O2', 'O3', 'O4', 'O5', 'O6')}
 def line(s=''): out.append(s); print(s, flush=True)
 def fail(k, m):
     if ok[k]: line('  FAIL %s: %s' % (k, m))
@@ -160,6 +168,66 @@ for t in range(25):
     good += (not R[1]) and abs(det_record(F, G) - 1) < 1e-12
 line('O4. the bad cut: no edge left and nothing closed, in %d of 25 weightings' % good)
 if good != 25: fail('O4', 'cut')
+
+# O5: operator values on sides 0 and 2, against an independent one-sided MLL prover
+from functools import lru_cache
+Z2 = np.zeros((2, 2), dtype=int)
+def op_series(Uop, K=4):
+    S = [{r: (E.copy() if r == 0 else Z2.copy()) for r in range(4)}]
+    for k in range(K):                       # a new link acts after the chain so far; up adds 3 to the residue, down 1
+        prev = S[-1]
+        S.append({r: Uop @ prev[(r + 1) % 4] + E @ prev[r] + D @ prev[(r + 3) % 4] for r in range(4)})
+    return {d: [Z2] + [S[k][(d + 2) % 4] for k in range(1, K + 1)] for d in range(4)}
+def kmul(P, Q):
+    R = [None] * (len(P) + len(Q) - 1)
+    for i, a in enumerate(P):
+        for j, b in enumerate(Q):
+            t = np.kron(a, b); R[i + j] = t if R[i + j] is None else R[i + j] + t
+    return R
+def op_value(seq, ser):
+    # pairs taken in order of their first occurrence; every entry is >= 0, so whether the sum is 0 does not
+    # depend on the order of the tensor factors
+    total = None
+    for occ, P in nets.nets(seq):
+        w = [np.ones((1, 1), dtype=int)]
+        for a, b in sorted(P): w = kmul(w, ser[(occ[b][3] - occ[a][3]) % 4])
+        total = w if total is None else [x + y for x, y in zip(total, w)]
+    return total is not None and any(x.any() for x in total)
+def tr6(c, L, R, s):
+    return ('t' if nets.KIND[c][s] == 'a' else 'p', ('at', L, s == 0), ('at', R, s == 0))
+@lru_cache(maxsize=None)
+def mll1(G):
+    if len(G) == 2 and all(F[0] == 'at' for F in G): return G[0][1] == G[1][1] and G[0][2] != G[1][2]
+    for i, F in enumerate(G):
+        rest = G[:i] + G[i + 1:]
+        if F[0] == 'p' and mll1(tuple(sorted(rest + (F[1], F[2])))): return True
+        if F[0] == 't':
+            for mask in range(1 << len(rest)):
+                A = tuple(x for j, x in enumerate(rest) if mask >> j & 1); B = tuple(x for j, x in enumerate(rest) if not mask >> j & 1)
+                if mll1(tuple(sorted(A + (F[1],)))) and mll1(tuple(sorted(B + (F[2],)))): return True
+    return False
+ser = op_series(U)
+vals = [op_value(sq, ser) for sq in sample]
+mp = [mll1(tuple(sorted(tr6(*f) for f in sq))) for sq in sample]
+d5 = sum(v != m for v, m in zip(vals, mp))
+line('O5. sides 0 and 2, operator values against a one-sided MLL prover: %d sequents (%d provable), %d disagree; '
+     'the prover agrees with the net test on %d of %d' % (len(sample), sum(mp), d5, sum(m == p for m, p in zip(mp, prov)), len(sample)))
+if d5: fail('O5', 'disagreement')
+# O6: chains from a side to itself (residue 2), with U and with the swap matrix in place of U
+MSW = np.array([[0, 1], [1, 0]])
+def same_side(Uop):
+    n = z = 0
+    for k in range(1, 10):
+        for ch in itertools.product(('plain', 'up', 'down'), repeat=k):
+            if sum({'plain': 0, 'up': 3, 'down': 1}[l] for l in ch) % 4 != 2: continue
+            n += 1; M = E
+            for l in ch: M = {'plain': E, 'up': Uop, 'down': D}[l] @ M
+            z += not M.any()
+    return n, z
+n0, z0 = same_side(U); nM, zM = same_side(MSW)
+line('O6. chains of 1 to 9 links from a side to itself: %d, with operator 0: %d; with the swap matrix in place of U: %d of %d are 0'
+     % (n0, z0, zM, nM))
+if not (n0 == 7376 and z0 == n0 and zM < nM): fail('O6', 'same-side chains')
 
 line()
 for k in ok: line('%s: %s' % (k, 'held' if ok[k] else 'FAILED'))
