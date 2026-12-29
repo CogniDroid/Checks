@@ -1,0 +1,13 @@
+level 1 (side 2): apex rule alone: fused 2, attracted 2; nested: fused 0, attracted 0
+level 2 (side 4): apex rule alone: fused 2, attracted 2; nested: fused 0, attracted 0
+level 3 (side 8): apex rule alone: fused 2, attracted 2; nested: fused 0, attracted 0
+level 4 (side 16): apex rule alone: fused 2, attracted 2; nested: fused 0, attracted 0
+level 5 (side 32): apex rule alone: fused 2, attracted 2; nested: fused 0, attracted 0
+M1. alternating rows keep the apex rule on every triangle at level 3: True
+M3. the field with star kind 1, 2, 1, ...: triangle rule on every triangle, levels 0-5: True; keeps the signs of the level before: True
+M4. triangle rule, fused, level 1 nested: 3 of 64 arrangements
+
+M1: held
+M2: held
+M3: held
+M4: held
