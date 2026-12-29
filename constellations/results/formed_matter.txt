@@ -1,0 +1,19 @@
+F1: 857 judged cases, 855 with a non-empty normal form, 2082 result stars in all; cases where two rays of the normal form can meet: 0; run again and changed: 0
+F2: P alone: Eng {('+(q (s V0))', '-(p V0)'): 1}, cut False; Girard correct trees by size {1: 1}, complete {}
+F2: Q alone: Eng {('+(p V0)', '-(q V0)'): 1}, cut False; Girard correct trees by size {1: 1}, complete {}
+F2: P and Q together, Girard: correct trees by size {1: 2, 2: 2, 3: 2, 4: 2, 5: 2, 6: 2, 7: 2}; complete {}
+F2: P and Q together, Eng, bound 2: result {}, cut True, failed diagrams 1
+F2: P and Q together, Eng, bound 3: result {}, cut True, failed diagrams 1
+F2: P and Q together, Eng, bound 4: result {}, cut True, failed diagrams 2
+F2: P and Q together, Eng, bound 5: result {}, cut True, failed diagrams 2
+F2: P and Q together, Eng, bound 6: result {}, cut True, failed diagrams 3
+F3: Phi alone, Girard: correct trees by size {1: 2, 2: 1}, complete {}
+F3: Psi alone: Girard correct trees {1: 2}; Eng {('(out V0)', '-(q V0)'): 1, ('+(p V0)', '-(q V0)'): 1}, cut False
+F3: together, Girard: correct trees by size {1: 4, 2: 4, 3: 5, 4: 4, 5: 5, 6: 4, 7: 5}; complete by size {3: [('(out (s 0))',)], 5: [('(out (s (s 0)))',)], 7: [('(out (s (s (s 0))))',)]}
+F3: together, Eng, all at once up to 7 stars: {('(out (s (s (s 0))))',): 1, ('(out (s (s 0)))',): 1, ('(out (s 0))',): 1}, cut True
+F3: Eng in stages: Phi gives {('+(q (s 0))',): 1} (cut False); then with Psi {('(out (s 0))',): 1, ('+(p (s 0))',): 1} (cut False)
+F3: conditions with Phi first: (a) True, (b) False
+
+F1: held
+F2: held
+F3: held
