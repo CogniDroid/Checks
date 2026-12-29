@@ -1,0 +1,17 @@
+all and: self-dual True; laws {'A⊗B |- A<B': True, 'A<B |- A⅋B': True, 'A⊗B |- A⅋B': True, 'assoc': True, 'seq medial': True}; non-theorems that hold ['A<B |- B<A', 'A<B |- A⊗B']; finer order {'A⊗B <= A<B': False, 'A<B <= A⅋B': True}
+all or: self-dual True; laws {'A⊗B |- A<B': True, 'A<B |- A⅋B': True, 'A⊗B |- A⅋B': True, 'assoc': True, 'seq medial': True}; non-theorems that hold ['A<B |- B<A', 'A⅋B |- A<B']; finer order {'A⊗B <= A<B': True, 'A<B <= A⅋B': False}
+(and, or, and, or): self-dual True; laws {'A⊗B |- A<B': True, 'A<B |- A⅋B': True, 'A⊗B |- A⅋B': True, 'assoc': True, 'seq medial': True}; non-theorems that hold ['A<B |- B<A', 'A<B |- A⊗B']; finer order {'A⊗B <= A<B': False, 'A<B <= A⅋B': False}
+(or, and, or, and): self-dual True; laws {'A⊗B |- A<B': True, 'A<B |- A⅋B': True, 'A⊗B |- A⅋B': True, 'assoc': True, 'seq medial': True}; non-theorems that hold ['A<B |- B<A', 'A⅋B |- A<B']; finer order {'A⊗B <= A<B': False, 'A<B <= A⅋B': False}
+finer order: A⊗B <= A⅋B holds: False
+B5. all and: q-down False, q-up True
+B5. all or: q-down True, q-up False
+B5. (and, or, and, or): q-down False, q-up True
+B5. (or, and, or, and): q-down True, q-up False
+B6. rules on s_0 (of 16) satisfying the BV laws: [('keep the first', True), ('keep the second', True)] (name, refutes the three non-theorems)
+
+B1: held
+B2: held
+B3: held
+B4: held
+B5: held
+B6: held

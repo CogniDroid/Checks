@@ -19,6 +19,7 @@ Each script names, in its first line (`# Refers to: …`), the document and the 
 | `four-sided-calculus/` | Weighted nets, the cut-free prover, schema families and crossings |
 | `cycle-and-direction/` | Nets with a cycle and a direction: the cyclic and directed readings |
 | `triangle-grid/` | Signs on split pyramids and on the polytopes of the 3-sphere |
+| `four-supports/` | The model on four supports: BV's seq against the self-dual connectives |
 | `four-roles/` | The small models of the four roles: two participants sharing clay |
 | `games/` | Best replies, the record of play and levels of prediction in small games |
 | `rules-from-examples/` | Anti-unification of examples, tested as rules |
