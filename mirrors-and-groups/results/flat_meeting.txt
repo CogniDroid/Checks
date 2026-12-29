@@ -1,0 +1,50 @@
+M1 step, no shift        b = 1: empty stars 1, other results {}, failed 0, cut True
+M1 step, no shift        b = 2: empty stars 2, other results {}, failed 0, cut True
+M1 step, no shift        b = 3: empty stars 3, other results {}, failed 0, cut True
+M1 step, no shift        b = 4: empty stars 4, other results {}, failed 0, cut True
+M1 step, no shift        b = 5: empty stars 5, other results {}, failed 0, cut True
+M1 step, no shift        b = 6: empty stars 6, other results {}, failed 0, cut True
+M2 step, shift s         b = 1: empty stars 0, other results {}, failed 1, cut True
+M2 step, shift s         b = 2: empty stars 0, other results {}, failed 2, cut True
+M2 step, shift s         b = 3: empty stars 0, other results {}, failed 3, cut True
+M2 step, shift s         b = 4: empty stars 0, other results {}, failed 4, cut True
+M2 step, shift s         b = 5: empty stars 0, other results {}, failed 5, cut True
+M2 step, shift s         b = 6: empty stars 0, other results {}, failed 6, cut True
+M3 step, period 2        b = 1: empty stars 0, other results {}, failed 0, cut True
+M3 step, period 2        b = 2: empty stars 1, other results {}, failed 0, cut True
+M3 step, period 2        b = 3: empty stars 1, other results {}, failed 0, cut True
+M3 step, period 2        b = 4: empty stars 2, other results {}, failed 0, cut True
+M3 step, period 2        b = 5: empty stars 2, other results {}, failed 0, cut True
+M3 step, period 2        b = 6: empty stars 3, other results {}, failed 0, cut True
+M4 step, period 3        b = 1: empty stars 0, other results {}, failed 0, cut True
+M4 step, period 3        b = 2: empty stars 0, other results {}, failed 0, cut True
+M4 step, period 3        b = 3: empty stars 1, other results {}, failed 0, cut True
+M4 step, period 3        b = 4: empty stars 1, other results {}, failed 0, cut True
+M4 step, period 3        b = 5: empty stars 1, other results {}, failed 0, cut True
+M4 step, period 3        b = 6: empty stars 2, other results {}, failed 0, cut True
+M5 two mirrors           b = 1: empty stars 0, other results {}, failed 0, cut True
+M5 two mirrors           b = 2: empty stars 1, other results {}, failed 0, cut True
+M5 two mirrors           b = 3: empty stars 1, other results {}, failed 0, cut True
+M5 two mirrors           b = 4: empty stars 2, other results {}, failed 0, cut True
+M5 two mirrors           b = 5: empty stars 2, other results {}, failed 0, cut True
+M5 two mirrors           b = 6: empty stars 3, other results {}, failed 0, cut True
+M6 two mirrors, shift    b = 1: empty stars 0, other results {}, failed 0, cut True
+M6 two mirrors, shift    b = 2: empty stars 1, other results {}, failed 0, cut True
+M6 two mirrors, shift    b = 3: empty stars 1, other results {}, failed 0, cut True
+M6 two mirrors, shift    b = 4: empty stars 2, other results {}, failed 0, cut True
+M6 two mirrors, shift    b = 5: empty stars 2, other results {}, failed 0, cut True
+M6 two mirrors, shift    b = 6: empty stars 3, other results {}, failed 0, cut True
+M7 one mirror            b = 1: empty stars 0, other results {}, failed 0, cut True
+M7 one mirror            b = 2: empty stars 1, other results {}, failed 0, cut False
+M7 one mirror            b = 3: empty stars 1, other results {}, failed 0, cut False
+M7 one mirror            b = 4: empty stars 1, other results {}, failed 0, cut False
+M7 one mirror            b = 5: empty stars 1, other results {}, failed 0, cut False
+M7 one mirror            b = 6: empty stars 1, other results {}, failed 0, cut False
+
+M1: held
+M2: held
+M3: held
+M4: held
+M5: held
+M6: held
+M7: held
