@@ -1,0 +1,22 @@
+saved: 19 cases of kind none, judged, no failed diagram, same sets, different counts
+judged 857; kind none without failed diagram 639; without competition or failed diagram 708
+K1: old helper, counts differ in 19: [60, 72, 90, 119, 160, 252, 361, 404, 406, 442, 637, 674, 763, 843, 1097, 1137, 1288, 1304, 1486]
+K2: a first stage gives a star more than once in 19: [60, 72, 90, 119, 160, 252, 361, 404, 406, 442, 637, 674, 763, 843, 1097, 1137, 1288, 1304, 1486]
+K3: kept, counts differ in 0 of 708: []
+K4: condition library on the 19, both splits: 0 failures []
+K5: sets changed or growth past four stars with the kept helper in 0 of 857: []
+extra: of all 857 judged cases, counts differ with the old helper in 168, with the kept helper in 149
+extra: first-stage stars occurring more than once, by largest count, in the 19: {2: 19}
+
+Worked case 60: A = [+('q', 'X')], M = [+('q', 'Y')], B = [('out', 'Y')]
+  A with M: {('+(q V0)',): 2}
+  M with B: {('(out V0)',): 1, ('+(q V0)',): 1}
+  all at once     old helper {('(out V0)',): 1, ('+(q V0)',): 2} | kept {('(out V0)',): 1, ('+(q V0)',): 2}
+  A with M first  old helper {('(out V0)',): 1, ('+(q V0)',): 1} | kept {('(out V0)',): 1, ('+(q V0)',): 2}
+  M with B first  old helper {('+(q V0)',): 2, ('(out V0)',): 1} | kept {('+(q V0)',): 2, ('(out V0)',): 1}
+
+K1: held
+K2: held
+K3: held
+K4: held
+K5: held
