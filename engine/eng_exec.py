@@ -88,6 +88,8 @@ def execute(PHI,maxv=6):
     return res,truncated
 def as_constellation(res):
     # turn a normal form back into stars (variables canonical V0.. are fine as variables: uppercase)
+    # each distinct star is passed on once: its multiplicity is dropped, so compare later results as sets
+    # (to keep counts, repeat each star as often as it occurs; see execution-order/multiplicity_bookkeeping.py)
     out=[]
     for c in res:
         st=[]
