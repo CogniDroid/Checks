@@ -1,0 +1,18 @@
+G1 b = 2: {('(out 0)', '+(q 0)'): 1}, cut False
+G1 b = 3: {('(out 0)', '+(q 0)'): 1}, cut False
+G1 b = 4: {('(out 0)', '+(q 0)'): 1}, cut False
+G1 b = 5: {('(out 0)', '+(q 0)'): 1}, cut False
+G1 b = 6: {('(out 0)', '+(q 0)'): 1}, cut False
+G2 b = 2: {}, cut True
+G2 b = 3: {}, cut True
+G2 b = 4: {}, cut True
+G2 b = 5: {}, cut True
+G2 b = 6: {}, cut True
+G3 up to 6: {('(out 0)', 'ok', 'ok'): 1, ('(out 0)', 'ok'): 1}, cut True
+G4 Eng up to 6: {('(out (l (r 0)))', '(out (l 0))', '(out (r (r 0)))'): 1, ('(out (l (l 0)))', '(out (r (l 0)))', '(out (r 0))'): 1, ('(out (l 0))', '(out (r 0))'): 1, ('(out 0)',): 1}, cut True
+G4 Girard: complete by size {2: [('(out 0)',)], 4: [('(out (l 0))', '(out (r 0))')], 6: [('(out (l (l 0)))', '(out (r (l 0)))', '(out (r 0))'), ('(out (l (r 0)))', '(out (l 0))', '(out (r (r 0)))')]}
+
+G1: held
+G2: held
+G3: held
+G4: held
