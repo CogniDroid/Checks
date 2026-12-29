@@ -1,0 +1,8 @@
+300 constellations: 216 executed, 84 cut at the size limit
+N1. results with a symbol the constellation lacks: 0
+N2. constellations with a recombined term in a result: 24; first example: ([[('+', ('p', ('f', 'X', ('b',)))), ('-', ('q', ('f', ('s', 'Y'), ('s', 'X'))))], [('+', ('p', ('f', 'X', ('s', 'X'))))], [(None, ('q', ('f', ('s', ('a',)), ('f', 'Y', ('b',))))), ('+', ('q', ('f', 'Y', ('s', ('b',))))), ('-', ('q', ('f', ('f', 'X', ('b',)), ('f', 'Y', ('a',)))))]], ('(f (s a) (f (s _) b))', [(None, ('q', ('f', ('s', ('a',)), ('f', ('s', 'V0'), ('b',))))), ('+', ('p', ('f', ('b',), ('b',)))), ('-', ('q', ('f', ('f', 'V1', ('b',)), ('f', ('s', 'V0'), ('a',)))))]))
+N3. constellations whose result changes when the stars are listed in reverse: 0
+
+N1: held
+N2: held
+N3: held
