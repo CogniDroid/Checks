@@ -1,0 +1,19 @@
+K1. closed under P, not closed after adding tests: 0 cases of 781
+K2. adding tests widened pass(P): 0 of 211 pairs
+K3. example: objects ['00000', '00001', '00010']; A = ['00001'] closed under {h2}, not under {}
+K4. example: objects ['00000', '00001', '00011']; {a1} lets 0 through, {h1, h2} lets 1 through
+K5. the same object, all birth tests passed at both births: health verdict with health tests present passed, absent open
+K6. example: object 00000, "healthy?" on its own: failed under {h2}, n/a under {a1, h2}
+K7. carrying its tests, objects let in while tests are only added: 0 of 6752 cases
+K8. example: object 00000 fails under {h2}, is accepted once tests are withdrawn to {} (verdict open)
+K9. adding only: every failure stays: True; pass -> fail: True; open -> passed: True; open -> failed: True; withdrawing undoes a failure: True
+
+K1: held
+K2: held
+K3: held
+K4: held
+K5: held
+K6: held
+K7: held
+K8: held
+K9: held

@@ -2,9 +2,10 @@
 
 Computer checks behind a set of documents on duality and half-duality in linear logic and
 stellar resolution: *Self-Duality and Half-Duality*, *The Triangle Grid: Mirrors, Flips and
-Half-Turns*, *Four-Sided Calculus: First Draft* and *A Cycle and a Direction: Cyclic Linear Logic
-with Arrows*. Where a document says "Checked by computer", the check is here: every case up to a
-stated size, or a stated number of cases drawn at random with a fixed seed.
+Half-Turns*, *Four-Sided Calculus: First Draft*, *A Cycle and a Direction: Cyclic Linear Logic
+with Arrows* and *Finite and Infinite: Rules, Games and the Self*. Where a document says
+"Checked by computer", the check is here: every case up to a stated size, or a stated number of
+cases drawn at random with a fixed seed.
 
 Each script names, in its first line (`# Refers to: …`), the document and the place it checks.
 
@@ -19,6 +20,12 @@ Each script names, in its first line (`# Refers to: …`), the document and the 
 | `cycle-and-direction/` | Nets with a cycle and a direction: the cyclic and directed readings |
 | `triangle-grid/` | Signs on split pyramids and on the polytopes of the 3-sphere |
 | `four-roles/` | The small models of the four roles: two participants sharing clay |
+| `games/` | Best replies, the record of play and levels of prediction in small games |
+| `rules-from-examples/` | Anti-unification of examples, tested as rules |
+| `interaction-graphs/` | Seiller's interaction graphs: records of meetings, mirrors, crossing |
+| `constellations/` | Constellations under Eng's definition: fission, MLL proof structures as tests, forming |
+| `proof-nets/` | Cut elimination in MLL proof nets: the number of steps |
+| `tests-and-types/` | Tests that come and go: closed types, added and withdrawn tests |
 
 Each folder has its own README with what each script checks, how big the run is, and its seed.
 Results sit in a `results/` folder next to the scripts that make them.

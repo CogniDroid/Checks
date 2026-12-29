@@ -1,0 +1,35 @@
+I1. no point in all three, 30 cases: same open record in every grouping 30, same total closed record 30
+I3. first meetings with different records in the two groupings: 30 of 30
+I2. one point in all three, 30 cases: totals differ in 30
+I4. det, u loop, v loop, u->v, v->u as predicted: [True, True, True, True, True]
+I5a. both ways: u->v, v->u bonded; u keeps G content; v keeps F content; one loop holds both: [True, True, True, True, True]
+I5b. memory point: no u->v or v->u; nothing closes; each side's entries free of the other; m's loop has no term with both; m holds both: [True, True, True, True, True]
+I5c. one way: u->v; no v->u; v's loop free of F; with both ways it is not: [True, True, True, True]
+I6. the string u->v through a mark k carries k: ratio (0.668735542+0.206864145j) (k = (0.668735542+0.206864145j)); way back through a one-way middle: 0
+I7. flipped meeting = meeting of the flipped parts, closed record conjugated: 25 of 25
+I8. the identity wire moves the graph and closes nothing: 25 of 25; middles on the grid that keep the probe: [(1, 1, 0, 0)]
+I9. w: forever, settles (by |w| < 1), partial sums settle (numerically), record infinite:
+     (0, False, True, True, False)
+     (0.5, True, True, True, False)
+     (-0.5, True, True, True, False)
+     (0.9j, True, True, True, False)
+     (1, True, False, False, True)
+     (-1, True, False, False, False)
+     (1j, True, False, False, False)
+     (np.complex128(0.955336489125606+0.29552020666133955j), True, np.False_, np.False_, np.False_)
+     (1.5, True, False, False, False)
+    weights 0 or 1: the three coincide: True
+I10. phase mirror: closed records and round trips as across a perfect mirror, passages carry the phase: 25 of 25; two mirrors: round trip (0.877582562+0.479425539j), e^(i(t1 - t2)) = (0.877582562+0.479425539j)
+I11. Bell: least eigenvalue of the partial transpose -0.500; GHZ pair: 0.000, <ZZ> = 1.000
+
+I1: held
+I2: held
+I3: held
+I4: held
+I5: held
+I6: held
+I7: held
+I8: held
+I9: held
+I10: held
+I11: held

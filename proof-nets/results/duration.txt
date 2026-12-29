@@ -1,0 +1,8 @@
+T1. c = 0: 4 formulas, 4 orders of elimination in all (at most 1 for one formula), each run 1 step(s); distinct end nets: 4 (one per formula)
+T1. c = 1: 32 formulas, 64 orders of elimination in all (at most 2 for one formula), each run 3 step(s); distinct end nets: 32 (one per formula)
+T1. c = 2: 512 formulas, 4096 orders of elimination in all (at most 8 for one formula), each run 5 step(s); distinct end nets: 512 (one per formula)
+T1. c = 3: 300 random formulas, 18016 orders of elimination in all (at most 80 for one formula), each run 7 steps
+T1. c = 4: 300 random formulas, 202240 orders of elimination in all (at most 896 for one formula), each run 9 steps
+
+T1: held
+T2: held

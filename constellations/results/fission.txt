@@ -1,0 +1,13 @@
+X1. ['[(daughter (of a (s (s 0)))) (daughter (of a (s 0))) (daughter (of a 0)) +(cell a (s (s (s 0))))]'] (cut at the size limit: False)
+X2. ['[+(cell a 0)]']
+X3. ['[(daughter (of V0 (s (s 0)))) +(cell V0 (s (s (s 0)))) -(cell V0 (s (s 0)))]', '[(daughter (of a 0)) +(cell a (s 0))]']
+X4. ['[(daughter (of (f b) (s (s 0)))) (daughter (of (f b) (s 0))) (daughter (of (f b) 0)) +(cell (f b) (s (s (s 0))))]']
+X5. ['[(daughter (of a 0)) +(cell a (s 0))]', '[(daughter (of b 0)) +(cell b (s 0))]']
+X6. results: 6 stars, ['[(daughter V0)]', '[(daughter V0) (daughter V0)]', '[(daughter V0) (daughter V0) (daughter V0)]', '[(daughter V0) (daughter V0) (daughter V0) (daughter V0)]', '[(daughter V0) (daughter V0) (daughter V0) (daughter V0) (daughter V0)]', '[(daughter V0) (daughter V0) (daughter V0) (daughter V0) (daughter V0) (daughter V0)]']; ray counts [1, 2, 3, 4, 5, 6]; cut at the size limit: True; results holding the cell: 0
+
+X1: held
+X2: held
+X3: held
+X4: held
+X5: held
+X6: held

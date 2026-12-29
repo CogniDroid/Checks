@@ -1,0 +1,7 @@
+D1. together ['[(r a)]']; formed first ['[(r a)]']
+D2. together ['[(x c)]', '[(x d)]']; formed first ['[(x c)]', '[-(p d)]']
+D3. instances with [-p(c), ok]: ['[+(p a) u]', '[+(p b) u]', '[-(p c) ok]']; the pattern: ['[ok u]']; both meet [-p(a), ok]: True
+
+D1: held
+D2: held
+D3: held

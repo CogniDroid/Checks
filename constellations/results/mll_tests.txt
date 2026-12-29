@@ -1,0 +1,16 @@
+N1. straight: [('pass', [('(c_R V0)',)]), ('pass', [('(c_R V0)',)]), ('pass', [('(c_R V0)',)]), ('pass', [('(c_R V0)',)])]
+N1. crossed: [('pass', [('(c_R V0)',)]), ('pass', [('(c_R V0)',)]), ('pass', [('(c_R V0)',)]), ('pass', [('(c_R V0)',)])]
+N2. another colour: [('fail', 5), ('fail', 5), ('fail', 5), ('fail', 5)]
+    with one bridge per atom: ['pass', 'pass', 'pass', 'pass']
+N3. loop: ['loop']
+N4. split: [('fail', [('(c_P V0)', '(c_a2 V0)'), ('(c_b2 V0)',)]), ('fail', [('(c_P V0)', '(c_b2 V0)'), ('(c_a2 V0)',)])]
+N5. |- A, A^ {}: fusion pass [('(c_a V0)', '(c_b V0)')]; Eng [('(c_a V0)', '(c_b V0)')], cut False: agree
+N5. |- A^ par A {'P': 'L'}: fusion pass [('(c_P V0)',)]; Eng [('(c_P V0)',)], cut False: agree
+N5. |- A^ par A {'P': 'R'}: fusion pass [('(c_P V0)',)]; Eng [('(c_P V0)',)], cut False: agree
+N5. loop {}: fusion loop None; Eng [('(c_T V0)',)], cut True: agree
+
+N1: held
+N2: held
+N3: held
+N4: held
+N5: held

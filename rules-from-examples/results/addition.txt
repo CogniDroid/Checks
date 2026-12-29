@@ -1,0 +1,14 @@
+A0. base rule: add(('c', 0), ('v', 0, 'V0'), ('v', 0, 'V0'))
+A1-A5. k: clean passes / too specific / too general; exact chance of a pass; one stray example: passes / too general; shuffled: passes
+    k = 2: 16 / 284 / 0; 0.0556 (8 of 144 draws); 0 / 155; 0
+    k = 3: 54 / 246 / 0; 0.1875 (324 of 1728 draws); 0 / 207; 0
+    k = 4: 91 / 209 / 0; 0.2793 (5792 of 20736 draws); 0 / 245; 0
+    k = 5: 106 / 194 / 0; 0.3479 (86580 of 248832 draws); 0 / 269; 0
+    k = 6: 129 / 171 / 0; 0.4051 (1209728 of 2985984 draws); 0 / 276; 0
+
+A0: held
+A1: held
+A2: held
+A3: held
+A4: held
+A5: held

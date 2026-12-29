@@ -1,0 +1,24 @@
+S1. known MLL cases: 9 of 9 agree
+S2. sides 0 and 2: 600 sequents (353 provable, 247 not), 0 disagree
+S3. all four sides with h and ~: 600 sequents (353 provable, 247 not), 0 disagree (calculus, MLL on the translation, fourside.py)
+S4. ring identities: 2400 cases, 0 failures
+S5. neither p(x)q |- p(.)q nor converse: True
+S5. with Mix only p(x)q |- p(.)q: True
+S5. sides 0 and 2: equivalent: True
+S5. linear distributivity holds: True
+S5. its h-images in neither direction: True
+S5. |- (p par ~p)@0 and |- h(p par ~p)@0: True
+S5. not |- hh(p par ~p)@0: True
+S5. contraposition on 13 entailing pairs: True
+S6. cuts: 550, failures 0
+S7. |- p@0, p@0 in the calculus: False; |- p, p in MLL: False
+S8. sequents built as provable but not found derivable: 0 of 300
+
+S1: held
+S2: held
+S3: held
+S4: held
+S5: held
+S6: held
+S7: held
+S8: held

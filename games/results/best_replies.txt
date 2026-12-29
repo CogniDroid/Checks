@@ -1,0 +1,24 @@
+G1. 2x2 games with strict preferences: 576; without a pure equilibrium: 72
+G2. of those, two rounds flip every choice and four return: 72; games with a pure equilibrium where two rounds flip: 0
+G3. best-reply patterns: m x n, patterns, two rounds a flip of every choice, of those with a pure equilibrium
+    2x2: 16 patterns, 2 rings, 0 with a pure equilibrium
+    2x3: 72 patterns, 0 rings, 0 with a pure equilibrium
+    2x4: 256 patterns, 0 rings, 0 with a pure equilibrium
+    3x2: 72 patterns, 0 rings, 0 with a pure equilibrium
+    3x3: 729 patterns, 0 rings, 0 with a pure equilibrium
+    3x4: 5184 patterns, 0 rings, 0 with a pure equilibrium
+    4x2: 256 patterns, 0 rings, 0 with a pure equilibrium
+    4x3: 5184 patterns, 0 rings, 0 with a pure equilibrium
+    4x4: 65536 patterns, 72 rings, 0 with a pure equilibrium
+    rock-paper-scissors: b after b = (2, 0, 1), a flip of every choice: False
+G4. matching pennies: one cycle of 4 joint choices [(0, 0), (0, 1), (1, 1), (1, 0)]; eigenvalues [(-1.0, 0.0), (0.0, -1.0), (0.0, 1.0), (1.0, 0.0)]; det(1 - R) = 0
+G5. each alone: (sqrt X)^2 = X: True; probability of the same role from opposite roles: 0.500000
+G6. J^2 = (1j) X(x)X: True; J|01> = [0.      +0.j       0.707107+0.j       0.      +0.707107j
+ 0.      +0.j      ]; weight on opposite roles 1.000000; player 1 alone [[0.5, 0.0], [0.0, 0.5]]
+
+G1: held
+G2: held
+G3: held
+G4: held
+G5: held
+G6: held

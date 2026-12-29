@@ -1,0 +1,23 @@
+W1. c1 = c3 = i, c2 = 1: 321 of 600 random sequents (107 MLL-provable) disagree with MLL
+W2. c1 = (1, 0), c2 = (1, 0), c3 = (0, 1): 0 disagree
+W2. c1 = (1, 0), c2 = (1, 0), c3 = (0, -1): 0 disagree
+W2. c1 = (1, 1), c2 = (2, 0), c3 = (-1, 1): 0 disagree
+W2. c1 = (2, 0), c2 = (1, 0), c3 = (0, -2): 0 disagree
+W3. weight of |- p@0, p@0, lambda^1..lambda^8 coefficients: lambda^2 = {(2, 0, 0): 1, (0, 0, 2): 1}; every coefficient a multiple of c1^2 + c3^2: True
+W4. c3 = (0, 1): |- p@0, p@1 weighs ((0, 0), (1, 0), (2, 0), (3, 2), (4, 8)); |- p@3, p@0 weighs ((0, 0), (1, 0), (2, 0), (3, 2), (4, 8)); their cut |- p@0, p@0 weighs ((0, 0), (0, 0), (0, 0), (0, 0), (0, 0))
+W4. c3 = (0, -1): |- p@0, p@1 weighs ((0, 0), (1, 0), (2, 0), (3, -2), (4, -8)); |- p@3, p@0 weighs ((0, 0), (1, 0), (2, 0), (3, -2), (4, -8)); their cut |- p@0, p@0 weighs ((0, 0), (0, 0), (0, 0), (0, 0), (0, 0))
+W5. quarter links on A . B that follow from quarter links on the parts: 8 of 16
+O1. U U = 0, D D = 0, U D + D U = 1: True
+O2. chains of 1 to 9 links: 29523, mismatches between the operator product and the traced wires: 0
+O3. every wire joins dual names: True; h moves the names one side: True; h twice is negation: True; four times the identity: True
+O4. the bad cut: no edge left and nothing closed, in 25 of 25 weightings
+
+W1: held
+W2: held
+W3: held
+W4: held
+W5: held
+O1: held
+O2: held
+O3: held
+O4: held
