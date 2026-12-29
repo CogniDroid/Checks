@@ -1,0 +1,16 @@
+E1: Girard, correct trees by size {1: 2, 2: 2, 3: 2, 4: 2, 5: 2, 6: 2, 7: 2}, complete {}
+E1: Eng, bound 2: result {}, cut True
+E1: Eng, bound 3: result {}, cut True
+E1: Eng, bound 4: result {}, cut True
+E1: Eng, bound 5: result {}, cut True
+E1: Eng, bound 6: result {}, cut True
+E2: Girard, correct trees by size {1: 3, 2: 4, 3: 4, 4: 4, 5: 4, 6: 4, 7: 4}; complete by size {2: [('(out 0)',)], 3: [('(out (s 0))',)], 4: [('(out (s (s 0)))',)], 5: [('(out (s (s (s 0))))',)], 6: [('(out (s (s (s (s 0)))))',)], 7: [('(out (s (s (s (s (s 0))))))',)]}
+E2: Eng, bound 3: result {('(out (s 0))',): 1, ('(out 0)',): 1}, cut True
+E2: Eng, bound 4: result {('(out (s (s 0)))',): 1, ('(out (s 0))',): 1, ('(out 0)',): 1}, cut True
+E2: Eng, bound 5: result {('(out (s (s (s 0))))',): 1, ('(out (s (s 0)))',): 1, ('(out (s 0))',): 1, ('(out 0)',): 1}, cut True
+E2: Eng, bound 6: result {('(out (s (s (s (s 0)))))',): 1, ('(out (s (s (s 0))))',): 1, ('(out (s (s 0)))',): 1, ('(out (s 0))',): 1, ('(out 0)',): 1}, cut True
+E3: Girard, correct trees by size {1: 2, 2: 1}, complete {2: [('(out 0)',)]}; Eng {('(out 0)',): 1}, cut False
+
+E1: held
+E2: held
+E3: held
