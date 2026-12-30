@@ -1,0 +1,11 @@
+first version:
+    dot chosen by hplus: same data True, same operator False; from t and t; back ('t', 'plus'), on ('p', 'with')
+    dot2 chosen by hwith: same data True, same operator False; from p and p; back ('p', 'with'), on ('t', 'plus')
+other way round:
+    dot chosen by hwith: same data False, same operator True; from t and p; back ('t', 'with'), on ('p', 'plus')
+    dot2 chosen by hplus: same data False, same operator True; from p and t; back ('p', 'plus'), on ('t', 'with')
+
+G1: held
+G2: held
+G3: held
+G4: held
