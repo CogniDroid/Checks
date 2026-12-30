@@ -28,6 +28,17 @@
 # Outcome (second run): F1 to F4 held. Plain MLL with Mix: both pairs hold for the same 2,052 C. With order and
 # Mix: c1 250, n2 250, c2 250, n1 250, each twin pair disjoint; both consensual views 131 C, both other views 131
 # other C, none in common (e.g. X par Y against Y par X): the result records who wrote which seat.
+# Added after the second run, before the third (the caveats of the text):
+#  F5. The mirror rule instead of the twist rule, with Mix: again the twins never hold together, and the two pairs
+#      of views hold for disjoint, non-empty sets of C. No prediction on the counts.
+#  F6. Cut with Mix, at small sizes (random, seed 2026): A a formula on 2 or 3 atoms, Gamma and Delta one or two
+#      formulas with A's duals (resp. A's atoms) and at most one more atom pair each; whenever |- Gamma, A and
+#      |- A^perp, Delta are nets, |- Gamma, Delta is a net. Without Mix (A Cycle and a Direction's theorem, a check
+#      of the script) and with Mix (my guess: Mix touches only the switchings, which keep the cut steps for MLL
+#      with Mix, Fleury and Retore), under both rules: no failure.
+# Outcome (third run): F1 to F6 held. Mirror rule with Mix: the same counts (250, 131), the roles mirrored: the
+# consensual pair now gives Y par X, the other X par Y. Cuts: 1,090 and 1,072 without Mix, 1,393 and 1,402 with
+# Mix (twist, mirror), every result a net.
 # Writes results/four_orders.txt. Seconds.
 import os, itertools, importlib.util
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -129,6 +140,57 @@ for name, pl in (('plain MLL with Mix', True), ('with order and Mix', False)):
 pm, om = res['plain MLL with Mix'], res['with order and Mix']
 consP = pm['c1'] & pm['c2']; nonP = pm['n1'] & pm['n2']; consO = om['c1'] & om['c2']; nonO = om['n1'] & om['n2']
 if not (consP and consP == nonP and consO != nonO): fail(4, 'Mix')
+ok[5] = True; ok[6] = True
+r = {k: set() for k in ('c1', 'c2', 'n1', 'n2')}
+for k, C in enumerate(Cs):
+    for key, F in (('c1', X1), ('c2', X2), ('n1', N1), ('n2', N2)):
+        if mixns['is_net']([acn.neg(F), C], rule='mirror'): r[key].add(k)
+cons = r['c1'] & r['c2']; non = r['n1'] & r['n2']
+line('mirror rule with Mix: c1 %d, n2 %d (in common %d); c2 %d, n1 %d (in common %d); both consensual %d, both other '
+     '%d, in common %d' % (len(r['c1']), len(r['n2']), len(r['c1'] & r['n2']), len(r['c2']), len(r['n1']),
+     len(r['c2'] & r['n1']), len(cons), len(non), len(cons & non)))
+for lab, S in (('both consensual', cons), ('both other', non)):
+    ex = sorted(S)[:2]
+    if ex: line('    %s, e.g. %s' % (lab, '; '.join(str(Cs[i]) for i in ex)))
+if r['c1'] & r['n2'] or r['c2'] & r['n1'] or not cons or not non or cons & non: fail(5, 'mirror')
+import random
+rng = random.Random(2026)
+def rform(atoms):
+    atoms = atoms[:]; rng.shuffle(atoms)
+    def build(xs):
+        if len(xs) == 1: return xs[0]
+        k = rng.randint(1, len(xs) - 1)
+        return (rng.choice(CONNS), build(xs[:k]), build(xs[k:]))
+    return build(atoms)
+def rlist(atoms):
+    atoms = atoms[:]; rng.shuffle(atoms)
+    if len(atoms) >= 2 and rng.random() < 0.5:
+        k = rng.randint(1, len(atoms) - 1); return [rform(atoms[:k]), rform(atoms[k:])]
+    return [rform(atoms)]
+def find(atoms, test, tries=300):
+    for _ in range(tries):
+        L = rlist(atoms)
+        if test(L): return L
+    return None
+for mixname, NET in (('without Mix', acn.is_net), ('with Mix', mixns['is_net'])):
+    for rule in ('twist', 'mirror'):
+        tested = bad = 0; first = None
+        for trial in range(1500):
+            P = ['p%d' % i for i in range(rng.choice((2, 3)))]
+            A = rform([('a', x, 0) for x in P])
+            q = [('a', 'q', 0), ('a', 'q', 2)] if rng.random() < 0.5 else []
+            rr = [('a', 'r', 0), ('a', 'r', 2)] if rng.random() < 0.5 else []
+            G = find([('a', x, 2) for x in P] + q, lambda L: NET(L + [A], rule=rule))
+            if G is None: continue
+            D = find([('a', x, 0) for x in P] + rr, lambda L: NET([acn.neg(A)] + L, rule=rule))
+            if D is None: continue
+            tested += 1
+            if not NET(G + D, rule=rule):
+                bad += 1
+                if first is None: first = (G, A, D)
+        line('cut %s, %s rule: %d cuts of two nets tested, %d results not nets%s'
+             % (mixname, rule, tested, bad, '' if first is None else '; first: %s' % (first,)))
+        if bad or tested < 100: fail(6, '%s %s' % (mixname, rule))
 line()
 for k in sorted(ok): line('F%d: %s' % (k, 'held' if ok[k] else 'FAILED'))
 with open(os.path.join(HERE, 'results', 'four_orders.txt'), 'w') as fh: fh.write('\n'.join(out) + '\n')

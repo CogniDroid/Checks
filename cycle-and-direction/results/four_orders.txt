@@ -12,8 +12,17 @@ with order and Mix: c1 250, n2 250 (differ on 500); c2 250, n1 250 (differ on 50
     both other, e.g. ('p', ('a', 'Y', 0), ('a', 'X', 0)); ('p', ('a', 'Y', 0), ('t', ('a', 'X', 0), ('p', ('a', 'Z', 0), ('a', 'Z', 2)))); ('p', ('a', 'Y', 0), ('dt', ('a', 'X', 0), ('p', ('a', 'Z', 0), ('a', 'Z', 2))))
     consensual only, e.g. ('p', ('a', 'X', 0), ('a', 'Y', 0)); ('p', ('a', 'X', 0), ('t', ('a', 'Y', 0), ('p', ('a', 'Z', 0), ('a', 'Z', 2)))); ('p', ('a', 'X', 0), ('dt', ('a', 'Y', 0), ('p', ('a', 'Z', 0), ('a', 'Z', 2))))
     other only, e.g. ('p', ('a', 'Y', 0), ('a', 'X', 0)); ('p', ('a', 'Y', 0), ('t', ('a', 'X', 0), ('p', ('a', 'Z', 0), ('a', 'Z', 2)))); ('p', ('a', 'Y', 0), ('dt', ('a', 'X', 0), ('p', ('a', 'Z', 0), ('a', 'Z', 2))))
+mirror rule with Mix: c1 250, n2 250 (in common 0); c2 250, n1 250 (in common 0); both consensual 131, both other 131, in common 0
+    both consensual, e.g. ('p', ('a', 'Y', 0), ('a', 'X', 0)); ('p', ('a', 'Y', 0), ('t', ('a', 'X', 0), ('p', ('a', 'Z', 0), ('a', 'Z', 2))))
+    both other, e.g. ('p', ('a', 'X', 0), ('a', 'Y', 0)); ('p', ('a', 'X', 0), ('t', ('a', 'Y', 0), ('p', ('a', 'Z', 0), ('a', 'Z', 2))))
+cut without Mix, twist rule: 1090 cuts of two nets tested, 0 results not nets
+cut without Mix, mirror rule: 1072 cuts of two nets tested, 0 results not nets
+cut with Mix, twist rule: 1393 cuts of two nets tested, 0 results not nets
+cut with Mix, mirror rule: 1402 cuts of two nets tested, 0 results not nets
 
 F1: held
 F2: held
 F3: held
 F4: held
+F5: held
+F6: held
