@@ -43,6 +43,14 @@
 #      finishes with largest 2 and its longest correct path is 2; M2 doubled is cut at 12 and has correct paths
 #      of every length 1 to 8.
 # Outcome (second run): T1 to T6 held.
+# Added after the second run, before the third: Hooper's machines may also leave the head in place (N). Such a
+# transition becomes [-s(L, a(X)), +t(L, b(X))] (and from e when it reads the blank); nothing else changes.
+#  T7. M6: q on 0 writes 1, stays, into p; p on 1 moves right into q: runs for ever on the blank tape. Paths of
+#      every length 1 to 8, no cycle, engine cut, simulation past 60. M7: q on 0 writes 1, stays, into p; p on
+#      1 writes 0, stays, into q: comes back after two steps; cycles of lengths 2, 4, 6, 8 only, engine cut,
+#      simulation past 60. M8: q on 0 writes 1, stays, into p; p on 0 moves right into q: mortal, at most 2
+#      steps; longest correct path 2, no cycle, engine finite with largest 2, simulation at most 2 on every tape.
+# Outcome (third run): T1 to T7 held.
 # Writes results/mortality_reduction.txt. Seconds.
 import os, itertools, importlib.util
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -60,7 +68,9 @@ def stars(delta):
         A, B = SYM[a], SYM[b]
         reads = [(A, (A, 'X'), 'X')] + ([('e', E, E)] if a == 0 else [])
         for _, rpat, rest in reads:
-            if d == 'R':
+            if d == 'N':
+                PHI.append([R('-', s, 'L', rpat), R('+', t, 'L', (B, rest))])
+            elif d == 'R':
                 PHI.append([R('-', s, 'L', rpat), R('+', t, (B, 'L'), rest)])
             else:
                 for c in ('z', 'o'):
@@ -107,7 +117,8 @@ def simulate(delta, states, n, cap=60):
             for q in states:
                 T = dict(enumerate(tape)); pos, st, k = h, q, 0
                 while k <= cap and (st, T.get(pos, 0)) in delta:
-                    b, d, t = delta[(st, T.get(pos, 0))]; T[pos] = b; pos += 1 if d == 'R' else -1; st = t; k += 1
+                    b, d, t = delta[(st, T.get(pos, 0))]; T[pos] = b
+                    pos += {'R': 1, 'L': -1, 'N': 0}[d]; st = t; k += 1
                 best = max(best, k)
     return best
 M = {
@@ -157,6 +168,25 @@ for name, want in (('M5', 2), ('M2', None)):
     if want is None: good = alone and eW is None and all(paths[n] for n in range(1, 9))
     else: good = alone and eW is not None and max(eW[0]) == want and max(n for n in paths if paths[n]) == want
     if not good: fail(6, name)
+ok[7] = True
+M7s = {'M6': ({('q', 0): (1, 'N', 'p'), ('p', 1): (1, 'R', 'q')}, ['q', 'p']),
+       'M7': ({('q', 0): (1, 'N', 'p'), ('p', 1): (0, 'N', 'q')}, ['q', 'p']),
+       'M8': ({('q', 0): (1, 'N', 'p'), ('p', 0): (0, 'R', 'q')}, ['q', 'p'])}
+for name, (delta, states) in M7s.items():
+    PHI = stars(delta)
+    paths, cycles = paths_and_cycles(PHI, 8)
+    ex = wre.exact(PHI, cap=12)
+    sim = [simulate(delta, states, n) for n in range(1, 9)]
+    res[name] = (paths, cycles, ex, sim, max([n for n in paths if paths[n]], default=0))
+    line('%s: %d stars; correct paths by length %s; closing into cycles %s' % (name, len(PHI), paths, cycles))
+    line('    engine (exact, cut at 12): %s' % ('cut' if ex is None else 'finite, sizes %s' % ex[0]))
+    line('    simulation, tapes of 1..8 cells: longest run %s' % sim)
+p, c, ex, sim, lg = res['M6']
+if not (all(p[n] for n in range(1, 9)) and not any(c.values()) and ex is None and max(sim) > 60): fail(7, 'M6')
+p, c, ex, sim, lg = res['M7']
+if not (all(p[n] for n in range(1, 9)) and all(bool(c[n]) == (n % 2 == 0) for n in range(1, 9)) and ex is None
+        and max(sim) > 60): fail(7, 'M7')
+if not finite_with(res['M8'], 2): fail(7, 'M8')
 line()
 for k in sorted(ok): line('T%d: %s' % (k, 'held' if ok[k] else 'FAILED'))
 with open(os.path.join(HERE, 'results', 'mortality_reduction.txt'), 'w') as fh: fh.write('\n'.join(out) + '\n')

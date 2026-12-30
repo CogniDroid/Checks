@@ -12,6 +12,15 @@ M3: 12 stars; correct paths by length {1: 12, 2: 16, 3: 16, 4: 16, 5: 16, 6: 16,
     simulation, tapes of 1..8 cells: longest run [61, 61, 61, 61, 61, 61, 61, 61]
 M5 doubled: pieces of 5 and 5 stars, alone {1: 5} and {1: 5}; together {1: 10, 2: 6}; correct paths {1: 10, 2: 6, 3: 0, 4: 0, 5: 0, 6: 0, 7: 0, 8: 0}
 M2 doubled: pieces of 1 and 1 stars, alone {1: 1} and {1: 1}; together cut; correct paths {1: 2, 2: 2, 3: 2, 4: 2, 5: 2, 6: 2, 7: 2, 8: 2}
+M6: 3 stars; correct paths by length {1: 3, 2: 4, 3: 5, 4: 6, 5: 7, 6: 8, 7: 9, 8: 10}; closing into cycles {1: 0, 2: 0, 3: 0, 4: 0, 5: 0, 6: 0, 7: 0, 8: 0}
+    engine (exact, cut at 12): cut
+    simulation, tapes of 1..8 cells: longest run [61, 61, 61, 61, 61, 61, 61, 61]
+M7: 3 stars; correct paths by length {1: 3, 2: 3, 3: 3, 4: 3, 5: 3, 6: 3, 7: 3, 8: 3}; closing into cycles {1: 0, 2: 2, 3: 0, 4: 2, 5: 0, 6: 2, 7: 0, 8: 2}
+    engine (exact, cut at 12): cut
+    simulation, tapes of 1..8 cells: longest run [61, 61, 61, 61, 61, 61, 61, 61]
+M8: 4 stars; correct paths by length {1: 4, 2: 3, 3: 0, 4: 0, 5: 0, 6: 0, 7: 0, 8: 0}; closing into cycles {1: 0, 2: 0, 3: 0, 4: 0, 5: 0, 6: 0, 7: 0, 8: 0}
+    engine (exact, cut at 12): finite, sizes {1: 4, 2: 3}
+    simulation, tapes of 1..8 cells: longest run [2, 2, 2, 2, 2, 2, 2, 2]
 
 T1: held
 T2: held
@@ -19,3 +28,4 @@ T3: held
 T4: held
 T5: held
 T6: held
+T7: held
