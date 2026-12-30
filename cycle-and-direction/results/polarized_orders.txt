@@ -1,0 +1,54 @@
+H1: prover True; is_net with shifts erased (twist) False
+H2: prover True; search with no extra copy False, with one True
+H3: |- neg(n1), X p up Y, twist: structural rules off False, weakening alone False, one extra copy True
+V1: 3000 random sequents: prover and search agree with one extra copy on 3000, with two on 0 more, with three on 0 more; stopped after 30 s: 0; still differ: 0
+V2: accepted sequents with two positive formulas: 0
+pool: 7688 formulas C
+V3: structural rules off, accepted with order but rejected by is_net (shifts erased): 0; the other way: 320
+structural rules off, twist: c1 63, c2 50, n1 50, n2 63; both consensual 0, both other 0
+structural rules off, mirror: c1 63, c2 50, n1 50, n2 63; both consensual 0, both other 0
+without order (prover): c1 5000, c2 1604, n1 1604, n2 5000; c1 = n2 True, c2 = n1 True; both consensual 1604, both other 1604
+structural rules on, one extra copy, twist, copies adjacent: c1 4418, c2 1460, n1 1460, n2 4418; both consensual 1460, both other 1460, in common 1348
+    both consensual, e.g. ('p', ('a', 'X', 0), ('up', ('a', 'Y', 0))); ('p', ('up', ('a', 'Y', 0)), ('a', 'X', 0))
+    both other, e.g. ('p', ('a', 'X', 0), ('up', ('a', 'Y', 0))); ('p', ('up', ('a', 'Y', 0)), ('a', 'X', 0))
+structural rules on, one extra copy, twist, copies anywhere: c1 4652, c2 1558, n1 1558, n2 4652; both consensual 1558, both other 1558, in common 1512
+    both consensual, e.g. ('p', ('a', 'X', 0), ('up', ('a', 'Y', 0))); ('p', ('up', ('a', 'Y', 0)), ('a', 'X', 0))
+    both other, e.g. ('p', ('a', 'X', 0), ('up', ('a', 'Y', 0))); ('p', ('up', ('a', 'Y', 0)), ('a', 'X', 0))
+structural rules on, one extra copy, mirror, copies adjacent: c1 4418, c2 1460, n1 1460, n2 4418; both consensual 1460, both other 1460, in common 1348
+    both consensual, e.g. ('p', ('a', 'X', 0), ('up', ('a', 'Y', 0))); ('p', ('up', ('a', 'Y', 0)), ('a', 'X', 0))
+    both other, e.g. ('p', ('a', 'X', 0), ('up', ('a', 'Y', 0))); ('p', ('up', ('a', 'Y', 0)), ('a', 'X', 0))
+structural rules on, one extra copy, mirror, copies anywhere: c1 4652, c2 1558, n1 1558, n2 4652; both consensual 1558, both other 1558, in common 1512
+    both consensual, e.g. ('p', ('a', 'X', 0), ('up', ('a', 'Y', 0))); ('p', ('up', ('a', 'Y', 0)), ('a', 'X', 0))
+    both other, e.g. ('p', ('a', 'X', 0), ('up', ('a', 'Y', 0))); ('p', ('up', ('a', 'Y', 0)), ('a', 'X', 0))
+copies anywhere vs adjacent, twist: adjacent within anywhere True; accepted only anywhere 664
+copies anywhere vs adjacent, mirror: adjacent within anywhere True; accepted only anywhere 664
+F8 exchange, copies adjacent: consensual under mirror, swapped, = other under twist False; other under mirror, swapped, = consensual under twist False
+F8 exchange, copies anywhere: consensual under mirror, swapped, = other under twist False; other under mirror, swapped, = consensual under twist False
+2 extra copies: of 4480 views that failed with 1, 3584 now hold; stopped after 30 s: 0
+  FAIL P6 
+    twist, copies adjacent: c1 4808, c2 1572, n1 1572, n2 4808; both consensual 1572, both other 1572, in common 1540
+    twist, copies anywhere: c1 5000, c2 1604, n1 1604, n2 5000; both consensual 1604, both other 1604, in common 1604
+    mirror, copies adjacent: c1 4808, c2 1572, n1 1572, n2 4808; both consensual 1572, both other 1572, in common 1540
+    mirror, copies anywhere: c1 5000, c2 1604, n1 1604, n2 5000; both consensual 1604, both other 1604, in common 1604
+    F8 exchange, copies adjacent: False, False
+    F8 exchange, copies anywhere: False, False
+3 extra copies: of 896 views that failed with 2, 0 now hold; stopped after 30 s: 0
+    twist, copies adjacent: c1 4808, c2 1572, n1 1572, n2 4808; both consensual 1572, both other 1572, in common 1540
+    twist, copies anywhere: c1 5000, c2 1604, n1 1604, n2 5000; both consensual 1604, both other 1604, in common 1604
+    mirror, copies adjacent: c1 4808, c2 1572, n1 1572, n2 4808; both consensual 1572, both other 1572, in common 1540
+    mirror, copies anywhere: c1 5000, c2 1604, n1 1604, n2 5000; both consensual 1604, both other 1604, in common 1604
+    F8 exchange, copies adjacent: False, False
+    F8 exchange, copies anywhere: False, False
+
+H1: held
+H2: held
+H3: held
+V1: held
+V2: held
+V3: held
+P1: held
+P2: held
+P3: held
+P4: held
+P5: held
+P6: FAILED
