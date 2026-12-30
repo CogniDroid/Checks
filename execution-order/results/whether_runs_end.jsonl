@@ -1,0 +1,643 @@
+{"case": 3, "before": "settled", "competition": "other ray with two partners", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 2, "exact": "beyond cap", "secs": 0.06}
+{"case": 7, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 9, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.03}
+{"case": 10, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.03}
+{"case": 11, "before": "too slow", "competition": "across", "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 13, "before": "not settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 2, "exact": "beyond cap", "secs": 0.02}
+{"case": 14, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 15, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 18, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 19, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 20, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": false, "free_turn": 2, "exact": "too slow", "secs": 5.0}
+{"case": 27, "before": "too slow", "competition": "with own copies only", "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 28, "before": "settled", "competition": "other ray with two partners", "before_plain_keys_same": false, "before_verdict_same": false, "free_turn": null, "exact": "finite", "largest": 7, "n_results": 1, "orders": {"sets_same": true, "verdict_same": true, "fails": false}, "secs": 0.01}
+{"case": 32, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 36, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": false, "free_turn": 1, "exact": "beyond cap", "secs": 1.76}
+{"case": 40, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 41, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 44, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 45, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 46, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 49, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": null, "exact": "finite", "largest": 5, "n_results": 4, "orders": {"sets_same": false, "verdict_same": true, "fails": false}, "secs": 0.01}
+{"case": 54, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 55, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": false, "free_turn": 2, "exact": "beyond cap", "secs": 0.03}
+{"case": 57, "before": "not settled", "competition": "other ray with two partners", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 2, "exact": "too slow", "secs": 5.0}
+{"case": 58, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 64, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 67, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 75, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 76, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 77, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 82, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 83, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": null, "exact": "finite", "largest": 5, "n_results": 1, "orders": {"sets_same": false, "verdict_same": true, "fails": false}, "secs": 0.01}
+{"case": 85, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 86, "before": "too slow", "competition": "across", "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 87, "before": "settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 89, "before": "settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.0}
+{"case": 93, "before": "not settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 95, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 96, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 97, "before": "not settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 98, "before": "not settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 100, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 107, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": false, "free_turn": 1, "exact": "beyond cap", "secs": 1.68}
+{"case": 115, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 117, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 121, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.15}
+{"case": 125, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": false, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 126, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": false, "free_turn": null, "exact": "finite", "largest": 5, "n_results": 1, "orders": {"sets_same": false, "verdict_same": false, "fails": false}, "secs": 0.01}
+{"case": 128, "before": "settled", "competition": "other ray with two partners", "before_plain_keys_same": false, "before_verdict_same": false, "free_turn": null, "exact": "finite", "largest": 7, "n_results": 1, "orders": {"sets_same": true, "verdict_same": true, "fails": false}, "secs": 0.02}
+{"case": 129, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 131, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": null, "exact": "finite", "largest": 3, "n_results": 0, "orders": {"sets_same": false, "verdict_same": true, "fails": true}, "secs": 0.0}
+{"case": 132, "before": "settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 134, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 135, "before": "too slow", "competition": "with own copies only", "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 138, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 139, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 141, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 142, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 143, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.05}
+{"case": 144, "before": "settled", "competition": "other ray with two partners", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": null, "exact": "finite", "largest": 4, "n_results": 0, "orders": {"sets_same": false, "verdict_same": true, "fails": true}, "secs": 0.0}
+{"case": 145, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 146, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 147, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 154, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 156, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 157, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 163, "before": "settled", "competition": "other ray with two partners", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 167, "before": "settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 2, "exact": "beyond cap", "secs": 0.02}
+{"case": 173, "before": "not settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 176, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.09}
+{"case": 179, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 3.24}
+{"case": 180, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 181, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": false, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 183, "before": "settled", "competition": "other ray with two partners", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 184, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 186, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": false, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 190, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.05}
+{"case": 191, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 2, "exact": "too slow", "secs": 5.0}
+{"case": 192, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 193, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 194, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 195, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 199, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": false, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 200, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 202, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.02}
+{"case": 204, "before": "too slow", "competition": "with own copies only", "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 206, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 2, "exact": "beyond cap", "secs": 0.03}
+{"case": 208, "before": "too slow", "competition": "across", "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 211, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 212, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 213, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 2, "exact": "beyond cap", "secs": 0.02}
+{"case": 214, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.05}
+{"case": 216, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 218, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 219, "before": "not settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 220, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.05}
+{"case": 222, "before": "settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 223, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 226, "before": "settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.0}
+{"case": 227, "before": "settled", "competition": "other ray with two partners", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 2, "exact": "beyond cap", "secs": 0.05}
+{"case": 228, "before": "settled", "competition": "other ray with two partners", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 229, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 232, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 233, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 236, "before": "settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.0}
+{"case": 238, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": false, "free_turn": 2, "exact": "beyond cap", "secs": 0.06}
+{"case": 241, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 243, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 3.11}
+{"case": 244, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 247, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 3.25}
+{"case": 250, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 251, "before": "not settled", "competition": "other ray with two partners", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 255, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": false, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 256, "before": "too slow", "competition": "across", "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 257, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 260, "before": "not settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 262, "before": "not settled", "competition": "other ray with two partners", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 2, "exact": "too slow", "secs": 5.01}
+{"case": 266, "before": "settled", "competition": "other ray with two partners", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 2, "exact": "beyond cap", "secs": 0.31}
+{"case": 269, "before": "too slow", "competition": "across", "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 272, "before": "too slow", "competition": "with own copies only", "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 277, "before": "not settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 278, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 2, "exact": "too slow", "secs": 5.0}
+{"case": 281, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": false, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 282, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 285, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 286, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": false, "free_turn": 3, "exact": "beyond cap", "secs": 1.69}
+{"case": 288, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.02}
+{"case": 290, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 293, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 294, "before": "not settled", "competition": "other ray with two partners", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": null, "exact": "finite", "largest": 5, "n_results": 1, "orders": {"sets_same": true, "verdict_same": true, "fails": false}, "secs": 0.0}
+{"case": 297, "before": "too slow", "competition": "with own copies only", "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 299, "before": "not settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 300, "before": "settled", "competition": "other ray with two partners", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 301, "before": "settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 302, "before": "too slow", "competition": "with own copies only", "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 303, "before": "too slow", "competition": "across", "free_turn": 1, "exact": "too slow", "secs": 5.02}
+{"case": 308, "before": "too slow", "competition": "across", "free_turn": 1, "exact": "too slow", "secs": 5.02}
+{"case": 309, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": false, "free_turn": 2, "exact": "beyond cap", "secs": 0.05}
+{"case": 310, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": false, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 312, "before": "settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 313, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 314, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.05}
+{"case": 316, "before": "settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.0}
+{"case": 317, "before": "settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 323, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 326, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 327, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 329, "before": "too slow", "competition": "across", "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 331, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 332, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": false, "free_turn": 2, "exact": "too slow", "secs": 5.01}
+{"case": 333, "before": "too slow", "competition": "across", "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 335, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 338, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 339, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 1.89}
+{"case": 342, "before": "not settled", "competition": "across", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 347, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 350, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 1.84}
+{"case": 351, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": false, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 358, "before": "settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 363, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 365, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 3, "exact": "beyond cap", "secs": 1.52}
+{"case": 366, "before": "too slow", "competition": "across", "free_turn": 1, "exact": "too slow", "secs": 5.02}
+{"case": 367, "before": "not settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 372, "before": "too slow", "competition": "across", "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 374, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 375, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": false, "free_turn": 1, "exact": "beyond cap", "secs": 0.02}
+{"case": 376, "before": "too slow", "competition": "across", "free_turn": 1, "exact": "too slow", "secs": 5.02}
+{"case": 379, "before": "settled", "competition": "other ray with two partners", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 380, "before": "too slow", "competition": "across", "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 382, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 384, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 386, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 389, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.02}
+{"case": 391, "before": "settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 392, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 393, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 401, "before": "not settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 403, "before": "too slow", "competition": "across", "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 405, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 408, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": false, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 409, "before": "not settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 414, "before": "too slow", "competition": "with own copies only", "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 418, "before": "not settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 2, "exact": "beyond cap", "secs": 0.02}
+{"case": 422, "before": "too slow", "competition": "other ray with two partners", "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 424, "before": "settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 425, "before": "not settled", "competition": "across", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 431, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 1.94}
+{"case": 432, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 438, "before": "settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 441, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 443, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": false, "free_turn": 2, "exact": "beyond cap", "secs": 0.02}
+{"case": 445, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 452, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 2.69}
+{"case": 453, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 459, "before": "not settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 460, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 461, "before": "not settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 462, "before": "not settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 463, "before": "settled", "competition": "across", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 464, "before": "settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.0}
+{"case": 465, "before": "settled", "competition": "other ray with two partners", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 466, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 468, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 469, "before": "not settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 472, "before": "settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.02}
+{"case": 474, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": false, "free_turn": 2, "exact": "too slow", "secs": 5.01}
+{"case": 476, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 2, "exact": "too slow", "secs": 5.0}
+{"case": 480, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.02}
+{"case": 483, "before": "settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 484, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 485, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 486, "before": "settled", "competition": "other ray with two partners", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 488, "before": "too slow", "competition": "with own copies only", "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 489, "before": "too slow", "competition": "across", "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 491, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.02}
+{"case": 495, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 496, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 497, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 2, "exact": "beyond cap", "secs": 0.08}
+{"case": 500, "before": "not settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 501, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": false, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 502, "before": "not settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 503, "before": "settled", "competition": "other ray with two partners", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 510, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 513, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 515, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": false, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 518, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 519, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 520, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": false, "free_turn": 2, "exact": "beyond cap", "secs": 0.05}
+{"case": 522, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 523, "before": "not settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 525, "before": "not settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 526, "before": "settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 528, "before": "too slow", "competition": "with own copies only", "free_turn": 1, "exact": "too slow", "secs": 5.03}
+{"case": 530, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 531, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.04}
+{"case": 536, "before": "too slow", "competition": "with own copies only", "free_turn": 1, "exact": "too slow", "secs": 5.02}
+{"case": 542, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 543, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.02}
+{"case": 544, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 546, "before": "not settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 550, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 562, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 563, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 566, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.02}
+{"case": 568, "before": "not settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 569, "before": "not settled", "competition": "other ray with two partners", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": null, "exact": "finite", "largest": 5, "n_results": 1, "orders": {"sets_same": true, "verdict_same": true, "fails": false}, "secs": 0.01}
+{"case": 570, "before": "not settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 571, "before": "too slow", "competition": "across", "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 572, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 576, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": false, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 578, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 2.53}
+{"case": 579, "before": "not settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 580, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 581, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 585, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 586, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": false, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 587, "before": "too slow", "competition": "across", "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 588, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": false, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 589, "before": "too slow", "competition": "with own copies only", "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 592, "before": "not settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 595, "before": "not settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 597, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.04}
+{"case": 598, "before": "settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 600, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 602, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": false, "free_turn": 2, "exact": "beyond cap", "secs": 0.06}
+{"case": 603, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 606, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 609, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 612, "before": "too slow", "competition": "with own copies only", "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 613, "before": "too slow", "competition": "with own copies only", "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 614, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.05}
+{"case": 616, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 617, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.04}
+{"case": 619, "before": "settled", "competition": "other ray with two partners", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 620, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 621, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 623, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 2, "exact": "too slow", "secs": 5.01}
+{"case": 624, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 626, "before": "not settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 627, "before": "too slow", "competition": "with own copies only", "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 628, "before": "not settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 629, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 632, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 634, "before": "settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.0}
+{"case": 636, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.02}
+{"case": 643, "before": "settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 1.75}
+{"case": 644, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 649, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": false, "free_turn": 2, "exact": "too slow", "secs": 5.0}
+{"case": 650, "before": "too slow", "competition": "with own copies only", "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 654, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 657, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 658, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 659, "before": "not settled", "competition": "none", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 1.77}
+{"case": 662, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 670, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 673, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 675, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": false, "free_turn": 2, "exact": "beyond cap", "secs": 0.05}
+{"case": 676, "before": "not settled", "competition": "other ray with two partners", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 681, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 682, "before": "not settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 684, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 685, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 2.71}
+{"case": 686, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 688, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": false, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 693, "before": "too slow", "competition": "across", "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 694, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 696, "before": "settled", "competition": "other ray with two partners", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 702, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 704, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 705, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 706, "before": "too slow", "competition": "across", "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 709, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 711, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": false, "free_turn": 2, "exact": "too slow", "secs": 5.01}
+{"case": 719, "before": "settled", "competition": "other ray with two partners", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 2, "exact": "too slow", "secs": 5.01}
+{"case": 723, "before": "too slow", "competition": "with own copies only", "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 725, "before": "too slow", "competition": "with own copies only", "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 727, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 728, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 2.6}
+{"case": 729, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 732, "before": "too slow", "competition": "across", "free_turn": 1, "exact": "too slow", "secs": 5.02}
+{"case": 734, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 735, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 737, "before": "too slow", "competition": "with own copies only", "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 738, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 740, "before": "not settled", "competition": "across", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 741, "before": "not settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 742, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 749, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 750, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 751, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 753, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.05}
+{"case": 754, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 756, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 760, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 762, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": false, "free_turn": null, "exact": "finite", "largest": 6, "n_results": 1, "orders": {"sets_same": false, "verdict_same": false, "fails": false}, "secs": 0.01}
+{"case": 765, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 770, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 773, "before": "settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 774, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 776, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 777, "before": "not settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 785, "before": "too slow", "competition": "across", "free_turn": 1, "exact": "too slow", "secs": 5.02}
+{"case": 787, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 788, "before": "settled", "competition": "other ray with two partners", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 789, "before": "too slow", "competition": "across", "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 790, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 792, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 793, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": false, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 798, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 799, "before": "not settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 800, "before": "too slow", "competition": "with own copies only", "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 803, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 805, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 806, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 808, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.02}
+{"case": 816, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 819, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 821, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": false, "free_turn": 2, "exact": "too slow", "secs": 5.0}
+{"case": 824, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 830, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 2, "exact": "beyond cap", "secs": 0.96}
+{"case": 831, "before": "not settled", "competition": "other ray with two partners", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 2, "exact": "beyond cap", "secs": 0.05}
+{"case": 833, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": null, "exact": "finite", "largest": 5, "n_results": 0, "orders": {"sets_same": false, "verdict_same": true, "fails": true}, "secs": 0.01}
+{"case": 837, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": null, "exact": "finite", "largest": 3, "n_results": 0, "orders": {"sets_same": false, "verdict_same": true, "fails": true}, "secs": 0.0}
+{"case": 840, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 841, "before": "not settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 845, "before": "not settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 846, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 848, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 2.61}
+{"case": 852, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 855, "before": "not settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 856, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 861, "before": "settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 862, "before": "too slow", "competition": "across", "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 863, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 865, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 869, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 872, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 875, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.05}
+{"case": 877, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 880, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 881, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 882, "before": "settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 1.63}
+{"case": 883, "before": "too slow", "competition": "across", "free_turn": 1, "exact": "too slow", "secs": 5.02}
+{"case": 885, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 887, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 889, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 890, "before": "too slow", "competition": "across", "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 891, "before": "not settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 895, "before": "too slow", "competition": "across", "free_turn": 1, "exact": "too slow", "secs": 5.02}
+{"case": 897, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.02}
+{"case": 903, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 904, "before": "not settled", "competition": "other ray with two partners", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 2, "exact": "too slow", "secs": 5.0}
+{"case": 906, "before": "too slow", "competition": "across", "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 912, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": false, "free_turn": 2, "exact": "beyond cap", "secs": 0.02}
+{"case": 913, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": false, "free_turn": 1, "exact": "too slow", "secs": 5.02}
+{"case": 917, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 920, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 922, "before": "settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 2, "exact": "beyond cap", "secs": 0.01}
+{"case": 927, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 933, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 934, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 935, "before": "too slow", "competition": "with own copies only", "free_turn": 1, "exact": "too slow", "secs": 5.03}
+{"case": 941, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": false, "free_turn": 2, "exact": "beyond cap", "secs": 0.02}
+{"case": 943, "before": "too slow", "competition": "across", "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 944, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.05}
+{"case": 946, "before": "not settled", "competition": "other ray with two partners", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": null, "exact": "finite", "largest": 5, "n_results": 1, "orders": {"sets_same": true, "verdict_same": true, "fails": false}, "secs": 0.01}
+{"case": 949, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.05}
+{"case": 953, "before": "not settled", "competition": "other ray with two partners", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": null, "exact": "finite", "largest": 5, "n_results": 1, "orders": {"sets_same": true, "verdict_same": true, "fails": false}, "secs": 0.0}
+{"case": 954, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 955, "before": "settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 958, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 2, "exact": "too slow", "secs": 5.0}
+{"case": 960, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 962, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": false, "free_turn": 2, "exact": "too slow", "secs": 5.01}
+{"case": 964, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 966, "before": "settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 971, "before": "settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 973, "before": "too slow", "competition": "across", "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 974, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.04}
+{"case": 977, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": null, "exact": "finite", "largest": 5, "n_results": 2, "orders": {"sets_same": false, "verdict_same": true, "fails": false}, "secs": 0.01}
+{"case": 978, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": false, "free_turn": 2, "exact": "beyond cap", "secs": 0.05}
+{"case": 979, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 981, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": false, "free_turn": 1, "exact": "beyond cap", "secs": 2.57}
+{"case": 984, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 2.53}
+{"case": 989, "before": "not settled", "competition": "other ray with two partners", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": null, "exact": "finite", "largest": 5, "n_results": 1, "orders": {"sets_same": true, "verdict_same": true, "fails": false}, "secs": 0.0}
+{"case": 990, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 993, "before": "not settled", "competition": "other ray with two partners", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 2, "exact": "too slow", "secs": 5.01}
+{"case": 997, "before": "settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 999, "before": "not settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 1001, "before": "settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.0}
+{"case": 1003, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 1007, "before": "settled", "competition": "other ray with two partners", "before_plain_keys_same": false, "before_verdict_same": false, "free_turn": null, "exact": "finite", "largest": 7, "n_results": 1, "orders": {"sets_same": true, "verdict_same": true, "fails": false}, "secs": 0.01}
+{"case": 1013, "before": "settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.0}
+{"case": 1017, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 1019, "before": "settled", "competition": "other ray with two partners", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 1025, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 1029, "before": "not settled", "competition": "other ray with two partners", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": null, "exact": "finite", "largest": 5, "n_results": 1, "orders": {"sets_same": true, "verdict_same": true, "fails": false}, "secs": 0.0}
+{"case": 1031, "before": "too slow", "competition": "across", "free_turn": 1, "exact": "too slow", "secs": 5.02}
+{"case": 1032, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.02}
+{"case": 1034, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 1035, "before": "too slow", "competition": "with own copies only", "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 1036, "before": "too slow", "competition": "with own copies only", "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 1037, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 1038, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 1040, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 1041, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": false, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 1042, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 1043, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 2, "exact": "beyond cap", "secs": 0.06}
+{"case": 1044, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 1052, "before": "settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.0}
+{"case": 1060, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 2, "exact": "too slow", "secs": 5.01}
+{"case": 1062, "before": "too slow", "competition": "across", "free_turn": 1, "exact": "too slow", "secs": 5.02}
+{"case": 1063, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": false, "free_turn": 2, "exact": "too slow", "secs": 5.01}
+{"case": 1065, "before": "too slow", "competition": "across", "free_turn": 1, "exact": "too slow", "secs": 5.02}
+{"case": 1066, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 2, "exact": "too slow", "secs": 5.01}
+{"case": 1068, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 1070, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 1071, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 1073, "before": "too slow", "competition": "across", "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 1074, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 1078, "before": "too slow", "competition": "across", "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 1080, "before": "not settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 2, "exact": "beyond cap", "secs": 0.02}
+{"case": 1081, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 1082, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.02}
+{"case": 1083, "before": "not settled", "competition": "other ray with two partners", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 2, "exact": "beyond cap", "secs": 0.06}
+{"case": 1084, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": false, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 1087, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 1094, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 1095, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": false, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 1096, "before": "too slow", "competition": "across", "free_turn": 1, "exact": "too slow", "secs": 5.02}
+{"case": 1098, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 2.72}
+{"case": 1099, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 1100, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 2, "exact": "too slow", "secs": 5.0}
+{"case": 1102, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 1105, "before": "not settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 1106, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 1107, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 1119, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 1120, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 1123, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 1125, "before": "settled", "competition": "other ray with two partners", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 1127, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 1128, "before": "not settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 1132, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 1133, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 1134, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 1139, "before": "settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 1.64}
+{"case": 1140, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 2, "exact": "beyond cap", "secs": 0.02}
+{"case": 1141, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 2.54}
+{"case": 1144, "before": "not settled", "competition": "other ray with two partners", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": null, "exact": "finite", "largest": 5, "n_results": 1, "orders": {"sets_same": true, "verdict_same": true, "fails": false}, "secs": 0.01}
+{"case": 1145, "before": "settled", "competition": "other ray with two partners", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": null, "exact": "finite", "largest": 7, "n_results": 1, "orders": {"sets_same": true, "verdict_same": true, "fails": false}, "secs": 0.05}
+{"case": 1147, "before": "settled", "competition": "other ray with two partners", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 2, "exact": "too slow", "secs": 5.01}
+{"case": 1149, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 1151, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 1157, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 1158, "before": "not settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 1159, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": false, "free_turn": null, "exact": "finite", "largest": 6, "n_results": 1, "orders": {"sets_same": false, "verdict_same": false, "fails": false}, "secs": 1.39}
+{"case": 1164, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 1167, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 1169, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 1172, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": false, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 1173, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.02}
+{"case": 1174, "before": "settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 1175, "before": "not settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 1177, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 2, "exact": "beyond cap", "secs": 0.03}
+{"case": 1180, "before": "settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.0}
+{"case": 1181, "before": "too slow", "competition": "with own copies only", "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 1182, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 1183, "before": "settled", "competition": "other ray with two partners", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 4, "exact": "beyond cap", "secs": 0.49}
+{"case": 1184, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 1185, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 1186, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.04}
+{"case": 1190, "before": "too slow", "competition": "across", "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 1192, "before": "too slow", "competition": "with own copies only", "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 1194, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 1196, "before": "settled", "competition": "other ray with two partners", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 1198, "before": "too slow", "competition": "across", "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 1200, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 2.67}
+{"case": 1202, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 2.68}
+{"case": 1203, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.07}
+{"case": 1205, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 1206, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 1210, "before": "not settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 1211, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 1214, "before": "too slow", "competition": "across", "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 1216, "before": "settled", "competition": "other ray with two partners", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 1218, "before": "too slow", "competition": "across", "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 1220, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 1225, "before": "not settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 1226, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 1227, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 1229, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 1231, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 1232, "before": "settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.0}
+{"case": 1234, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 1235, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.02}
+{"case": 1236, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.11}
+{"case": 1238, "before": "not settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 1244, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 1245, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 1246, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 1247, "before": "settled", "competition": "other ray with two partners", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 1248, "before": "not settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 1252, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 1255, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 1256, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 1257, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 1268, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 2, "exact": "beyond cap", "secs": 0.02}
+{"case": 1269, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 1270, "before": "not settled", "competition": "across", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 1271, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 1278, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.16}
+{"case": 1281, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 1282, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.02}
+{"case": 1287, "before": "not settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 1289, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 1290, "before": "settled", "competition": "other ray with two partners", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": null, "exact": "finite", "largest": 4, "n_results": 0, "orders": {"sets_same": false, "verdict_same": true, "fails": true}, "secs": 0.0}
+{"case": 1291, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": false, "free_turn": 2, "exact": "beyond cap", "secs": 0.02}
+{"case": 1292, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 1294, "before": "settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 1297, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": false, "free_turn": 2, "exact": "too slow", "secs": 5.01}
+{"case": 1299, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 1300, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 1301, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 1306, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": false, "free_turn": null, "exact": "finite", "largest": 5, "n_results": 1, "orders": {"sets_same": false, "verdict_same": false, "fails": false}, "secs": 0.01}
+{"case": 1308, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 1309, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 2.54}
+{"case": 1310, "before": "not settled", "competition": "across", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 1311, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 1315, "before": "not settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 1316, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.05}
+{"case": 1321, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.15}
+{"case": 1322, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 1324, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 1325, "before": "settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 1.64}
+{"case": 1327, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 1331, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": false, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 1340, "before": "too slow", "competition": "across", "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 1341, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.05}
+{"case": 1342, "before": "too slow", "competition": "with own copies only", "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 1346, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 1347, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 1352, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.05}
+{"case": 1358, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 1363, "before": "settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 1364, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 1368, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 1369, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 1370, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 1371, "before": "settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 1375, "before": "too slow", "competition": "across", "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 1378, "before": "not settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 1379, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 3, "exact": "beyond cap", "secs": 0.69}
+{"case": 1381, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 2.25}
+{"case": 1383, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 1387, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 1390, "before": "settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 2.12}
+{"case": 1394, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 1395, "before": "settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 1396, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 1398, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 1399, "before": "settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 1401, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 1405, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 1409, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 1410, "before": "not settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 1411, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 1412, "before": "too slow", "competition": "with own copies only", "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 1413, "before": "not settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 1415, "before": "settled", "competition": "other ray with two partners", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 1417, "before": "not settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 1418, "before": "settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 1419, "before": "not settled", "competition": "other ray with two partners", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": null, "exact": "finite", "largest": 5, "n_results": 1, "orders": {"sets_same": true, "verdict_same": true, "fails": false}, "secs": 0.0}
+{"case": 1421, "before": "settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": null, "exact": "finite", "largest": 3, "n_results": 1, "orders": {"sets_same": true, "verdict_same": true, "fails": true}, "secs": 0.0}
+{"case": 1423, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.05}
+{"case": 1433, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.02}
+{"case": 1437, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": false, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 1438, "before": "settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.0}
+{"case": 1441, "before": "settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.0}
+{"case": 1443, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 1446, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 2, "exact": "too slow", "secs": 5.0}
+{"case": 1447, "before": "settled", "competition": "other ray with two partners", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 1448, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 1449, "before": "not settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 1452, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.02}
+{"case": 1457, "before": "too slow", "competition": "with own copies only", "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 1459, "before": "not settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 1460, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.02}
+{"case": 1462, "before": "not settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 1464, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 1465, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 1467, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 1472, "before": "settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 1474, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 1479, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 1483, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": false, "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 1484, "before": "not settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 1485, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}
+{"case": 1487, "before": "settled", "competition": "with own copies only", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 0.01}
+{"case": 1491, "before": "too slow", "competition": "with own copies only", "free_turn": 1, "exact": "too slow", "secs": 5.01}
+{"case": 1492, "before": "not settled", "competition": "none", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": 2, "exact": "beyond cap", "secs": 0.02}
+{"case": 1493, "before": "not settled", "competition": "across", "before_plain_keys_same": true, "before_verdict_same": true, "free_turn": null, "exact": "finite", "largest": 7, "n_results": 2, "orders": {"sets_same": true, "verdict_same": true, "fails": false}, "secs": 0.02}
+{"case": 1494, "before": "settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "beyond cap", "secs": 2.25}
+{"case": 1496, "before": "not settled", "competition": "across", "before_plain_keys_same": false, "before_verdict_same": true, "free_turn": 1, "exact": "too slow", "secs": 5.0}

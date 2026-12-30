@@ -1,0 +1,10 @@
+runs: 155 (failing 97, symmetric 8, holding 50); too slow now: 0
+S1: failing runs 97: kept results = joint as sets in 97; with multiplicities in 56 of 56 without a piece symmetry; up to piece symmetries in 41 of 41 with one
+S2: agree 28, of which with a stranded ray 0; differ 69, of which with none 0
+S3: control runs 58 (symmetric 8, holding 50): with a stranded ray 0
+S4: late clash, q first: {'a': False, 'b': False, 'same_counts': False, 'stranded': 2, 'keep_sets': True, 'keep_counts': True, 'symmetric': False}
+
+S1: held
+S2: held
+S3: held
+S4: held

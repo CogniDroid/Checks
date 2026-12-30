@@ -1,0 +1,22 @@
+L1: Girard, trees, L. all at once: correct {1: 1, 2: 1, 3: 1, 4: 1, 5: 1, 6: 1, 7: 1}, complete 0
+    g first: first stage {1: 1}, complete 0; second stage {}, complete 0
+    b first: first stage {1: 1, 2: 1, 3: 1, 4: 1, 5: 1, 6: 1, 7: 1}, complete 0; second stage {}, complete 0
+L2: Girard, loops and copies, L. all at once: correct {1: 2, 2: 2, 3: 2, 4: 2, 5: 2, 6: 2}, complete 0
+    g first: first stage {1: 1}, complete 0; second stage {}, complete 0
+L3: Eng, L, all at once (engine): 6 results, multiplicities [1, 1, 1, 1, 1, 1], cut True
+    g first: (a) True, (b) True; joint 6 results [(1, True), (2, True), (3, True), (4, True), (5, True), (6, True)], multiplicities [1, 1, 1, 1, 1, 1]; staged equal True
+    b first: (a) True, (b) True; joint 6 results [(1, True), (2, True), (3, True), (4, True), (5, True), (6, True)], multiplicities [1, 1, 1, 1, 1, 1]; staged equal True
+L4: Girard, trees, L and Z. all at once: correct {1: 2, 2: 1, 3: 1, 4: 1, 5: 1, 6: 1, 7: 1}, results {('(out a)',): 1}
+    g first: first stage {1: 2}, results {('(out a)',): 1}; second stage {1: 1}, results {('(out a)',): 1}
+L5: Girard, trees, control. all at once: correct {1: 3, 2: 2, 3: 1}, results {('(out 0)',): 1}
+    g first: first stage {1: 3, 2: 1}, complete [(1, ('(out V0)', '-(b V0)')), (2, ('+(b 0)',))]; second stage {1: 1, 2: 1, 3: 1}, results {('(out 0)',): 1}
+    b first: first stage {1: 3, 2: 1}, complete [(1, ('+(g 0)',)), (2, ('(out V0)', '-(g V0)'))]; second stage {1: 1, 2: 1, 3: 1}, results {('(out 0)',): 1}
+L5: Girard, loops and copies, control. all at once: correct {1: 3, 2: 2, 3: 1}, results {('(out 0)',): 1}
+    g first: first stage {1: 3, 2: 1}, complete [(1, ('(out V0)', '-(b V0)')), (2, ('+(b 0)',))]; second stage {1: 1, 2: 1, 3: 1}, results {('(out 0)',): 1}
+    b first: first stage {1: 3, 2: 1}, complete [(1, ('+(g 0)',)), (2, ('(out V0)', '-(g V0)'))]; second stage {1: 1, 2: 1, 3: 1}, results {('(out 0)',): 1}
+
+L1: held
+L2: held
+L3: held
+L4: held
+L5: held

@@ -1,0 +1,23 @@
+W1: lone star: free turn [(0, None, 0), (0, 1, None)]
+W1: C1: free turn [(1, None, 1), (1, 0, None)]
+W1: two inert pieces: free turn [(0, None, 1), (1, 0, 1), (0, 0, None)]
+W1: failing loop: free turn None; exact ({1: 2, 2: 2, 3: 1}, {}, True)
+W1: C3: free turn None; exact ({1: 2, 2: 1}, {('(out 0)',): 1}, False)
+settled (276): {('free turn', 'beyond cap'): 198, ('free turn', 'too slow'): 66, ('no free turn', 'finite'): 12}
+   free turns by length: {1: 246, 2: 17, 4: 1}
+not settled (297): {('free turn', 'beyond cap'): 35, ('free turn', 'too slow'): 248, ('no free turn', 'finite'): 14}
+   free turns by length: {1: 243, 2: 37, 3: 3}
+too slow (70): {('free turn', 'too slow'): 70}
+   free turns by length: {1: 70}
+W2: finite and with a free turn: []
+W4: settled and finite, exact verdicts differing from six stars: [28, 128, 1007, 1145]
+  FAIL W4: mismatch
+W5: finite cases run exactly in three orders: 26; breaking the rule: []
+    result sets differ in 12, closed results in 4
+finite among the not settled or too slow, now compared exactly: 14 (largest correct diagram Counter({5: 11, 6: 2, 7: 1}))
+
+W1: held
+W2: held
+W3: held
+W4: FAILED
+W5: held

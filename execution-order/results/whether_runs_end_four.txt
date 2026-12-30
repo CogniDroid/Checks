@@ -1,0 +1,8 @@
+case 28, engine at 7 stars: same result sets as the exact run, per order [True, True, True]; cut [False, False, False]
+case 28, engine at 8 stars: same result sets as the exact run, per order [True, True, True]; cut [False, False, False]
+case 128, engine at 7 stars: same result sets as the exact run, per order [True, True, True]; cut [False, False, False]
+case 128, engine at 8 stars: same result sets as the exact run, per order [True, True, True]; cut [False, False, False]
+case 1007, engine at 7 stars: same result sets as the exact run, per order [True, True, True]; cut [False, False, False]
+case 1007, engine at 8 stars: same result sets as the exact run, per order [True, True, True]; cut [False, False, False]
+case 1145, engine at 7 stars: same result sets as the exact run, per order [True, True, True]; cut [False, False, False]
+case 1145, engine at 8 stars: same result sets as the exact run, per order [True, True, True]; cut [False, False, False]
