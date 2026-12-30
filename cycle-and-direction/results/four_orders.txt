@@ -19,6 +19,12 @@ cut without Mix, twist rule: 1090 cuts of two nets tested, 0 results not nets
 cut without Mix, mirror rule: 1072 cuts of two nets tested, 0 results not nets
 cut with Mix, twist rule: 1393 cuts of two nets tested, 0 results not nets
 cut with Mix, mirror rule: 1402 cuts of two nets tested, 0 results not nets
+direction as a choice: consensual under mirror = other under twist: False; other under mirror = consensual under twist: False
+    both directions (with): consensual 0, other 0; either direction (plus): consensual 262, other 262, equal False
+  FAIL F7: direction
+    exchange: consensual under mirror and other under twist share 87 of 131; on results without a directed connective: consensual under mirror = other under twist True, other under mirror = consensual under twist True (63 each)
+    either direction (plus), plain results only: consensual 126, other 126, equal True
+exchange with dt and dp swapped inside C: formulas closed under the swap True; consensual under mirror, swapped, = other under twist True; other under mirror, swapped, = consensual under twist True; under plus, consensual swapped = other True
 
 F1: held
 F2: held
@@ -26,3 +32,5 @@ F3: held
 F4: held
 F5: held
 F6: held
+F7: FAILED
+F8: held

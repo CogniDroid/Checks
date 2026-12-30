@@ -39,6 +39,24 @@
 # Outcome (third run): F1 to F6 held. Mirror rule with Mix: the same counts (250, 131), the roles mirrored: the
 # consensual pair now gives Y par X, the other X par Y. Cuts: 1,090 and 1,072 without Mix, 1,393 and 1,402 with
 # Mix (twist, mirror), every result a net.
+# Added after the third run, before the fourth (my reading of 30 Dec: that a cycle has a direction is an
+# assumption; choice is built into LL as its additives; the direction of the cycle is the choice made):
+#  F7. With Mix, the mirror rule's sets are the twist rule's exchanged: the C satisfying both consensual views under
+#      the mirror rule are exactly those satisfying both other views under the twist rule, and conversely. So with
+#      no direction chosen the four orders are not told apart: asking both directions at once (with) leaves no C
+#      for either pair, allowing either direction (plus) gives the same C to both pairs; one chosen direction
+#      tells them apart.
+# Outcome (fourth run, predictions untouched): F1 to F6 held; F7 failed in part, the prediction was wrong, not
+# the script. With (both directions) leaves no C for either pair, as predicted. But the exchange is exact only on the
+# results without a directed connective (63 of each 131): of the mirror rule's consensual results 87 are the twist
+# rule's other ones; the 44 that are not all contain a directed connective. So plus gives both pairs the same
+# plain results, while results that carry a direction keep a trace of the one chosen.
+# Added after the fifth run, before the sixth (seen first in a separate check run on the same sets):
+#  F8. The exchange is exact once the directed tensor and directed par are exchanged inside C too: swapping dt and
+#      dp throughout C maps the mirror rule's consensual set onto the twist rule's other set, and its other set
+#      onto the twist rule's consensual set; the 7,688 formulas are closed under the swap; under plus, the
+#      consensual set swapped is the other set.
+# Outcome (sixth run): F1 to F6 and F8 held; F7 as in the fourth run.
 # Writes results/four_orders.txt. Seconds.
 import os, itertools, importlib.util
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -191,6 +209,39 @@ for mixname, NET in (('without Mix', acn.is_net), ('with Mix', mixns['is_net']))
         line('cut %s, %s rule: %d cuts of two nets tested, %d results not nets%s'
              % (mixname, rule, tested, bad, '' if first is None else '; first: %s' % (first,)))
         if bad or tested < 100: fail(6, '%s %s' % (mixname, rule))
+ok[7] = True
+def pairs_under(rule):
+    r = {k: set() for k in ('c1', 'c2', 'n1', 'n2')}
+    for k, C in enumerate(Cs):
+        for key, F in (('c1', X1), ('c2', X2), ('n1', N1), ('n2', N2)):
+            if mixns['is_net']([acn.neg(F), C], rule=rule): r[key].add(k)
+    return r['c1'] & r['c2'], r['n1'] & r['n2']
+consT, nonT = pairs_under('twist'); consM, nonM = pairs_under('mirror')
+line('direction as a choice: consensual under mirror = other under twist: %s; other under mirror = consensual under '
+     'twist: %s' % (consM == nonT, nonM == consT))
+line('    both directions (with): consensual %d, other %d; either direction (plus): consensual %d, other %d, equal %s'
+     % (len(consT & consM), len(nonT & nonM), len(consT | consM), len(nonT | nonM), (consT | consM) == (nonT | nonM)))
+if not (consM == nonT and nonM == consT and not (consT & consM) and not (nonT & nonM)
+        and (consT | consM) == (nonT | nonM)): fail(7, 'direction')
+def has_dir(C): return C[0] in ('dt', 'dp') or (C[0] != 'a' and (has_dir(C[1]) or has_dir(C[2])))
+plain_idx = {i for i, C in enumerate(Cs) if not has_dir(C)}
+line('    exchange: consensual under mirror and other under twist share %d of %d; on results without a directed '
+     'connective: consensual under mirror = other under twist %s, other under mirror = consensual under twist %s '
+     '(%d each)' % (len(consM & nonT), len(consM), (consM & plain_idx) == (nonT & plain_idx),
+                   (nonM & plain_idx) == (consT & plain_idx), len(consT & plain_idx)))
+line('    either direction (plus), plain results only: consensual %d, other %d, equal %s'
+     % (len((consT | consM) & plain_idx), len((nonT | nonM) & plain_idx),
+        ((consT | consM) & plain_idx) == ((nonT | nonM) & plain_idx)))
+ok[8] = True
+def swap(C): return C if C[0] == 'a' else ({'dt': 'dp', 'dp': 'dt'}.get(C[0], C[0]), swap(C[1]), swap(C[2]))
+cidx = {C: i for i, C in enumerate(Cs)}
+def image(S): return {cidx.get(swap(Cs[i])) for i in S}
+closed = all(swap(C) in cidx for C in Cs)
+e1, e2, e3 = image(consM) == nonT, image(nonM) == consT, image(consT | consM) == (nonT | nonM)
+line('exchange with dt and dp swapped inside C: formulas closed under the swap %s; consensual under mirror, swapped, '
+     '= other under twist %s; other under mirror, swapped, = consensual under twist %s; under plus, consensual '
+     'swapped = other %s' % (closed, e1, e2, e3))
+if not (closed and e1 and e2 and e3): fail(8, 'swap')
 line()
 for k in sorted(ok): line('F%d: %s' % (k, 'held' if ok[k] else 'FAILED'))
 with open(os.path.join(HERE, 'results', 'four_orders.txt'), 'w') as fh: fh.write('\n'.join(out) + '\n')
