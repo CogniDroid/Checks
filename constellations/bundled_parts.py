@@ -1,5 +1,5 @@
-# Refers to: Finite and Infinite: Rules, Games and the Self, section 17, "Where the self ends" (proposed: my
-# reading "dependent immortality", 30 Dec; not yet in a document).
+# Refers to: Finite and Infinite: Rules, Games and the Self, section 17, "Where the self ends", "Dependent
+# immortality".
 # The reading: a part that could last for ever lasts only as long as the parts it is bundled with allow.
 # Exact form (Claude's, by hand), with the machines of ../execution-order/mortality_reduction.py read as stars
 # (one ray of each sign; a correct path of n stars is a run of n steps):
@@ -26,6 +26,12 @@
 #  D5. M1 bundled with M5 (halts within two steps): correct paths 45, 42, then none: the shorter-lived part sets
 #      the length when both are mortal.
 # Outcome (first run): D1 to D5 held; side by side the counts add (21, 30, 31, 16, ...), bundled they multiply.
+# Added after the first run, before the second: the other way (Dries's example of a horcrux, a piece kept apart
+# that keeps its maker going). Side by side with no link between the parts, the longest correct path is the
+# longer of the parts': the whole runs out only when every part has.
+#  D6. M1 and M5 side by side (no predicate in common): correct paths 9 + 5 = 14, 14 + 3 = 17, 15 + 0 = 15, then
+#      none; the engine finishes with these sizes; the longest correct path is 3, M1's, not M5's 2.
+# Outcome (second run): D1 to D6 held.
 # Writes results/bundled_parts.txt. Seconds.
 import os, importlib.util
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -139,6 +145,10 @@ if not (counts(f) == [36] + [48] * 7 and [n for n in c if c[n]] == [2, 4, 6, 8] 
 B5, _ = bundle(S['M1'], S['M5'])
 f, c, ex = report('M1 bundled with M5', B5)
 if not (counts(f) == [45, 42, 0, 0, 0, 0, 0, 0] and ex is not None and ex[0] == {1: 45, 2: 42}): fail(5, 'M1 x M5')
+ok[6] = True
+f, c, ex = report('M1 and M5 side by side', S['M1'] + S['M5'])
+if not (counts(f) == [14, 17, 15, 0, 0, 0, 0, 0] and ex is not None and ex[0] == {1: 14, 2: 17, 3: 15}):
+    fail(6, 'M1 + M5')
 line()
 for k in sorted(ok): line('D%d: %s' % (k, 'held' if ok[k] else 'FAILED'))
 with open(os.path.join(HERE, 'results', 'bundled_parts.txt'), 'w') as fh: fh.write('\n'.join(out) + '\n')

@@ -4,9 +4,11 @@ M3 and M1 side by side: 21 stars; correct paths [21, 30, 31, 16, 16, 16, 16, 16]
 M3 bundled with M2: 12 stars; correct paths [12, 16, 16, 16, 16, 16, 16, 16]; cycles at []; engine cut
 M3 bundled with M7: 36 stars; correct paths [36, 48, 48, 48, 48, 48, 48, 48]; cycles at [2, 4, 6, 8]; engine cut
 M1 bundled with M5: 45 stars; correct paths [45, 42, 0, 0, 0, 0, 0, 0]; cycles at []; engine {1: 45, 2: 42}
+M1 and M5 side by side: 14 stars; correct paths [14, 17, 15, 0, 0, 0, 0, 0]; cycles at []; engine {1: 14, 2: 17, 3: 15}
 
 D1: held
 D2: held
 D3: held
 D4: held
 D5: held
+D6: held
