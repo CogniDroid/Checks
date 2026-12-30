@@ -1,0 +1,10 @@
+runs with a cycle among the first-stage links: 724
+first stage finite: 171; (a) refuted by a clash: 4; sufficient form of (a) and (b) witnessed: 465; undecided: 84 (of them (a) not read off the stars 38, (b) without witnesses up to six stars 69)
+Y1: decided 640 of 724 (88.4%)
+  FAIL Y1: fewer than 90%
+Y2: finite first stage with a free turn: []
+Y3: decided to meet both conditions: 630; result sets differing: []; counts differing even up to the symmetries of the pieces: []
+
+Y1: FAILED
+Y2: held
+Y3: held

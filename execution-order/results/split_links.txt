@@ -1,0 +1,14 @@
+X1: across, first-part ray with partners on both sides: {'n_split': 1, 'n_stranded': 0, 'same': False, 'keep_sets': True, 'keep_counts': True, 'symmetric': False, 'cancel': False}
+X1: across, rest ray with partners on both sides: {'n_split': 0, 'n_stranded': 0, 'same': True, 'keep_sets': True, 'keep_counts': True, 'symmetric': False, 'cancel': True}
+X1: own copy and the rest: {'n_split': 0, 'n_stranded': 1, 'same': False, 'keep_sets': True, 'keep_counts': True, 'symmetric': False, 'cancel': False}
+X1: inside the first part: {'n_split': 0, 'n_stranded': 0, 'same': True, 'keep_sets': True, 'keep_counts': True, 'symmetric': False, 'cancel': True}
+X1: inside the rest: {'n_split': 0, 'n_stranded': 0, 'same': True, 'keep_sets': True, 'keep_counts': True, 'symmetric': False, 'cancel': True}
+X1: symmetric piece and competition in the rest: {'n_split': 0, 'n_stranded': 0, 'same': False, 'keep_sets': True, 'keep_counts': False, 'symmetric': True, 'cancel': True, 'keep_counts_sym': True, 'same_sym': True, 'cancel_sym': True}
+runs with a first-part ray with partners on both sides: 810
+finished 741, too slow 69
+X2: kept results equal as sets in 741 of 741; with multiplicities in 536 of 536 without a piece symmetry; up to piece symmetries in 205 of 205 with one
+X3: runs with a split diagram 429, with a stranded diagram 619, with both 347; results agree in 40 (neither split nor stranded in 40 of them); agree exactly when split and stranded results match: True
+
+X1: held
+X2: held
+X3: held
