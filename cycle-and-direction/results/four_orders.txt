@@ -1,0 +1,19 @@
+plain MLL: of 7688 formulas C, c1 holds for 964, n2 for 964 (differ on 0); c2 for 1092, n1 for 1092 (differ on 0); both consensual views 0, both other views 0, these two sets differ on 0
+with order: of 7688 formulas C, c1 holds for 63, n2 for 63 (differ on 126); c2 for 130, n1 for 130 (differ on 260); both consensual views 0, both other views 0, these two sets differ on 0
+    c1 not n2, e.g. ('dt', ('a', 'X', 0), ('a', 'Y', 0)); ('dt', ('a', 'X', 0), ('t', ('a', 'Y', 0), ('p', ('a', 'Z', 0), ('a', 'Z', 2)))); ('dt', ('a', 'X', 0), ('dt', ('a', 'Y', 0), ('p', ('a', 'Z', 0), ('a', 'Z', 2))))
+    n2 not c1, e.g. ('dt', ('a', 'Y', 0), ('a', 'X', 0)); ('dt', ('a', 'Y', 0), ('t', ('a', 'X', 0), ('p', ('a', 'Z', 0), ('a', 'Z', 2)))); ('dt', ('a', 'Y', 0), ('dt', ('a', 'X', 0), ('p', ('a', 'Z', 0), ('a', 'Z', 2))))
+    c2 not n1, e.g. ('p', ('a', 'X', 0), ('a', 'Y', 0)); ('dp', ('a', 'Y', 0), ('a', 'X', 0)); ('p', ('a', 'X', 0), ('t', ('a', 'Y', 0), ('p', ('a', 'Z', 0), ('a', 'Z', 2))))
+    n1 not c2, e.g. ('dp', ('a', 'X', 0), ('a', 'Y', 0)); ('p', ('a', 'Y', 0), ('a', 'X', 0)); ('dp', ('a', 'X', 0), ('t', ('a', 'Y', 0), ('p', ('a', 'Z', 0), ('a', 'Z', 2))))
+plain MLL with Mix: c1 3848, n2 3848 (differ on 0); c2 2052, n1 2052 (differ on 0); both consensual views 2052, both other views 2052, these two sets differ on 0
+    both consensual, e.g. ('p', ('a', 'X', 0), ('a', 'Y', 0)); ('dp', ('a', 'X', 0), ('a', 'Y', 0)); ('p', ('a', 'Y', 0), ('a', 'X', 0))
+    both other, e.g. ('p', ('a', 'X', 0), ('a', 'Y', 0)); ('dp', ('a', 'X', 0), ('a', 'Y', 0)); ('p', ('a', 'Y', 0), ('a', 'X', 0))
+with order and Mix: c1 250, n2 250 (differ on 500); c2 250, n1 250 (differ on 500); both consensual views 131, both other views 131, these two sets differ on 262
+    both consensual, e.g. ('p', ('a', 'X', 0), ('a', 'Y', 0)); ('p', ('a', 'X', 0), ('t', ('a', 'Y', 0), ('p', ('a', 'Z', 0), ('a', 'Z', 2)))); ('p', ('a', 'X', 0), ('dt', ('a', 'Y', 0), ('p', ('a', 'Z', 0), ('a', 'Z', 2))))
+    both other, e.g. ('p', ('a', 'Y', 0), ('a', 'X', 0)); ('p', ('a', 'Y', 0), ('t', ('a', 'X', 0), ('p', ('a', 'Z', 0), ('a', 'Z', 2)))); ('p', ('a', 'Y', 0), ('dt', ('a', 'X', 0), ('p', ('a', 'Z', 0), ('a', 'Z', 2))))
+    consensual only, e.g. ('p', ('a', 'X', 0), ('a', 'Y', 0)); ('p', ('a', 'X', 0), ('t', ('a', 'Y', 0), ('p', ('a', 'Z', 0), ('a', 'Z', 2)))); ('p', ('a', 'X', 0), ('dt', ('a', 'Y', 0), ('p', ('a', 'Z', 0), ('a', 'Z', 2))))
+    other only, e.g. ('p', ('a', 'Y', 0), ('a', 'X', 0)); ('p', ('a', 'Y', 0), ('t', ('a', 'X', 0), ('p', ('a', 'Z', 0), ('a', 'Z', 2)))); ('p', ('a', 'Y', 0), ('dt', ('a', 'X', 0), ('p', ('a', 'Z', 0), ('a', 'Z', 2))))
+
+F1: held
+F2: held
+F3: held
+F4: held
