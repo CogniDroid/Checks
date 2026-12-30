@@ -1,0 +1,14 @@
+B1: n = 0: chains containing G with [0] copies; SLD steps 0
+B1: n = 1: chains containing G with [0, 1] copies; SLD steps 1
+B1: n = 2: chains containing G with [0, 1, 2] copies; SLD steps 2
+B1: n = 3: chains containing G with [0, 1, 2, 3] copies; SLD steps 3
+B1: n = 4: chains containing G with [0, 1, 2, 3, 4] copies; SLD steps 4
+B1: n = 5: chains containing G with [0, 1, 2, 3, 4, 5] copies; SLD steps 5
+B1: n = 6: chains containing G with [0, 1, 2, 3, 4, 5, 6] copies; SLD steps 6
+B2: C alone (from its own body, p(X)): chains with [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10] copies
+B3: swapping clause, goal ('p', ('f', ('a',), ('b',))): chains with [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10] copies
+B3: swapping clause, goal ('p', ('f', ('a',), ('a',))): chains with [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10] copies
+
+B1: held
+B2: held
+B3: held

@@ -1,0 +1,10 @@
+R1: lone star: closing turn [(0, None, 0), (0, 1, None)]; saturated by size {1: 1, 2: 1, 3: 1, 4: 1, 5: 1, 6: 1, 7: 1, 8: 1}
+R1: counter step: closing turn None; saturated by size {1: 0, 2: 0, 3: 0, 4: 0, 5: 0, 6: 0, 7: 0, 8: 0}
+loop cases with a free turn: 617
+finished 577, too slow 40; with a closing turn 99 (lengths {1: 89, 2: 9, 3: 1})
+R2: closing-turn cases missing a saturated diagram at a multiple of the turn length: []
+R3: without a closing turn: none at seven or eight stars 124 (none at any size up to 8: 44); new ones at seven or eight 360
+
+R1: held
+R2: held
+R3: held
