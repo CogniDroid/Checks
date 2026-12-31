@@ -1,0 +1,35 @@
+flat: 864 triangles; inner points not of six: []
+single 4: 631 triangles; inner points not of six: [4]
+single 5: 784 triangles; inner points not of six: [5]
+single 7: 928 triangles; inner points not of six: [7]
+single 8: 992 triangles; inner points not of six: [8]
+5-5 pair: 735 triangles; inner points not of six: [5, 5]
+5-7 pair: 879 triangles; inner points not of six: [5, 7]
+two 5-7 pairs: 866 triangles; inner points not of six: [5, 5, 7, 7]
+5 and a 5-7 pair: 802 triangles; inner points not of six: [5, 5, 7]
+G1 single 4: once round counterclockwise: turn -120 degrees, shift about the point (0, 0), sign +1
+G1 single 5: once round counterclockwise: turn -60 degrees, shift about the point (0, 0), sign -1
+G1 single 7: once round counterclockwise: turn 60 degrees, shift about the point (0, 0), sign -1
+G1 single 8: once round counterclockwise: turn 120 degrees, shift about the point (0, 0), sign +1
+G2 5-7 pair: round the 5 then the 7: turn 0, shift (0, -6) (length^2 36), sign +1; the other order: turn 0, shift (6, -6)
+G3/G4 5-5 pair: first then second: turn -120, shift (-2, 1); second then first: turn -120, shift (-8, 7); signs +1, +1
+G5 two 5-7 pairs: upper then lower: turn 0, shift (0, -12); lower then upper: turn 0, shift (0, -12); each pair alone: (0, (0, -6)), (0, (0, -6))
+G6 a 5-point and a 5-7 pair: pair then point: turn -60, shift (3, -11); point then pair: turn -60, shift (-3, -5); signs -1, -1
+A1 flat: odd inner points 0; attracted without seam True; seam of 0 edges (odd exactly at the odd points True), attracted with it None; fused True
+A1 single 4: odd inner points 0; attracted without seam True; seam of 0 edges (odd exactly at the odd points True), attracted with it None; fused True
+A1 single 8: odd inner points 0; attracted without seam True; seam of 0 edges (odd exactly at the odd points True), attracted with it None; fused True
+A1 single 5: odd inner points 1; attracted without seam False; seam of 8 edges (odd exactly at the odd points True), attracted with it True; fused True
+A1 single 7: odd inner points 1; attracted without seam False; seam of 8 edges (odd exactly at the odd points True), attracted with it True; fused True
+A1 5-5 pair: odd inner points 2; attracted without seam False; seam of 6 edges (odd exactly at the odd points True), attracted with it True; fused True
+A1 5-7 pair: odd inner points 2; attracted without seam False; seam of 6 edges (odd exactly at the odd points True), attracted with it True; fused True
+
+C0: held
+G1: held
+G2: held
+G3: held
+G4: held
+G5: held
+G6: held
+A1: held
+A2: held
+F1: held
