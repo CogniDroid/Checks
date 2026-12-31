@@ -1,0 +1,18 @@
+K1 flat patch: {'kept': 702}
+5-point at a star centre: k=0 {'kept': 576, 'turned over': 9}; k=1 {'kept': 576, 'turned over': 9}; k=2 {'kept': 576, 'turned over': 9}; k=3 {'turned over': 9, 'kept': 576}; k=4 {'kept': 576, 'turned over': 9}; k=5 {'kept': 576, 'turned over': 9}
+7-point at a star centre: k=0 {'kept': 810, 'turned over': 9}; k=1 {'kept': 810, 'turned over': 9}; k=2 {'kept': 810, 'turned over': 9}; k=3 {'kept': 810, 'turned over': 9}; k=4 {'kept': 810, 'turned over': 9}; k=5 {'kept': 810, 'turned over': 9}
+4-point at a star centre: k=0 {'kept': 468}; k=1 {'kept': 468}; k=2 {'kept': 468}; k=3 {'kept': 468}; k=4 {'kept': 468}; k=5 {'kept': 468}
+8-point at a star centre: k=0 {'kept': 936}; k=1 {'kept': 936}; k=2 {'kept': 936}; k=3 {'kept': 936}; k=4 {'kept': 936}; k=5 {'kept': 936}
+5-point at a kind 0: k=0 {'kept': 579, 'neither': 6}; k=1 {'kept': 579, 'neither': 6}; k=2 {'kept': 579, 'neither': 6}; k=3 {'neither': 6, 'kept': 579}; k=4 {'kept': 579, 'neither': 6}; k=5 {'kept': 579, 'neither': 6}
+7-point at a kind 0: k=0 {'kept': 813, 'neither': 6}; k=1 {'kept': 813, 'neither': 6}; k=2 {'kept': 813, 'neither': 6}; k=3 {'kept': 813, 'neither': 6}; k=4 {'kept': 813, 'neither': 6}; k=5 {'kept': 813, 'neither': 6}
+4-point at a kind 0: k=0 {'kept': 468}; k=1 {'kept': 468}; k=2 {'kept': 468}; k=3 {'kept': 468}; k=4 {'kept': 468}; k=5 {'kept': 468}
+8-point at a kind 0: k=0 {'kept': 936}; k=1 {'kept': 936}; k=2 {'kept': 936}; k=3 {'kept': 936}; k=4 {'kept': 936}; k=5 {'kept': 936}
+5-point at a kind 2: k=0 {'kept': 579, 'neither': 6}; k=1 {'kept': 579, 'neither': 6}; k=2 {'kept': 579, 'neither': 6}; k=3 {'neither': 6, 'kept': 579}; k=4 {'kept': 579, 'neither': 6}; k=5 {'kept': 579, 'neither': 6}
+7-point at a kind 2: k=0 {'kept': 813, 'neither': 6}; k=1 {'kept': 813, 'neither': 6}; k=2 {'kept': 813, 'neither': 6}; k=3 {'kept': 813, 'neither': 6}; k=4 {'kept': 813, 'neither': 6}; k=5 {'kept': 813, 'neither': 6}
+4-point at a kind 2: k=0 {'kept': 468}; k=1 {'kept': 468}; k=2 {'kept': 468}; k=3 {'kept': 468}; k=4 {'kept': 468}; k=5 {'kept': 468}
+8-point at a kind 2: k=0 {'kept': 936}; k=1 {'kept': 936}; k=2 {'kept': 936}; k=3 {'kept': 936}; k=4 {'kept': 936}; k=5 {'kept': 936}
+
+K1: held
+K2: held
+K3: held
+K4: held

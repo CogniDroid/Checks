@@ -1,0 +1,152 @@
+A flat (6), radius 1: 6 triangles, 7 points; inner counts as asked True; fused True, attracted True; counts fused 36, attracted 36
+A flat (6), radius 2: 24 triangles, 19 points; inner counts as asked True; fused True, attracted True; counts fused 3872, attracted 3872
+A flat (6), radius 3: 54 triangles, 37 points; inner counts as asked True; fused True, attracted True
+A flat (6), radius 4: 96 triangles, 61 points; inner counts as asked True; fused True, attracted True
+A hyperbolic (8), radius 1: 8 triangles, 9 points; inner counts as asked True; fused True, attracted True; counts fused 94, attracted 94
+A hyperbolic (8), radius 2: 48 triangles, 41 points; inner counts as asked True; fused True, attracted True
+A hyperbolic (8), radius 3: 200 triangles, 161 points; inner counts as asked True; fused True, attracted True
+A hyperbolic (8), radius 4: 768 triangles, 609 points; inner counts as asked True; fused True, attracted True
+A 8 inside, 6 outside, radius 1: 8 triangles, 9 points; inner counts as asked True; fused True, attracted True; counts fused 94, attracted 94
+A 8 inside, 6 outside, radius 2: 48 triangles, 41 points; inner counts as asked True; fused True, attracted True
+A 8 inside, 6 outside, radius 3: 136 triangles, 97 points; inner counts as asked True; fused True, attracted True
+A 8 inside, 6 outside, radius 4: 272 triangles, 177 points; inner counts as asked True; fused True, attracted True
+A 6 inside, 8 outside, radius 1: 6 triangles, 7 points; inner counts as asked True; fused True, attracted True; counts fused 36, attracted 36
+A 6 inside, 8 outside, radius 2: 24 triangles, 19 points; inner counts as asked True; fused True, attracted True
+A 6 inside, 8 outside, radius 3: 78 triangles, 61 points; inner counts as asked True; fused True, attracted True
+A 6 inside, 8 outside, radius 4: 276 triangles, 217 points; inner counts as asked True; fused True, attracted True
+A a 4-point in 6, radius 1: 4 triangles, 5 points; inner counts as asked True; fused True, attracted True; counts fused 14, attracted 14
+A a 4-point in 6, radius 2: 16 triangles, 13 points; inner counts as asked True; fused True, attracted True
+A a 4-point in 6, radius 3: 36 triangles, 25 points; inner counts as asked True; fused True, attracted True
+A a 4-point in 6, radius 4: 64 triangles, 41 points; inner counts as asked True; fused True, attracted True
+A a 4-point in 8, radius 1: 4 triangles, 5 points; inner counts as asked True; fused True, attracted True; counts fused 14, attracted 14
+A a 4-point in 8, radius 2: 24 triangles, 21 points; inner counts as asked True; fused True, attracted True
+A a 4-point in 8, radius 3: 100 triangles, 81 points; inner counts as asked True; fused True, attracted True
+A a 4-point in 8, radius 4: 384 triangles, 305 points; inner counts as asked True; fused True, attracted True
+A 6 and 8 in turn, radius 1: 6 triangles, 7 points; inner counts as asked True; fused True, attracted True; counts fused 36, attracted 36
+A 6 and 8 in turn, radius 2: 36 triangles, 31 points; inner counts as asked True; fused True, attracted True
+A 6 and 8 in turn, radius 3: 102 triangles, 73 points; inner counts as asked True; fused True, attracted True
+A 6 and 8 in turn, radius 4: 288 triangles, 217 points; inner counts as asked True; fused True, attracted True
+C0 tetrahedron: 4 points, closed True; fused 6, attracted 0
+C0 octahedron: 6 points, closed True; fused 18, attracted 18
+C0 icosahedron: 12 points, closed True; fused 72, attracted 0
+B1 octahedron cut 4 per face: 18 points, counts at the points {6: 12, 4: 6}; fused True, attracted True; counts fused 1152, attracted 1152
+B1 octahedron cut 9 per face: 38 points, counts at the points {6: 32, 4: 6}; fused True, attracted True
+B2 torus n=7 s=2 m=1 (7 points): fused 0, attracted 0; patterns that fit: none
+B2 torus n=7 s=4 m=1 (7 points): fused 0, attracted 0; patterns that fit: none
+B2 torus n=4 s=1 m=2 (8 points): fused 6, attracted 6; patterns that fit: rows with j fixed
+B2 torus n=8 s=2 m=1 (8 points): fused 6, attracted 6; patterns that fit: rows with i fixed
+B2 torus n=8 s=5 m=1 (8 points): fused 6, attracted 6; patterns that fit: rows with i + j fixed
+B2 torus n=3 s=0 m=3 (9 points): fused 42, attracted 42; patterns that fit: three kinds
+B2 torus n=3 s=1 m=3 (9 points): fused 18, attracted 18; patterns that fit: none
+B2 torus n=3 s=2 m=3 (9 points): fused 18, attracted 18; patterns that fit: none
+B2 torus n=9 s=2 m=1 (9 points): fused 18, attracted 18; patterns that fit: none
+B2 torus n=9 s=3 m=1 (9 points): fused 18, attracted 18; patterns that fit: none
+B2 torus n=9 s=5 m=1 (9 points): fused 18, attracted 18; patterns that fit: none
+B2 torus n=9 s=6 m=1 (9 points): fused 18, attracted 18; patterns that fit: none
+B2 torus n=5 s=1 m=2 (10 points): fused 32, attracted 32; patterns that fit: rows with j fixed
+B2 torus n=5 s=2 m=2 (10 points): fused 32, attracted 32; patterns that fit: rows with j fixed
+B2 torus n=10 s=2 m=1 (10 points): fused 32, attracted 32; patterns that fit: rows with i fixed
+B2 torus n=10 s=3 m=1 (10 points): fused 32, attracted 32; patterns that fit: rows with i + j fixed
+B2 torus n=10 s=6 m=1 (10 points): fused 32, attracted 32; patterns that fit: rows with i fixed
+B2 torus n=10 s=7 m=1 (10 points): fused 32, attracted 32; patterns that fit: rows with i + j fixed
+B2 torus n=11 s=2 m=1 (11 points): fused 22, attracted 22; patterns that fit: none
+B2 torus n=11 s=3 m=1 (11 points): fused 22, attracted 22; patterns that fit: none
+B2 torus n=11 s=4 m=1 (11 points): fused 22, attracted 22; patterns that fit: none
+B2 torus n=11 s=6 m=1 (11 points): fused 22, attracted 22; patterns that fit: none
+B2 torus n=11 s=7 m=1 (11 points): fused 22, attracted 22; patterns that fit: none
+B2 torus n=11 s=8 m=1 (11 points): fused 22, attracted 22; patterns that fit: none
+B2 torus n=3 s=0 m=4 (12 points): fused 68, attracted 68; patterns that fit: rows with j fixed
+B2 torus n=3 s=1 m=4 (12 points): fused 116, attracted 116; patterns that fit: three kinds, rows with j fixed
+B2 torus n=3 s=2 m=4 (12 points): fused 68, attracted 68; patterns that fit: rows with j fixed
+B2 torus n=4 s=0 m=3 (12 points): fused 68, attracted 68; patterns that fit: rows with i fixed
+B2 torus n=4 s=1 m=3 (12 points): fused 68, attracted 68; patterns that fit: rows with i + j fixed
+B2 torus n=4 s=2 m=3 (12 points): fused 12, attracted 12; patterns that fit: rows with i fixed
+B2 torus n=4 s=3 m=3 (12 points): fused 12, attracted 12; patterns that fit: rows with i + j fixed
+B2 torus n=6 s=1 m=2 (12 points): fused 12, attracted 12; patterns that fit: rows with j fixed
+B2 torus n=6 s=2 m=2 (12 points): fused 120, attracted 120; patterns that fit: three kinds, rows with j fixed, rows with i fixed, rows with i + j fixed
+B2 torus n=6 s=3 m=2 (12 points): fused 12, attracted 12; patterns that fit: rows with j fixed
+B2 torus n=12 s=2 m=1 (12 points): fused 12, attracted 12; patterns that fit: rows with i fixed
+B2 torus n=12 s=3 m=1 (12 points): fused 68, attracted 68; patterns that fit: rows with i + j fixed
+B2 torus n=12 s=4 m=1 (12 points): fused 116, attracted 116; patterns that fit: three kinds, rows with i fixed
+B2 torus n=12 s=7 m=1 (12 points): fused 116, attracted 116; patterns that fit: three kinds, rows with i + j fixed
+B2 torus n=12 s=8 m=1 (12 points): fused 68, attracted 68; patterns that fit: rows with i fixed
+B2 torus n=12 s=9 m=1 (12 points): fused 12, attracted 12; patterns that fit: rows with i + j fixed
+B2 torus n=13 s=2 m=1 (13 points): fused 26, attracted 26; patterns that fit: none
+B2 torus n=13 s=3 m=1 (13 points): fused 78, attracted 78; patterns that fit: none
+B2 torus n=13 s=4 m=1 (13 points): fused 26, attracted 26; patterns that fit: none
+B2 torus n=13 s=5 m=1 (13 points): fused 26, attracted 26; patterns that fit: none
+B2 torus n=13 s=7 m=1 (13 points): fused 26, attracted 26; patterns that fit: none
+B2 torus n=13 s=8 m=1 (13 points): fused 26, attracted 26; patterns that fit: none
+B2 torus n=13 s=9 m=1 (13 points): fused 78, attracted 78; patterns that fit: none
+B2 torus n=13 s=10 m=1 (13 points): fused 26, attracted 26; patterns that fit: none
+B2 torus n=7 s=1 m=2 (14 points): fused 72, attracted 72; patterns that fit: rows with j fixed
+B2 torus n=7 s=2 m=2 (14 points): fused 142, attracted 142; patterns that fit: rows with j fixed
+B2 torus n=7 s=3 m=2 (14 points): fused 142, attracted 142; patterns that fit: rows with j fixed
+B2 torus n=7 s=4 m=2 (14 points): fused 72, attracted 72; patterns that fit: rows with j fixed
+B2 torus n=14 s=2 m=1 (14 points): fused 72, attracted 72; patterns that fit: rows with i fixed
+B2 torus n=14 s=3 m=1 (14 points): fused 142, attracted 142; patterns that fit: rows with i + j fixed
+B2 torus n=14 s=4 m=1 (14 points): fused 72, attracted 72; patterns that fit: rows with i fixed
+B2 torus n=14 s=5 m=1 (14 points): fused 142, attracted 142; patterns that fit: rows with i + j fixed
+B2 torus n=14 s=8 m=1 (14 points): fused 142, attracted 142; patterns that fit: rows with i fixed
+B2 torus n=14 s=9 m=1 (14 points): fused 72, attracted 72; patterns that fit: rows with i + j fixed
+B2 torus n=14 s=10 m=1 (14 points): fused 142, attracted 142; patterns that fit: rows with i fixed
+B2 torus n=14 s=11 m=1 (14 points): fused 72, attracted 72; patterns that fit: rows with i + j fixed
+B2 torus n=3 s=0 m=5 (15 points): fused 210, attracted 210; patterns that fit: none
+B2 torus n=3 s=1 m=5 (15 points): fused 210, attracted 210; patterns that fit: none
+B2 torus n=3 s=2 m=5 (15 points): fused 306, attracted 306; patterns that fit: three kinds
+B2 torus n=5 s=0 m=3 (15 points): fused 210, attracted 210; patterns that fit: none
+B2 torus n=5 s=1 m=3 (15 points): fused 160, attracted 160; patterns that fit: none
+B2 torus n=5 s=2 m=3 (15 points): fused 210, attracted 210; patterns that fit: none
+B2 torus n=5 s=3 m=3 (15 points): fused 100, attracted 100; patterns that fit: none
+B2 torus n=5 s=4 m=3 (15 points): fused 100, attracted 100; patterns that fit: none
+B2 torus n=15 s=2 m=1 (15 points): fused 100, attracted 100; patterns that fit: none
+B2 torus n=15 s=3 m=1 (15 points): fused 160, attracted 160; patterns that fit: none
+B2 torus n=15 s=4 m=1 (15 points): fused 306, attracted 306; patterns that fit: three kinds
+B2 torus n=15 s=5 m=1 (15 points): fused 210, attracted 210; patterns that fit: none
+B2 torus n=15 s=6 m=1 (15 points): fused 100, attracted 100; patterns that fit: none
+B2 torus n=15 s=8 m=1 (15 points): fused 100, attracted 100; patterns that fit: none
+B2 torus n=15 s=9 m=1 (15 points): fused 210, attracted 210; patterns that fit: none
+B2 torus n=15 s=10 m=1 (15 points): fused 306, attracted 306; patterns that fit: three kinds
+B2 torus n=15 s=11 m=1 (15 points): fused 160, attracted 160; patterns that fit: none
+B2 torus n=15 s=12 m=1 (15 points): fused 100, attracted 100; patterns that fit: none
+B2 torus n=4 s=0 m=4 (16 points): fused 42, attracted 42; patterns that fit: rows with j fixed, rows with i fixed, rows with i + j fixed
+B2 torus n=4 s=1 m=4 (16 points): fused 162, attracted 162; patterns that fit: rows with j fixed
+B2 torus n=4 s=2 m=4 (16 points): fused 314, attracted 314; patterns that fit: rows with j fixed, rows with i fixed, rows with i + j fixed
+B2 torus n=4 s=3 m=4 (16 points): fused 162, attracted 162; patterns that fit: rows with j fixed
+B2 torus n=8 s=1 m=2 (16 points): fused 86, attracted 86; patterns that fit: rows with j fixed
+B2 torus n=8 s=2 m=2 (16 points): fused 314, attracted 314; patterns that fit: rows with j fixed, rows with i fixed, rows with i + j fixed
+B2 torus n=8 s=3 m=2 (16 points): fused 302, attracted 302; patterns that fit: rows with j fixed
+B2 torus n=8 s=4 m=2 (16 points): fused 314, attracted 314; patterns that fit: rows with j fixed, rows with i fixed, rows with i + j fixed
+B2 torus n=8 s=5 m=2 (16 points): fused 86, attracted 86; patterns that fit: rows with j fixed
+B2 torus n=16 s=2 m=1 (16 points): fused 86, attracted 86; patterns that fit: rows with i fixed
+B2 torus n=16 s=3 m=1 (16 points): fused 162, attracted 162; patterns that fit: rows with i + j fixed
+B2 torus n=16 s=4 m=1 (16 points): fused 162, attracted 162; patterns that fit: rows with i fixed
+B2 torus n=16 s=5 m=1 (16 points): fused 86, attracted 86; patterns that fit: rows with i + j fixed
+B2 torus n=16 s=6 m=1 (16 points): fused 302, attracted 302; patterns that fit: rows with i fixed
+B2 torus n=16 s=9 m=1 (16 points): fused 302, attracted 302; patterns that fit: rows with i + j fixed
+B2 torus n=16 s=10 m=1 (16 points): fused 86, attracted 86; patterns that fit: rows with i fixed
+B2 torus n=16 s=11 m=1 (16 points): fused 162, attracted 162; patterns that fit: rows with i + j fixed
+B2 torus n=16 s=12 m=1 (16 points): fused 162, attracted 162; patterns that fit: rows with i fixed
+B2 torus n=16 s=13 m=1 (16 points): fused 86, attracted 86; patterns that fit: rows with i + j fixed
+B2d: tori where no pattern fits but fused signs exist: [(3, 1, 3, 18), (3, 2, 3, 18), (9, 2, 1, 18), (9, 3, 1, 18), (9, 5, 1, 18), (9, 6, 1, 18), (11, 2, 1, 22), (11, 3, 1, 22), (11, 4, 1, 22), (11, 6, 1, 22), (11, 7, 1, 22), (11, 8, 1, 22), (13, 2, 1, 26), (13, 3, 1, 78), (13, 4, 1, 26), (13, 5, 1, 26), (13, 7, 1, 26), (13, 8, 1, 26), (13, 9, 1, 78), (13, 10, 1, 26), (3, 0, 5, 210), (3, 1, 5, 210), (5, 0, 3, 210), (5, 1, 3, 160), (5, 2, 3, 210), (5, 3, 3, 100), (5, 4, 3, 100), (15, 2, 1, 100), (15, 3, 1, 160), (15, 5, 1, 210), (15, 6, 1, 100), (15, 8, 1, 100), (15, 9, 1, 210), (15, 11, 1, 160), (15, 12, 1, 100)]
+  FAIL B2d 
+B3: SAT tries 14; surfaces found: non-orientable, orientable
+B3 non-orientable: 12 points, 48 edges, 32 triangles (Euler -4), every point [8]; fused 90 (SAT True), attracted 0 (SAT False)
+B3 orientable: 12 points, 48 edges, 32 triangles (Euler -4), every point [8]; fused 90 (SAT True), attracted 90 (SAT True)
+C1 octahedron: attracted by reduction 18, by SAT enumeration 18
+C1 star of 4: attracted by reduction 14, by SAT enumeration 14
+C1 star of 6: attracted by reduction 36, by SAT enumeration 36
+C1 star of 8: attracted by reduction 94, by SAT enumeration 94
+C1 first torus with any: attracted by reduction 6, by SAT enumeration 6
+
+C0: held
+C1: held
+A0: held
+A1: held
+A2: held
+B1: held
+B2a: held
+B2b: held
+B2c: held
+B2d: FAILED
+B3: held
