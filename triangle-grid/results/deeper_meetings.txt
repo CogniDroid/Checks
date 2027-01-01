@@ -1,0 +1,181 @@
+12 moving pairs found (expected 12)
+96 meetings, three orders each, search up to 6 flips, cap 40000 states
+crossing 0-1            60 deg: 2 points (first at 1 flips; 5-7; 40000 states, CAP) | 2 points (first at 1 flips; 5-7; 40000 states, CAP) | 2 points (first at 1 flips; 5-7; 40000 states, CAP); same fewest True, same kinds True
+crossing 0-2           120 deg: 2 points (first at 2 flips; 5-7; 40000 states, CAP) | 2 points (first at 2 flips; 5-7; 40000 states, CAP) | 2 points (first at 2 flips; 5-7; 40000 states, CAP); same fewest True, same kinds True
+crossing 0-4            60 deg: 2 points (first at 2 flips; 5-7; 40000 states, CAP) | 2 points (first at 1 flips; 4-8 or 5-7; 40000 states, CAP) | 2 points (first at 2 flips; 5-7; 40000 states, CAP); same fewest True, same kinds False
+  FAIL D1 crossing 0-4
+crossing 0-7           120 deg: 2 points (first at 2 flips; 5-7; 40000 states, CAP) | 2 points (first at 1 flips; 5-7; 40000 states, CAP) | 2 points (first at 2 flips; 5-7; 40000 states, CAP); same fewest True, same kinds True
+crossing 0-8           120 deg: 2 points (first at 1 flips; 5-7; 40000 states, CAP) | 2 points (first at 2 flips; 5-7; 40000 states, CAP) | 2 points (first at 2 flips; 5-7; 40000 states, CAP); same fewest True, same kinds True
+crossing 0-9            60 deg: 2 points (first at 1 flips; 4-8 or 5-7; 40000 states, CAP) | 2 points (first at 1 flips; 4-8 or 5-7; 40000 states, CAP) | 2 points (first at 1 flips; 4-8 or 5-7; 40000 states, CAP); same fewest True, same kinds True
+crossing 0-10          120 deg: 2 points (first at 2 flips; 5-7; 40000 states, CAP) | 2 points (first at 2 flips; 5-7; 40000 states, CAP) | 4 points (first at 0 flips; 5-5-7-7; 40000 states, CAP); same fewest False, same kinds False
+  FAIL D1 crossing 0-10
+  FAIL D2 crossing 0-10
+crossing 0-11           60 deg: 2 points (first at 1 flips; 4-8 or 5-7; 40000 states, CAP) | 2 points (first at 2 flips; 5-7; 40000 states, CAP) | 2 points (first at 2 flips; 4-8 or 5-7; 40000 states, CAP); same fewest True, same kinds False
+  FAIL D1 crossing 0-11
+crossing 1-3           120 deg: 2 points (first at 2 flips; 5-7; 40000 states, CAP) | 2 points (first at 2 flips; 5-7; 40000 states, CAP) | 2 points (first at 2 flips; 5-7; 40000 states, CAP); same fewest True, same kinds True
+crossing 1-4           120 deg: 2 points (first at 2 flips; 5-7; 40000 states, CAP) | 2 points (first at 2 flips; 5-7; 40000 states, CAP) | 4 points (first at 0 flips; 5-5-7-7; 40000 states, CAP); same fewest False, same kinds False
+  FAIL D1 crossing 1-4
+  FAIL D2 crossing 1-4
+crossing 1-5            60 deg: 2 points (first at 1 flips; 4-8 or 5-7; 40000 states, CAP) | 2 points (first at 2 flips; 5-7; 40000 states, CAP) | 2 points (first at 2 flips; 4-8 or 5-7; 40000 states, CAP); same fewest True, same kinds False
+  FAIL D1 crossing 1-5
+crossing 1-6           120 deg: 2 points (first at 1 flips; 5-7; 40000 states, CAP) | 2 points (first at 2 flips; 5-7; 40000 states, CAP) | 2 points (first at 2 flips; 5-7; 40000 states, CAP); same fewest True, same kinds True
+crossing 1-7            60 deg: 2 points (first at 1 flips; 4-8 or 5-7; 40000 states, CAP) | 2 points (first at 1 flips; 4-8 or 5-7; 40000 states, CAP) | 2 points (first at 1 flips; 4-8 or 5-7; 40000 states, CAP); same fewest True, same kinds True
+crossing 1-9           120 deg: 2 points (first at 2 flips; 5-7; 40000 states, CAP) | 2 points (first at 1 flips; 5-7; 40000 states, CAP) | 2 points (first at 2 flips; 5-7; 40000 states, CAP); same fewest True, same kinds True
+crossing 1-10           60 deg: 2 points (first at 2 flips; 5-7; 40000 states, CAP) | 2 points (first at 1 flips; 4-8 or 5-7; 40000 states, CAP) | 2 points (first at 2 flips; 5-7; 40000 states, CAP); same fewest True, same kinds False
+  FAIL D1 crossing 1-10
+crossing 2-3            60 deg: 2 points (first at 1 flips; 5-7; 40000 states, CAP) | 2 points (first at 1 flips; 5-7; 40000 states, CAP) | 2 points (first at 1 flips; 5-7; 40000 states, CAP); same fewest True, same kinds True
+crossing 2-4            60 deg: 2 points (first at 1 flips; 4-8 or 5-7; 40000 states, CAP) | 2 points (first at 1 flips; 4-8 or 5-7; 40000 states, CAP) | 2 points (first at 1 flips; 4-8 or 5-7; 40000 states, CAP); same fewest True, same kinds True
+crossing 2-5           120 deg: 2 points (first at 1 flips; 5-7; 40000 states, CAP) | 2 points (first at 2 flips; 5-7; 40000 states, CAP) | 2 points (first at 2 flips; 5-7; 40000 states, CAP); same fewest True, same kinds True
+crossing 2-6            60 deg: 2 points (first at 1 flips; 4-8 or 5-7; 40000 states, CAP) | 2 points (first at 2 flips; 5-7; 40000 states, CAP) | 2 points (first at 2 flips; 4-8 or 5-7; 40000 states, CAP); same fewest True, same kinds False
+  FAIL D1 crossing 2-6
+crossing 2-7           120 deg: 2 points (first at 2 flips; 5-7; 40000 states, CAP) | 2 points (first at 2 flips; 5-7; 40000 states, CAP) | 4 points (first at 0 flips; 5-5-7-7; 40000 states, CAP); same fewest False, same kinds False
+  FAIL D1 crossing 2-7
+  FAIL D2 crossing 2-7
+crossing 2-9            60 deg: 2 points (first at 2 flips; 5-7; 40000 states, CAP) | 2 points (first at 1 flips; 4-8 or 5-7; 40000 states, CAP) | 2 points (first at 2 flips; 5-7; 40000 states, CAP); same fewest True, same kinds False
+  FAIL D1 crossing 2-9
+crossing 2-10          120 deg: 2 points (first at 2 flips; 5-7; 40000 states, CAP) | 2 points (first at 1 flips; 5-7; 40000 states, CAP) | 2 points (first at 2 flips; 5-7; 40000 states, CAP); same fewest True, same kinds True
+crossing 3-4           120 deg: 2 points (first at 2 flips; 5-7; 40000 states, CAP) | 2 points (first at 1 flips; 5-7; 40000 states, CAP) | 2 points (first at 2 flips; 5-7; 40000 states, CAP); same fewest True, same kinds True
+crossing 3-7            60 deg: 2 points (first at 2 flips; 5-7; 40000 states, CAP) | 2 points (first at 1 flips; 4-8 or 5-7; 40000 states, CAP) | 2 points (first at 2 flips; 5-7; 40000 states, CAP); same fewest True, same kinds False
+  FAIL D1 crossing 3-7
+crossing 3-8            60 deg: 2 points (first at 1 flips; 4-8 or 5-7; 40000 states, CAP) | 2 points (first at 2 flips; 5-7; 40000 states, CAP) | 2 points (first at 2 flips; 4-8 or 5-7; 40000 states, CAP); same fewest True, same kinds False
+  FAIL D1 crossing 3-8
+crossing 3-9           120 deg: 2 points (first at 2 flips; 5-7; 40000 states, CAP) | 2 points (first at 2 flips; 5-7; 40000 states, CAP) | 4 points (first at 0 flips; 5-5-7-7; 40000 states, CAP); same fewest False, same kinds False
+  FAIL D1 crossing 3-9
+  FAIL D2 crossing 3-9
+crossing 3-10           60 deg: 2 points (first at 1 flips; 4-8 or 5-7; 40000 states, CAP) | 2 points (first at 1 flips; 4-8 or 5-7; 40000 states, CAP) | 2 points (first at 1 flips; 4-8 or 5-7; 40000 states, CAP); same fewest True, same kinds True
+crossing 3-11          120 deg: 2 points (first at 1 flips; 5-7; 40000 states, CAP) | 2 points (first at 2 flips; 5-7; 40000 states, CAP) | 2 points (first at 2 flips; 5-7; 40000 states, CAP); same fewest True, same kinds True
+crossing 4-5            60 deg: 2 points (first at 1 flips; 5-7; 40000 states, CAP) | 2 points (first at 1 flips; 5-7; 40000 states, CAP) | 2 points (first at 1 flips; 5-7; 40000 states, CAP); same fewest True, same kinds True
+crossing 4-6           120 deg: 2 points (first at 2 flips; 5-7; 40000 states, CAP) | 2 points (first at 2 flips; 5-7; 40000 states, CAP) | 2 points (first at 2 flips; 5-7; 40000 states, CAP); same fewest True, same kinds True
+crossing 4-8            60 deg: 2 points (first at 2 flips; 5-7; 40000 states, CAP) | 2 points (first at 1 flips; 4-8 or 5-7; 40000 states, CAP) | 2 points (first at 2 flips; 5-7; 40000 states, CAP); same fewest True, same kinds False
+  FAIL D1 crossing 4-8
+crossing 4-11          120 deg: 2 points (first at 2 flips; 5-7; 40000 states, CAP) | 2 points (first at 1 flips; 5-7; 40000 states, CAP) | 2 points (first at 2 flips; 5-7; 40000 states, CAP); same fewest True, same kinds True
+crossing 5-7           120 deg: 2 points (first at 2 flips; 5-7; 40000 states, CAP) | 2 points (first at 2 flips; 5-7; 40000 states, CAP) | 2 points (first at 2 flips; 5-7; 40000 states, CAP); same fewest True, same kinds True
+crossing 5-8           120 deg: 2 points (first at 2 flips; 5-7; 40000 states, CAP) | 2 points (first at 2 flips; 5-7; 40000 states, CAP) | 4 points (first at 0 flips; 5-5-7-7; 40000 states, CAP); same fewest False, same kinds False
+  FAIL D1 crossing 5-8
+  FAIL D2 crossing 5-8
+crossing 5-9            60 deg: 2 points (first at 1 flips; 4-8 or 5-7; 40000 states, CAP) | 2 points (first at 2 flips; 5-7; 40000 states, CAP) | 2 points (first at 2 flips; 4-8 or 5-7; 40000 states, CAP); same fewest True, same kinds False
+  FAIL D1 crossing 5-9
+crossing 5-10          120 deg: 2 points (first at 1 flips; 5-7; 40000 states, CAP) | 2 points (first at 2 flips; 5-7; 40000 states, CAP) | 2 points (first at 2 flips; 5-7; 40000 states, CAP); same fewest True, same kinds True
+crossing 5-11           60 deg: 2 points (first at 1 flips; 4-8 or 5-7; 40000 states, CAP) | 2 points (first at 1 flips; 4-8 or 5-7; 40000 states, CAP) | 2 points (first at 1 flips; 4-8 or 5-7; 40000 states, CAP); same fewest True, same kinds True
+crossing 6-7            60 deg: 2 points (first at 1 flips; 5-7; 40000 states, CAP) | 2 points (first at 1 flips; 5-7; 40000 states, CAP) | 2 points (first at 1 flips; 5-7; 40000 states, CAP); same fewest True, same kinds True
+crossing 6-8            60 deg: 2 points (first at 1 flips; 4-8 or 5-7; 40000 states, CAP) | 2 points (first at 1 flips; 4-8 or 5-7; 40000 states, CAP) | 2 points (first at 1 flips; 4-8 or 5-7; 40000 states, CAP); same fewest True, same kinds True
+crossing 6-9           120 deg: 2 points (first at 1 flips; 5-7; 40000 states, CAP) | 2 points (first at 2 flips; 5-7; 40000 states, CAP) | 2 points (first at 2 flips; 5-7; 40000 states, CAP); same fewest True, same kinds True
+crossing 6-10           60 deg: 2 points (first at 1 flips; 4-8 or 5-7; 40000 states, CAP) | 2 points (first at 2 flips; 5-7; 40000 states, CAP) | 2 points (first at 2 flips; 4-8 or 5-7; 40000 states, CAP); same fewest True, same kinds False
+  FAIL D1 crossing 6-10
+crossing 6-11          120 deg: 2 points (first at 2 flips; 5-7; 40000 states, CAP) | 2 points (first at 2 flips; 5-7; 40000 states, CAP) | 4 points (first at 0 flips; 5-5-7-7; 40000 states, CAP); same fewest False, same kinds False
+  FAIL D1 crossing 6-11
+  FAIL D2 crossing 6-11
+crossing 7-8           120 deg: 2 points (first at 2 flips; 5-7; 40000 states, CAP) | 2 points (first at 1 flips; 5-7; 40000 states, CAP) | 2 points (first at 2 flips; 5-7; 40000 states, CAP); same fewest True, same kinds True
+crossing 7-11           60 deg: 2 points (first at 2 flips; 5-7; 40000 states, CAP) | 2 points (first at 1 flips; 4-8 or 5-7; 40000 states, CAP) | 2 points (first at 2 flips; 5-7; 40000 states, CAP); same fewest True, same kinds False
+  FAIL D1 crossing 7-11
+crossing 8-9            60 deg: 2 points (first at 1 flips; 5-7; 40000 states, CAP) | 2 points (first at 1 flips; 5-7; 40000 states, CAP) | 2 points (first at 1 flips; 5-7; 40000 states, CAP); same fewest True, same kinds True
+crossing 8-10          120 deg: 2 points (first at 2 flips; 5-7; 40000 states, CAP) | 2 points (first at 2 flips; 5-7; 40000 states, CAP) | 2 points (first at 2 flips; 5-7; 40000 states, CAP); same fewest True, same kinds True
+crossing 9-11          120 deg: 2 points (first at 2 flips; 5-7; 40000 states, CAP) | 2 points (first at 2 flips; 5-7; 40000 states, CAP) | 2 points (first at 2 flips; 5-7; 40000 states, CAP); same fewest True, same kinds True
+crossing 10-11          60 deg: 2 points (first at 1 flips; 5-7; 40000 states, CAP) | 2 points (first at 1 flips; 5-7; 40000 states, CAP) | 2 points (first at 1 flips; 5-7; 40000 states, CAP); same fewest True, same kinds True
+head on rows -2        180 deg: 4 points (first at 0 flips; 5-5-7-7; 40000 states, CAP) | 4 points (first at 0 flips; 5-5-7-7; 40000 states, CAP) | 4 points (first at 0 flips; 5-5-7-7; 40000 states, CAP); same fewest True, same kinds True
+  FAIL D2 head on rows -2
+head on rows -1        180 deg: 3 points (first at 1 flips; 5-5-8; 40000 states, CAP) | 3 points (first at 1 flips; 5-5-8; 40000 states, CAP) | 3 points (first at 1 flips; 5-5-8; 40000 states, CAP); same fewest True, same kinds True
+  FAIL D2 head on rows -1
+head on rows 1         180 deg: 3 points (first at 1 flips; 4-7-7; 40000 states, CAP) | 3 points (first at 1 flips; 4-7-7; 40000 states, CAP) | 3 points (first at 1 flips; 4-7-7; 40000 states, CAP); same fewest True, same kinds True
+  FAIL D2 head on rows 1
+head on rows 2         180 deg: 3 points (first at 2 flips; 3-7-8; 40000 states, CAP) | 3 points (first at 2 flips; 3-7-8; 40000 states, CAP) | 3 points (first at 2 flips; 3-7-8; 40000 states, CAP); same fewest True, same kinds True
+  FAIL D2 head on rows 2
+head on rows -2        180 deg: 3 points (first at 2 flips; 3-7-8; 40000 states, CAP) | 3 points (first at 2 flips; 3-7-8; 40000 states, CAP) | 3 points (first at 2 flips; 3-7-8; 40000 states, CAP); same fewest True, same kinds True
+  FAIL D2 head on rows -2
+head on rows -1        180 deg: 3 points (first at 1 flips; 4-7-7; 40000 states, CAP) | 3 points (first at 1 flips; 4-7-7; 40000 states, CAP) | 3 points (first at 1 flips; 4-7-7; 40000 states, CAP); same fewest True, same kinds True
+  FAIL D2 head on rows -1
+head on rows 1         180 deg: 3 points (first at 1 flips; 5-5-8; 40000 states, CAP) | 3 points (first at 1 flips; 5-5-8; 40000 states, CAP) | 3 points (first at 1 flips; 5-5-8; 40000 states, CAP); same fewest True, same kinds True
+  FAIL D2 head on rows 1
+head on rows 2         180 deg: 4 points (first at 0 flips; 5-5-5-9 or 5-5-7-7; 40000 states, CAP) | 4 points (first at 0 flips; 5-5-5-9 or 5-5-7-7; 40000 states, CAP) | 4 points (first at 0 flips; 5-5-5-9 or 5-5-7-7; 40000 states, CAP); same fewest True, same kinds True
+  FAIL D2 head on rows 2
+side by side rows -2     0 deg: 4 points (first at 0 flips; 4-5-7-8 or 5-5-7-7; 40000 states, CAP) | 4 points (first at 0 flips; 4-5-7-8 or 5-5-7-7; 40000 states, CAP) | 4 points (first at 0 flips; 4-5-7-8 or 5-5-7-7; 40000 states, CAP); same fewest True, same kinds True
+  FAIL D2 side by side rows -2
+side by side rows 2      0 deg: 4 points (first at 0 flips; 4-5-7-8 or 5-5-7-7; 40000 states, CAP) | 4 points (first at 0 flips; 4-5-7-8 or 5-5-7-7; 40000 states, CAP) | 4 points (first at 0 flips; 4-5-7-8 or 5-5-7-7; 40000 states, CAP); same fewest True, same kinds True
+  FAIL D2 side by side rows 2
+side by side rows -2     0 deg: 4 points (first at 0 flips; 3-5-8-8 or 5-5-7-7; 40000 states, CAP) | 4 points (first at 0 flips; 3-5-8-8 or 5-5-7-7; 40000 states, CAP) | 4 points (first at 0 flips; 3-5-8-8 or 5-5-7-7; 40000 states, CAP); same fewest True, same kinds True
+  FAIL D2 side by side rows -2
+side by side rows 2      0 deg: 4 points (first at 0 flips; 3-5-8-8 or 5-5-7-7; 40000 states, CAP) | 4 points (first at 0 flips; 3-5-8-8 or 5-5-7-7; 40000 states, CAP) | 4 points (first at 0 flips; 3-5-8-8 or 5-5-7-7; 40000 states, CAP); same fewest True, same kinds True
+  FAIL D2 side by side rows 2
+side by side rows -2     0 deg: 4 points (first at 0 flips; 3-5-8-8 or 5-5-7-7; 40000 states, CAP) | 4 points (first at 0 flips; 3-5-8-8 or 5-5-7-7; 40000 states, CAP) | 4 points (first at 0 flips; 3-5-8-8 or 5-5-7-7; 40000 states, CAP); same fewest True, same kinds True
+  FAIL D2 side by side rows -2
+side by side rows 2      0 deg: 4 points (first at 0 flips; 3-5-8-8 or 5-5-7-7; 40000 states, CAP) | 4 points (first at 0 flips; 3-5-8-8 or 5-5-7-7; 40000 states, CAP) | 4 points (first at 0 flips; 3-5-8-8 or 5-5-7-7; 40000 states, CAP); same fewest True, same kinds True
+  FAIL D2 side by side rows 2
+side by side rows -2     0 deg: 4 points (first at 0 flips; 4-5-7-8 or 5-5-7-7; 40000 states, CAP) | 4 points (first at 0 flips; 4-5-7-8 or 5-5-7-7; 40000 states, CAP) | 4 points (first at 0 flips; 4-5-7-8 or 5-5-7-7; 40000 states, CAP); same fewest True, same kinds True
+  FAIL D2 side by side rows -2
+side by side rows 2      0 deg: 4 points (first at 0 flips; 4-5-7-8 or 5-5-7-7; 40000 states, CAP) | 4 points (first at 0 flips; 4-5-7-8 or 5-5-7-7; 40000 states, CAP) | 4 points (first at 0 flips; 4-5-7-8 or 5-5-7-7; 40000 states, CAP); same fewest True, same kinds True
+  FAIL D2 side by side rows 2
+head on rows -2        180 deg: 4 points (first at 0 flips; 5-5-7-7; 40000 states, CAP) | 4 points (first at 0 flips; 5-5-7-7; 40000 states, CAP) | 4 points (first at 0 flips; 5-5-7-7; 40000 states, CAP); same fewest True, same kinds True
+  FAIL D2 head on rows -2
+head on rows -1        180 deg: 3 points (first at 1 flips; 5-5-8; 40000 states, CAP) | 3 points (first at 1 flips; 5-5-8; 40000 states, CAP) | 3 points (first at 1 flips; 5-5-8; 40000 states, CAP); same fewest True, same kinds True
+  FAIL D2 head on rows -1
+head on rows 1         180 deg: 3 points (first at 1 flips; 4-7-7; 40000 states, CAP) | 3 points (first at 1 flips; 4-7-7; 40000 states, CAP) | 3 points (first at 1 flips; 4-7-7; 40000 states, CAP); same fewest True, same kinds True
+  FAIL D2 head on rows 1
+head on rows 2         180 deg: 3 points (first at 2 flips; 3-7-8; 40000 states, CAP) | 3 points (first at 2 flips; 3-7-8; 40000 states, CAP) | 3 points (first at 2 flips; 3-7-8; 40000 states, CAP); same fewest True, same kinds True
+  FAIL D2 head on rows 2
+head on rows -2        180 deg: 3 points (first at 2 flips; 3-7-8; 40000 states, CAP) | 3 points (first at 2 flips; 3-7-8; 40000 states, CAP) | 3 points (first at 2 flips; 3-7-8; 40000 states, CAP); same fewest True, same kinds True
+  FAIL D2 head on rows -2
+head on rows -1        180 deg: 3 points (first at 1 flips; 4-7-7; 40000 states, CAP) | 3 points (first at 1 flips; 4-7-7; 40000 states, CAP) | 3 points (first at 1 flips; 4-7-7; 40000 states, CAP); same fewest True, same kinds True
+  FAIL D2 head on rows -1
+head on rows 1         180 deg: 3 points (first at 1 flips; 5-5-8; 40000 states, CAP) | 3 points (first at 1 flips; 5-5-8; 40000 states, CAP) | 3 points (first at 1 flips; 5-5-8; 40000 states, CAP); same fewest True, same kinds True
+  FAIL D2 head on rows 1
+head on rows 2         180 deg: 4 points (first at 0 flips; 5-5-5-9 or 5-5-7-7; 40000 states, CAP) | 4 points (first at 0 flips; 5-5-5-9 or 5-5-7-7; 40000 states, CAP) | 4 points (first at 0 flips; 5-5-5-9 or 5-5-7-7; 40000 states, CAP); same fewest True, same kinds True
+  FAIL D2 head on rows 2
+side by side rows -2     0 deg: 4 points (first at 0 flips; 4-5-7-8 or 5-5-7-7; 40000 states, CAP) | 4 points (first at 0 flips; 4-5-7-8 or 5-5-7-7; 40000 states, CAP) | 4 points (first at 0 flips; 4-5-7-8 or 5-5-7-7; 40000 states, CAP); same fewest True, same kinds True
+  FAIL D2 side by side rows -2
+side by side rows 2      0 deg: 4 points (first at 0 flips; 4-5-7-8 or 5-5-7-7; 40000 states, CAP) | 4 points (first at 0 flips; 4-5-7-8 or 5-5-7-7; 40000 states, CAP) | 4 points (first at 0 flips; 4-5-7-8 or 5-5-7-7; 40000 states, CAP); same fewest True, same kinds True
+  FAIL D2 side by side rows 2
+side by side rows -2     0 deg: 4 points (first at 0 flips; 3-5-8-8 or 5-5-7-7; 40000 states, CAP) | 4 points (first at 0 flips; 3-5-8-8 or 5-5-7-7; 40000 states, CAP) | 4 points (first at 0 flips; 3-5-8-8 or 5-5-7-7; 40000 states, CAP); same fewest True, same kinds True
+  FAIL D2 side by side rows -2
+side by side rows 2      0 deg: 4 points (first at 0 flips; 3-5-8-8 or 5-5-7-7; 40000 states, CAP) | 4 points (first at 0 flips; 3-5-8-8 or 5-5-7-7; 40000 states, CAP) | 4 points (first at 0 flips; 3-5-8-8 or 5-5-7-7; 40000 states, CAP); same fewest True, same kinds True
+  FAIL D2 side by side rows 2
+side by side rows -2     0 deg: 4 points (first at 0 flips; 3-5-8-8 or 5-5-7-7; 40000 states, CAP) | 4 points (first at 0 flips; 3-5-8-8 or 5-5-7-7; 40000 states, CAP) | 4 points (first at 0 flips; 3-5-8-8 or 5-5-7-7; 40000 states, CAP); same fewest True, same kinds True
+  FAIL D2 side by side rows -2
+side by side rows 2      0 deg: 4 points (first at 0 flips; 3-5-8-8 or 5-5-7-7; 40000 states, CAP) | 4 points (first at 0 flips; 3-5-8-8 or 5-5-7-7; 40000 states, CAP) | 4 points (first at 0 flips; 3-5-8-8 or 5-5-7-7; 40000 states, CAP); same fewest True, same kinds True
+  FAIL D2 side by side rows 2
+side by side rows -2     0 deg: 4 points (first at 0 flips; 4-5-7-8 or 5-5-7-7; 40000 states, CAP) | 4 points (first at 0 flips; 4-5-7-8 or 5-5-7-7; 40000 states, CAP) | 4 points (first at 0 flips; 4-5-7-8 or 5-5-7-7; 40000 states, CAP); same fewest True, same kinds True
+  FAIL D2 side by side rows -2
+side by side rows 2      0 deg: 4 points (first at 0 flips; 4-5-7-8 or 5-5-7-7; 40000 states, CAP) | 4 points (first at 0 flips; 4-5-7-8 or 5-5-7-7; 40000 states, CAP) | 4 points (first at 0 flips; 4-5-7-8 or 5-5-7-7; 40000 states, CAP); same fewest True, same kinds True
+  FAIL D2 side by side rows 2
+head on rows -2        180 deg: 4 points (first at 0 flips; 5-5-7-7; 40000 states, CAP) | 4 points (first at 0 flips; 5-5-7-7; 40000 states, CAP) | 4 points (first at 0 flips; 5-5-7-7; 40000 states, CAP); same fewest True, same kinds True
+  FAIL D2 head on rows -2
+head on rows -1        180 deg: 3 points (first at 1 flips; 5-5-8; 40000 states, CAP) | 3 points (first at 1 flips; 5-5-8; 40000 states, CAP) | 3 points (first at 1 flips; 5-5-8; 40000 states, CAP); same fewest True, same kinds True
+  FAIL D2 head on rows -1
+head on rows 1         180 deg: 3 points (first at 1 flips; 4-7-7; 40000 states, CAP) | 3 points (first at 1 flips; 4-7-7; 40000 states, CAP) | 3 points (first at 1 flips; 4-7-7; 40000 states, CAP); same fewest True, same kinds True
+  FAIL D2 head on rows 1
+head on rows 2         180 deg: 3 points (first at 2 flips; 3-7-8; 40000 states, CAP) | 3 points (first at 2 flips; 3-7-8; 40000 states, CAP) | 3 points (first at 2 flips; 3-7-8; 40000 states, CAP); same fewest True, same kinds True
+  FAIL D2 head on rows 2
+head on rows -2        180 deg: 3 points (first at 2 flips; 3-7-8; 40000 states, CAP) | 3 points (first at 2 flips; 3-7-8; 40000 states, CAP) | 3 points (first at 2 flips; 3-7-8; 40000 states, CAP); same fewest True, same kinds True
+  FAIL D2 head on rows -2
+head on rows -1        180 deg: 3 points (first at 1 flips; 4-7-7; 40000 states, CAP) | 3 points (first at 1 flips; 4-7-7; 40000 states, CAP) | 3 points (first at 1 flips; 4-7-7; 40000 states, CAP); same fewest True, same kinds True
+  FAIL D2 head on rows -1
+head on rows 1         180 deg: 3 points (first at 1 flips; 5-5-8; 40000 states, CAP) | 3 points (first at 1 flips; 5-5-8; 40000 states, CAP) | 3 points (first at 1 flips; 5-5-8; 40000 states, CAP); same fewest True, same kinds True
+  FAIL D2 head on rows 1
+head on rows 2         180 deg: 4 points (first at 0 flips; 5-5-5-9 or 5-5-7-7; 40000 states, CAP) | 4 points (first at 0 flips; 5-5-5-9 or 5-5-7-7; 40000 states, CAP) | 4 points (first at 0 flips; 5-5-5-9 or 5-5-7-7; 40000 states, CAP); same fewest True, same kinds True
+  FAIL D2 head on rows 2
+side by side rows -2     0 deg: 4 points (first at 0 flips; 4-5-7-8 or 5-5-7-7; 40000 states, CAP) | 4 points (first at 0 flips; 4-5-7-8 or 5-5-7-7; 40000 states, CAP) | 4 points (first at 0 flips; 4-5-7-8 or 5-5-7-7; 40000 states, CAP); same fewest True, same kinds True
+  FAIL D2 side by side rows -2
+side by side rows 2      0 deg: 4 points (first at 0 flips; 4-5-7-8 or 5-5-7-7; 40000 states, CAP) | 4 points (first at 0 flips; 4-5-7-8 or 5-5-7-7; 40000 states, CAP) | 4 points (first at 0 flips; 4-5-7-8 or 5-5-7-7; 40000 states, CAP); same fewest True, same kinds True
+  FAIL D2 side by side rows 2
+side by side rows -2     0 deg: 4 points (first at 0 flips; 3-5-8-8 or 5-5-7-7; 40000 states, CAP) | 4 points (first at 0 flips; 3-5-8-8 or 5-5-7-7; 40000 states, CAP) | 4 points (first at 0 flips; 3-5-8-8 or 5-5-7-7; 40000 states, CAP); same fewest True, same kinds True
+  FAIL D2 side by side rows -2
+side by side rows 2      0 deg: 4 points (first at 0 flips; 3-5-8-8 or 5-5-7-7; 40000 states, CAP) | 4 points (first at 0 flips; 3-5-8-8 or 5-5-7-7; 40000 states, CAP) | 4 points (first at 0 flips; 3-5-8-8 or 5-5-7-7; 40000 states, CAP); same fewest True, same kinds True
+  FAIL D2 side by side rows 2
+side by side rows -2     0 deg: 4 points (first at 0 flips; 3-5-8-8 or 5-5-7-7; 40000 states, CAP) | 4 points (first at 0 flips; 3-5-8-8 or 5-5-7-7; 40000 states, CAP) | 4 points (first at 0 flips; 3-5-8-8 or 5-5-7-7; 40000 states, CAP); same fewest True, same kinds True
+  FAIL D2 side by side rows -2
+side by side rows 2      0 deg: 4 points (first at 0 flips; 3-5-8-8 or 5-5-7-7; 40000 states, CAP) | 4 points (first at 0 flips; 3-5-8-8 or 5-5-7-7; 40000 states, CAP) | 4 points (first at 0 flips; 3-5-8-8 or 5-5-7-7; 40000 states, CAP); same fewest True, same kinds True
+  FAIL D2 side by side rows 2
+side by side rows -2     0 deg: 4 points (first at 0 flips; 4-5-7-8 or 5-5-7-7; 40000 states, CAP) | 4 points (first at 0 flips; 4-5-7-8 or 5-5-7-7; 40000 states, CAP) | 4 points (first at 0 flips; 4-5-7-8 or 5-5-7-7; 40000 states, CAP); same fewest True, same kinds True
+  FAIL D2 side by side rows -2
+side by side rows 2      0 deg: 4 points (first at 0 flips; 4-5-7-8 or 5-5-7-7; 40000 states, CAP) | 4 points (first at 0 flips; 4-5-7-8 or 5-5-7-7; 40000 states, CAP) | 4 points (first at 0 flips; 4-5-7-8 or 5-5-7-7; 40000 states, CAP); same fewest True, same kinds True
+  FAIL D2 side by side rows 2
+
+Tally (runs are meetings times orders that met):
+  crossing 60 degrees: {'meetings': 24, 'fewest 2': 72, 'capped': 72, 'orders agree': 12}
+  crossing 120 degrees: {'meetings': 24, 'fewest 2': 66, 'capped': 72, 'orders agree': 18, 'fewest 4': 6}
+  head 180 degrees: {'meetings': 24, 'fewest 4': 18, 'capped': 72, 'orders agree': 24, 'fewest 3': 54}
+  side 0 degrees: {'meetings': 24, 'fewest 4': 72, 'capped': 72, 'orders agree': 24}
+time 854 s
+
+D0: held
+D1: FAILED
+D2: FAILED
