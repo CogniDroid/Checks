@@ -1,0 +1,11 @@
+P0 one triangle: 48 cases (6 sign patterns x 8 middles), flat with its pieces keeping the rule not the same as (i): 0
+P1/P2 from the field, level 0 (torus 3 x 3): chains 3, their lengths {6: 3}, all even True; flat steps by the rule 8, by search 8, the same True
+P1/P2 from the field of section 3, level 1 (torus 3 x 3): chains 12, their lengths {6: 12}, all even True; flat steps by the rule 4096, by search 4096, the same True
+P1/P2 from a flat step of the field, level 1 (torus 3 x 3): chains 6, their lengths {10: 3, 14: 3}, all even True; flat steps by the rule 64, by search 64, the same True
+P3 torus 3 x 3 to level 5: level 1: chains 3, rule kept True, flat one level in True; level 2: chains 6, rule kept True, flat one level in True; level 3: chains 14, rule kept True, flat one level in True; level 4: chains 38, rule kept True, flat one level in True; level 5: chains 142, rule kept True, flat one level in True; triangles of levels 0-4 read at level 5: 6138, not nothing 0
+P3 torus 6 x 3 to level 4: level 1: chains 6, rule kept True, flat one level in True; level 2: chains 12, rule kept True, flat one level in True; level 3: chains 32, rule kept True, flat one level in True; level 4: chains 88, rule kept True, flat one level in True; triangles of levels 0-3 read at level 4: 3060, not nothing 0
+
+P0: held
+P1: held
+P2: held
+P3: held

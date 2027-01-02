@@ -1,0 +1,12 @@
+torus 3 x 3, levels 1-2: S1 True, recounted: 0 off; S2 True, recounted: 0 off; S3 True, recounted: 0 off, steady as S2: True; S4 True, recounted: 0 off (0 s)
+torus 3 x 3, levels 1-3: S1 True, recounted: 0 off; S2 True, recounted: 0 off; S3 True, recounted: 0 off, steady as S2: True; S4 True, recounted: 0 off (0 s)
+torus 3 x 3, levels 1-4: S1 True, recounted: 0 off; S2 True, recounted: 0 off; S3 True, recounted: 0 off, steady as S2: True; S4 True, recounted: 0 off (1 s)
+torus 6 x 3, levels 1-2: S1 True, recounted: 0 off; S2 True, recounted: 0 off; S3 True, recounted: 0 off, steady as S2: True; S4 True, recounted: 0 off (0 s)
+torus 6 x 3, levels 1-3: S1 True, recounted: 0 off; S2 True, recounted: 0 off; S3 True, recounted: 0 off, steady as S2: True; S4 True, recounted: 0 off (0 s)
+S5 the field at every level, torus 3 x 3: readings o_t R_k of level-0 triangles by level [(0, 1), (1, 2), (2, 4), (3, 8)]
+
+S1: held
+S2: held
+S3: held
+S4: held
+S5: held
