@@ -1,0 +1,15 @@
+W0 nesting failures (levels 1-5, both fields) 0; corners not given their sign at level 1 0
+W1 small triangles checked (levels 1-5) 47008; not read opposite by the two layers 0
+W1 by (level, facing, solid reading, dotted reading): {(1, 'd', -1, 1): 144, (1, 'u', 1, -1): 144, (2, 'd', -1, 1): 576, (2, 'u', 1, -1): 576, (3, 'd', -1, 1): 2304, (3, 'u', 1, -1): 2304, (4, 'd', -1, 1): 4096, (4, 'u', 1, -1): 4096, (5, 'd', -1, 1): 16384, (5, 'u', 1, -1): 16384}
+W2 coarse triangles checked (levels 1-4) 272; not as predicted 0
+W2 by (level, layer, facing, own curvature, own reading, other reading, one field): {(1, 'dotted', 'd', 1, 2, -2, -2): 21, (1, 'dotted', 'u', -1, -2, 2, 2): 21, (1, 'solid', 'd', -1, -2, 2, -2): 27, (1, 'solid', 'u', 1, 2, -2, 2): 27, (2, 'dotted', 'd', 1, 4, -4, -4): 21, (2, 'dotted', 'u', -1, -4, 4, 4): 21, (2, 'solid', 'd', -1, -4, 4, -4): 27, (2, 'solid', 'u', 1, 4, -4, 4): 27, (3, 'dotted', 'd', 1, 8, -8, -8): 8, (3, 'dotted', 'u', -1, -8, 8, 8): 8, (3, 'solid', 'd', -1, -8, 8, -8): 12, (3, 'solid', 'u', 1, 8, -8, 8): 12, (4, 'dotted', 'd', 1, 16, -16, -16): 8, (4, 'dotted', 'u', -1, -16, 16, 16): 8, (4, 'solid', 'd', -1, -16, 16, -16): 12, (4, 'solid', 'u', 1, 16, -16, 16): 12}
+W3 overlapping pairs 216; shared pieces not adding up to nothing in each reading, or totals off, 0
+W4 sides checked at level 1 1224; not bent oppositely by the two readings 0; angles not 60 degrees with both readings added (levels 1-5) 0
+W5 coarse triangles whose one-field reading is not as predicted 0
+
+W0: held
+W1: held
+W2: held
+W3: held
+W4: held
+W5: held
