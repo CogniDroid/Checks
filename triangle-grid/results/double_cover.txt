@@ -1,0 +1,52 @@
+B0 the bijection, on surfaces built again
+  torus n=3 s=0 m=3: 9 points, Euler 0, two colours True; cover: 18 points, Euler 0, 2 part(s); attracted on S True (42); reversed fused on the cover True (42)
+  torus n=4 s=1 m=2: 8 points, Euler 0, two colours True; cover: 16 points, Euler 0, 2 part(s); attracted on S True (6); reversed fused on the cover True (6)
+  torus n=3 s=1 m=3: 9 points, Euler 0, two colours True; cover: 18 points, Euler 0, 2 part(s); attracted on S True (18); reversed fused on the cover True (18)
+  torus n=5 s=1 m=2: 10 points, Euler 0, two colours True; cover: 20 points, Euler 0, 2 part(s); attracted on S True (32); reversed fused on the cover True (32)
+  torus n=4 s=2 m=4: 16 points, Euler 0, two colours True; cover: 32 points, Euler 0, 2 part(s); attracted on S True (314); reversed fused on the cover True (314)
+  octahedron cut 4 per face: 18 points, Euler 2, two colours True; cover: 36 points, Euler 4, 2 part(s); attracted on S True (1152); reversed fused on the cover True (1152)
+  octahedron cut 9 per face: 38 points, Euler 2, two colours True; cover: 76 points, Euler 4, 2 part(s); attracted on S True; reversed fused on the cover True
+  Klein (I) t=3 k=2: 12 points, Euler 0, two colours False; cover: 24 points, Euler 0, 1 part(s); attracted on S True (44); reversed fused on the cover True (44)
+  Klein (I) t=3 k=3: 18 points, Euler 0, two colours False; cover: 36 points, Euler 0, 1 part(s); attracted on S True (136); reversed fused on the cover True (136)
+  Klein (I) t=4 k=2: 16 points, Euler 0, two colours False; cover: 32 points, Euler 0, 1 part(s); attracted on S True (400); reversed fused on the cover True (400)
+  Klein (I) t=4 k=3: 24 points, Euler 0, two colours False; cover: 48 points, Euler 0, 1 part(s); attracted on S True; reversed fused on the cover True
+  Klein (II) n=3 h=2: 12 points, Euler 0, two colours True; cover: 24 points, Euler 0, 2 part(s); attracted on S True (84); reversed fused on the cover True (84)
+  Klein (II) n=4 h=2: 16 points, Euler 0, two colours True; cover: 32 points, Euler 0, 2 part(s); attracted on S True (170); reversed fused on the cover True (170)
+  Klein (II) n=5 h=2: 20 points, Euler 0, two colours True; cover: 40 points, Euler 0, 2 part(s); attracted on S True (850); reversed fused on the cover True (850)
+  projective plane from the octahedron cut 4 per face: 9 points, Euler 1, two colours False; cover: 18 points, Euler 2, 1 part(s); attracted on S False (0); reversed fused on the cover False (0)
+  projective plane from the octahedron cut 9 per face: 19 points, Euler 1, two colours False; cover: 38 points, Euler 2, 1 part(s); attracted on S False (0); reversed fused on the cover False (0)
+  projective plane from the octahedron cut 16 per face: 33 points, Euler 1, two colours False; cover: 66 points, Euler 2, 1 part(s); attracted on S False; reversed fused on the cover False
+  one-sided surface on K4,4,4: 12 points, Euler -4, two colours False; cover: 24 points, Euler -8, 1 part(s); attracted on S False (0); reversed fused on the cover False (0)
+  two-sided surface on K4,4,4: 12 points, Euler -4, two colours True; cover: 24 points, Euler -8, 2 part(s); attracted on S True (90); reversed fused on the cover True (90)
+
+B1 double pyramids on a 2k-gon
+  double pyramid k=2: 6 points, Euler 2, every edge in two True, opposite-point map a symmetry True, counts even True, two colours True; fused signs reversed by it: False (0)
+  double pyramid k=3: 8 points, Euler 2, every edge in two True, opposite-point map a symmetry True, counts even True, two colours True; fused signs reversed by it: True (4)
+  double pyramid k=4: 10 points, Euler 2, every edge in two True, opposite-point map a symmetry True, counts even True, two colours True; fused signs reversed by it: False (0)
+  double pyramid k=5: 12 points, Euler 2, every edge in two True, opposite-point map a symmetry True, counts even True, two colours True; fused signs reversed by it: True (4)
+  double pyramid k=6: 14 points, Euler 2, every edge in two True, opposite-point map a symmetry True, counts even True, two colours True; fused signs reversed by it: False (0)
+  double pyramid k=7: 16 points, Euler 2, every edge in two True, opposite-point map a symmetry True, counts even True, two colours True; fused signs reversed by it: True (4)
+
+B2 octahedra cut f*f per face
+  octahedron f=1: 6 points, Euler 2, every edge in two True, opposite-point map a symmetry True, counts even True, two colours True; fused signs reversed by it: False (0)
+  octahedron f=2: 18 points, Euler 2, every edge in two True, opposite-point map a symmetry True, counts even True, two colours True; fused signs reversed by it: False (0)
+  octahedron f=3: 38 points, Euler 2, every edge in two True, opposite-point map a symmetry True, counts even True, two colours True; fused signs reversed by it: False (0)
+  octahedron f=4: 66 points, Euler 2, every edge in two True, opposite-point map a symmetry True, counts even True, two colours True; fused signs reversed by it: False
+
+B3 double pyramids with faces cut f*f
+  double pyramid k=2 cut f=2: 18 points, Euler 2, every edge in two True, opposite-point map a symmetry True, counts even True, two colours True; fused signs reversed by it: False (0)
+  double pyramid k=2 cut f=3: 38 points, Euler 2, every edge in two True, opposite-point map a symmetry True, counts even True, two colours True; fused signs reversed by it: False (0)
+  double pyramid k=3 cut f=2: 26 points, Euler 2, every edge in two True, opposite-point map a symmetry True, counts even True, two colours True; fused signs reversed by it: True (104)
+  double pyramid k=3 cut f=3: 56 points, Euler 2, every edge in two True, opposite-point map a symmetry True, counts even True, two colours True; fused signs reversed by it: True
+  FAIL B3 k=3 f=3
+  double pyramid k=4 cut f=2: 34 points, Euler 2, every edge in two True, opposite-point map a symmetry True, counts even True, two colours True; fused signs reversed by it: False (0)
+  double pyramid k=4 cut f=3: 74 points, Euler 2, every edge in two True, opposite-point map a symmetry True, counts even True, two colours True; fused signs reversed by it: False
+  double pyramid k=5 cut f=2: 42 points, Euler 2, every edge in two True, opposite-point map a symmetry True, counts even True, two colours True; fused signs reversed by it: True (1048)
+  double pyramid k=5 cut f=3: 92 points, Euler 2, every edge in two True, opposite-point map a symmetry True, counts even True, two colours True; fused signs reversed by it: True
+  FAIL B3 k=5 f=3
+
+C0: held
+B0: held
+B1: held
+B2: held
+B3: FAILED

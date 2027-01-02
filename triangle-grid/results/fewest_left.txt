@@ -1,0 +1,143 @@
+F0 flat window: turn, shift, A, F = (0, (0, 0), 150, 150)
+F0 window with one fresh flip: (0, (0, 0), 150, 150)
+F0 after 200 random flips inside: (0, (0, 0), 150, 150)
+12 moving pairs found (expected 12)
+96 meetings (order: first moves first); search cap 300000 states
+crossing 0-1            60 deg: shift (1, -2), turn 0, walk does not close; fewest found 2 (5-7) in 1 flips; 60 states
+crossing 0-2           120 deg: shift (1, 0), turn 0, walk does not close; fewest found 2 (5-7) in 2 flips; 165 states
+crossing 0-4            60 deg: shift (2, -1), turn 0, walk does not close; fewest found 2 (5-7) in 2 flips; 115 states
+crossing 0-7           120 deg: shift (0, -1), turn 0, walk does not close; fewest found 2 (5-7) in 2 flips; 165 states
+crossing 0-8           120 deg: shift (1, 0), turn 0, walk does not close; fewest found 2 (5-7) in 1 flips; 60 states
+crossing 0-9            60 deg: shift (2, -1), turn 0, walk does not close; fewest found 2 (4-8) in 1 flips; 56 states
+crossing 0-10          120 deg: shift (0, -1), turn 0, walk does not close; fewest found 2 (5-7) in 2 flips; 206 states
+crossing 0-11           60 deg: shift (1, -2), turn 0, walk does not close; fewest found 2 (4-8) in 1 flips; 56 states
+crossing 1-3           120 deg: shift (-1, 0), turn 0, walk does not close; fewest found 2 (5-7) in 2 flips; 165 states
+crossing 1-4           120 deg: shift (1, -1), turn 0, walk does not close; fewest found 2 (5-7) in 2 flips; 206 states
+crossing 1-5            60 deg: shift (1, -2), turn 0, walk does not close; fewest found 2 (4-8) in 1 flips; 56 states
+crossing 1-6           120 deg: shift (-1, 0), turn 0, walk does not close; fewest found 2 (5-7) in 1 flips; 60 states
+crossing 1-7            60 deg: shift (-1, -1), turn 0, walk does not close; fewest found 2 (4-8) in 1 flips; 56 states
+crossing 1-9           120 deg: shift (1, -1), turn 0, walk does not close; fewest found 2 (5-7) in 2 flips; 165 states
+crossing 1-10           60 deg: shift (-1, -1), turn 0, walk does not close; fewest found 2 (5-7) in 2 flips; 115 states
+crossing 2-3            60 deg: shift (-1, 2), turn 0, walk does not close; fewest found 2 (5-7) in 1 flips; 60 states
+crossing 2-4            60 deg: shift (1, 1), turn 0, walk does not close; fewest found 2 (5-7) in 1 flips; 56 states
+crossing 2-5           120 deg: shift (1, 0), turn 0, walk does not close; fewest found 2 (5-7) in 1 flips; 60 states
+crossing 2-6            60 deg: shift (-1, 2), turn 0, walk does not close; fewest found 2 (5-7) in 1 flips; 56 states
+crossing 2-7           120 deg: shift (-1, 1), turn 0, walk does not close; fewest found 2 (5-7) in 2 flips; 194 states
+crossing 2-9            60 deg: shift (1, 1), turn 0, walk does not close; fewest found 2 (5-7) in 2 flips; 115 states
+crossing 2-10          120 deg: shift (-1, 1), turn 0, walk does not close; fewest found 2 (5-7) in 2 flips; 107 states
+crossing 3-4           120 deg: shift (0, 1), turn 0, walk does not close; fewest found 2 (5-7) in 2 flips; 107 states
+crossing 3-7            60 deg: shift (-2, 1), turn 0, walk does not close; fewest found 2 (5-7) in 2 flips; 115 states
+crossing 3-8            60 deg: shift (-1, 2), turn 0, walk does not close; fewest found 2 (5-7) in 1 flips; 56 states
+crossing 3-9           120 deg: shift (0, 1), turn 0, walk does not close; fewest found 2 (5-7) in 2 flips; 194 states
+crossing 3-10           60 deg: shift (-2, 1), turn 0, walk does not close; fewest found 2 (5-7) in 1 flips; 56 states
+crossing 3-11          120 deg: shift (-1, 0), turn 0, walk does not close; fewest found 2 (5-7) in 1 flips; 60 states
+crossing 4-5            60 deg: shift (2, -1), turn 0, walk does not close; fewest found 2 (5-7) in 1 flips; 60 states
+crossing 4-6           120 deg: shift (0, 1), turn 0, walk does not close; fewest found 2 (5-7) in 2 flips; 107 states
+crossing 4-8            60 deg: shift (1, 1), turn 0, walk does not close; fewest found 2 (5-7) in 2 flips; 115 states
+crossing 4-11          120 deg: shift (1, -1), turn 0, walk does not close; fewest found 2 (5-7) in 2 flips; 165 states
+crossing 5-7           120 deg: shift (0, -1), turn 0, walk does not close; fewest found 2 (5-7) in 2 flips; 165 states
+crossing 5-8           120 deg: shift (1, 0), turn 0, walk does not close; fewest found 2 (5-7) in 2 flips; 129 states
+crossing 5-9            60 deg: shift (2, -1), turn 0, walk does not close; fewest found 2 (4-8) in 1 flips; 56 states
+crossing 5-10          120 deg: shift (0, -1), turn 0, walk does not close; fewest found 2 (5-7) in 1 flips; 60 states
+crossing 5-11           60 deg: shift (1, -2), turn 0, walk does not close; fewest found 2 (4-8) in 1 flips; 56 states
+crossing 6-7            60 deg: shift (-2, 1), turn 0, walk does not close; fewest found 2 (5-7) in 1 flips; 60 states
+crossing 6-8            60 deg: shift (-1, 2), turn 0, walk does not close; fewest found 2 (5-7) in 1 flips; 56 states
+crossing 6-9           120 deg: shift (0, 1), turn 0, walk does not close; fewest found 2 (5-7) in 1 flips; 60 states
+crossing 6-10           60 deg: shift (-2, 1), turn 0, walk does not close; fewest found 2 (5-7) in 1 flips; 56 states
+crossing 6-11          120 deg: shift (-1, 0), turn 0, walk does not close; fewest found 2 (5-7) in 2 flips; 206 states
+crossing 7-8           120 deg: shift (-1, 1), turn 0, walk does not close; fewest found 2 (5-7) in 2 flips; 107 states
+crossing 7-11           60 deg: shift (-1, -1), turn 0, walk does not close; fewest found 2 (5-7) in 2 flips; 115 states
+crossing 8-9            60 deg: shift (1, 1), turn 0, walk does not close; fewest found 2 (5-7) in 1 flips; 60 states
+crossing 8-10          120 deg: shift (-1, 1), turn 0, walk does not close; fewest found 2 (5-7) in 2 flips; 107 states
+crossing 9-11          120 deg: shift (1, -1), turn 0, walk does not close; fewest found 2 (5-7) in 2 flips; 165 states
+crossing 10-11          60 deg: shift (-1, -1), turn 0, walk does not close; fewest found 2 (5-7) in 1 flips; 60 states
+head on rows -2        180 deg: shift (0, 0), turn 0, A - F = 4; fewest found 3 (4-5-9) in 5 flips; 5840 states
+head on rows -1        180 deg: shift (0, 0), turn 0, A - F = 2; fewest found 3 (5-5-8) in 1 flips; 55 states
+head on rows 1         180 deg: shift (0, 0), turn 0, A - F = -2; fewest found 3 (4-7-7) in 1 flips; 56 states
+head on rows 2         180 deg: shift (0, 0), turn 0, A - F = -4; fewest found 4 (5-5-7-7) in 0 flips; 300002 states
+  FAIL F2 head on rows 2
+head on rows -2        180 deg: shift (0, 0), turn 0, A - F = -4; fewest found 4 (5-5-7-7) in 0 flips; 300028 states
+  FAIL F2 head on rows -2
+head on rows -1        180 deg: shift (0, 0), turn 0, A - F = -2; fewest found 3 (4-7-7) in 1 flips; 56 states
+head on rows 1         180 deg: shift (0, 0), turn 0, A - F = 2; fewest found 3 (5-5-8) in 1 flips; 55 states
+head on rows 2         180 deg: shift (0, 0), turn 0, A - F = 4; fewest found 3 (4-5-9) in 3 flips; 3797 states
+side by side rows -2     0 deg: shift (2, -2), turn 0, walk does not close; fewest found 3 (5-5-8) in 4 flips; 300028 states
+  FAIL F4 side by side rows -2
+side by side rows 2      0 deg: shift (2, -2), turn 0, walk does not close; fewest found 3 (5-5-8) in 4 flips; 300013 states
+  FAIL F4 side by side rows 2
+side by side rows -2     0 deg: shift (0, -2), turn 0, walk does not close; fewest found 3 (5-5-8) in 3 flips; 300040 states
+  FAIL F4 side by side rows -2
+side by side rows 2      0 deg: shift (0, -2), turn 0, walk does not close; fewest found 3 (5-5-8) in 3 flips; 300041 states
+  FAIL F4 side by side rows 2
+side by side rows -2     0 deg: shift (0, 2), turn 0, walk does not close; fewest found 3 (5-5-8) in 3 flips; 300012 states
+  FAIL F4 side by side rows -2
+side by side rows 2      0 deg: shift (0, 2), turn 0, walk does not close; fewest found 3 (5-5-8) in 3 flips; 300020 states
+  FAIL F4 side by side rows 2
+side by side rows -2     0 deg: shift (-2, 2), turn 0, walk does not close; fewest found 3 (5-5-8) in 4 flips; 300032 states
+  FAIL F4 side by side rows -2
+side by side rows 2      0 deg: shift (-2, 2), turn 0, walk does not close; fewest found 3 (5-5-8) in 4 flips; 300006 states
+  FAIL F4 side by side rows 2
+head on rows -2        180 deg: shift (0, 0), turn 0, A - F = 4; fewest found 3 (4-5-9) in 5 flips; 5943 states
+head on rows -1        180 deg: shift (0, 0), turn 0, A - F = 2; fewest found 3 (5-5-8) in 1 flips; 55 states
+head on rows 1         180 deg: shift (0, 0), turn 0, A - F = -2; fewest found 3 (4-7-7) in 1 flips; 56 states
+head on rows 2         180 deg: shift (0, 0), turn 0, A - F = -4; fewest found 4 (5-5-7-7) in 0 flips; 300042 states
+  FAIL F2 head on rows 2
+head on rows -2        180 deg: shift (0, 0), turn 0, A - F = -4; fewest found 4 (5-5-7-7) in 0 flips; 300054 states
+  FAIL F2 head on rows -2
+head on rows -1        180 deg: shift (0, 0), turn 0, A - F = -2; fewest found 3 (4-7-7) in 1 flips; 56 states
+head on rows 1         180 deg: shift (0, 0), turn 0, A - F = 2; fewest found 3 (5-5-8) in 1 flips; 55 states
+head on rows 2         180 deg: shift (0, 0), turn 0, A - F = 4; fewest found 3 (4-5-9) in 3 flips; 3862 states
+side by side rows -2     0 deg: shift (2, 0), turn 0, walk does not close; fewest found 3 (5-5-8) in 4 flips; 300035 states
+  FAIL F4 side by side rows -2
+side by side rows 2      0 deg: shift (2, 0), turn 0, walk does not close; fewest found 3 (5-5-8) in 4 flips; 300017 states
+  FAIL F4 side by side rows 2
+side by side rows -2     0 deg: shift (2, -2), turn 0, walk does not close; fewest found 3 (5-5-8) in 3 flips; 300047 states
+  FAIL F4 side by side rows -2
+side by side rows 2      0 deg: shift (2, -2), turn 0, walk does not close; fewest found 3 (5-5-8) in 3 flips; 300039 states
+  FAIL F4 side by side rows 2
+side by side rows -2     0 deg: shift (-2, 2), turn 0, walk does not close; fewest found 3 (5-5-8) in 3 flips; 300046 states
+  FAIL F4 side by side rows -2
+side by side rows 2      0 deg: shift (-2, 2), turn 0, walk does not close; fewest found 3 (5-5-8) in 3 flips; 300012 states
+  FAIL F4 side by side rows 2
+side by side rows -2     0 deg: shift (-2, 0), turn 0, walk does not close; fewest found 3 (5-5-8) in 4 flips; 300000 states
+  FAIL F4 side by side rows -2
+side by side rows 2      0 deg: shift (-2, 0), turn 0, walk does not close; fewest found 3 (5-5-8) in 4 flips; 300038 states
+  FAIL F4 side by side rows 2
+head on rows -2        180 deg: shift (0, 0), turn 0, A - F = 4; fewest found 3 (4-5-9) in 5 flips; 5492 states
+head on rows -1        180 deg: shift (0, 0), turn 0, A - F = 2; fewest found 3 (5-5-8) in 1 flips; 55 states
+head on rows 1         180 deg: shift (0, 0), turn 0, A - F = -2; fewest found 3 (4-7-7) in 1 flips; 56 states
+head on rows 2         180 deg: shift (0, 0), turn 0, A - F = -4; fewest found 4 (5-5-7-7) in 0 flips; 300033 states
+  FAIL F2 head on rows 2
+head on rows -2        180 deg: shift (0, 0), turn 0, A - F = -4; fewest found 4 (5-5-7-7) in 0 flips; 300005 states
+  FAIL F2 head on rows -2
+head on rows -1        180 deg: shift (0, 0), turn 0, A - F = -2; fewest found 3 (4-7-7) in 1 flips; 56 states
+head on rows 1         180 deg: shift (0, 0), turn 0, A - F = 2; fewest found 3 (5-5-8) in 1 flips; 55 states
+head on rows 2         180 deg: shift (0, 0), turn 0, A - F = 4; fewest found 3 (4-5-9) in 3 flips; 3904 states
+side by side rows -2     0 deg: shift (0, 2), turn 0, walk does not close; fewest found 3 (5-5-8) in 4 flips; 300015 states
+  FAIL F4 side by side rows -2
+side by side rows 2      0 deg: shift (0, 2), turn 0, walk does not close; fewest found 3 (5-5-8) in 4 flips; 300030 states
+  FAIL F4 side by side rows 2
+side by side rows -2     0 deg: shift (2, 0), turn 0, walk does not close; fewest found 3 (5-5-8) in 3 flips; 300012 states
+  FAIL F4 side by side rows -2
+side by side rows 2      0 deg: shift (2, 0), turn 0, walk does not close; fewest found 3 (5-5-8) in 3 flips; 300039 states
+  FAIL F4 side by side rows 2
+side by side rows -2     0 deg: shift (-2, 0), turn 0, walk does not close; fewest found 3 (5-5-8) in 3 flips; 300032 states
+  FAIL F4 side by side rows -2
+side by side rows 2      0 deg: shift (-2, 0), turn 0, walk does not close; fewest found 3 (5-5-8) in 3 flips; 300046 states
+  FAIL F4 side by side rows 2
+side by side rows -2     0 deg: shift (0, -2), turn 0, walk does not close; fewest found 3 (5-5-8) in 4 flips; 300005 states
+  FAIL F4 side by side rows -2
+side by side rows 2      0 deg: shift (0, -2), turn 0, walk does not close; fewest found 3 (5-5-8) in 4 flips; 300030 states
+  FAIL F4 side by side rows 2
+
+Tally:
+  crossing 60 degrees: {'fewest 2': 24, 'kinds 4-8': 6, 'kinds 5-7': 18, 'meetings': 24, 'open walk': 24}
+  crossing 120 degrees: {'fewest 2': 24, 'kinds 5-7': 24, 'meetings': 24, 'open walk': 24}
+  head on 180 degrees: {'A-F -2': 6, 'A-F -4': 6, 'A-F 2': 6, 'A-F 4': 6, 'fewest 3': 18, 'fewest 4': 6, 'kinds 4-5-9': 6, 'kinds 4-7-7': 6, 'kinds 5-5-7-7': 6, 'kinds 5-5-8': 6, 'meetings': 24}
+  side by side 0 degrees: {'fewest 3': 24, 'kinds 5-5-8': 24, 'meetings': 24, 'open walk': 24}
+
+F0: held
+F1: held
+F2: FAILED
+F3: held
+F4: FAILED
