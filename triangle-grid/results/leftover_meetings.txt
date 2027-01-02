@@ -1,0 +1,91 @@
+12 moving pairs found (expected 12)
+crossing 0-1           60 deg: 9 two-point states kept: 4-8 sharing an edge: 6, 5-7 not sharing an edge: 3
+crossing 0-4           60 deg: 9 two-point states kept: 4-8 sharing an edge: 6, 5-7 not sharing an edge: 3
+crossing 0-9           60 deg: 10 two-point states kept: 4-8 sharing an edge: 6, 5-7 not sharing an edge: 4
+crossing 0-11          60 deg: 10 two-point states kept: 4-8 sharing an edge: 6, 5-7 not sharing an edge: 4
+crossing 1-5           60 deg: 10 two-point states kept: 4-8 sharing an edge: 6, 5-7 not sharing an edge: 4
+crossing 1-7           60 deg: 10 two-point states kept: 4-8 sharing an edge: 6, 5-7 not sharing an edge: 4
+crossing 1-10          60 deg: 9 two-point states kept: 4-8 sharing an edge: 6, 5-7 not sharing an edge: 3
+crossing 2-3           60 deg: 9 two-point states kept: 4-8 sharing an edge: 6, 5-7 not sharing an edge: 3
+crossing 2-4           60 deg: 10 two-point states kept: 4-8 sharing an edge: 6, 5-7 not sharing an edge: 4
+crossing 2-6           60 deg: 10 two-point states kept: 4-8 sharing an edge: 6, 5-7 not sharing an edge: 4
+crossing 2-9           60 deg: 9 two-point states kept: 4-8 sharing an edge: 6, 5-7 not sharing an edge: 3
+crossing 3-7           60 deg: 9 two-point states kept: 4-8 sharing an edge: 6, 5-7 not sharing an edge: 3
+crossing 3-8           60 deg: 10 two-point states kept: 4-8 sharing an edge: 6, 5-7 not sharing an edge: 4
+crossing 3-10          60 deg: 10 two-point states kept: 4-8 sharing an edge: 6, 5-7 not sharing an edge: 4
+crossing 4-5           60 deg: 9 two-point states kept: 4-8 sharing an edge: 6, 5-7 not sharing an edge: 3
+crossing 4-8           60 deg: 9 two-point states kept: 4-8 sharing an edge: 6, 5-7 not sharing an edge: 3
+crossing 5-9           60 deg: 10 two-point states kept: 4-8 sharing an edge: 6, 5-7 not sharing an edge: 4
+crossing 5-11          60 deg: 10 two-point states kept: 4-8 sharing an edge: 6, 5-7 not sharing an edge: 4
+crossing 6-7           60 deg: 9 two-point states kept: 4-8 sharing an edge: 6, 5-7 not sharing an edge: 3
+crossing 6-8           60 deg: 10 two-point states kept: 4-8 sharing an edge: 6, 5-7 not sharing an edge: 4
+crossing 6-10          60 deg: 10 two-point states kept: 4-8 sharing an edge: 6, 5-7 not sharing an edge: 4
+crossing 7-11          60 deg: 9 two-point states kept: 4-8 sharing an edge: 6, 5-7 not sharing an edge: 3
+crossing 8-9           60 deg: 9 two-point states kept: 4-8 sharing an edge: 6, 5-7 not sharing an edge: 3
+crossing 10-11         60 deg: 9 two-point states kept: 4-8 sharing an edge: 6, 5-7 not sharing an edge: 3
+head on rows 2         head on, shift (0, 0), A - F = -4: by weight 4 (5-5-7-7) in 0 flips, 500056 states; by flips 4 (5-5-7-7) in 0 flips, 500042 states
+  FAIL L3 head on rows 2
+head on rows -2        head on, shift (0, 0), A - F = -4: by weight 4 (5-5-7-7) in 0 flips, 500026 states; by flips 4 (5-5-7-7) in 0 flips, 500018 states
+  FAIL L3 head on rows -2
+side by side rows -2   side by side, shift (2, -2), open walk: by weight 3 (5-5-8) in 4 flips, 500026 states; by flips 3 (5-5-8) in 4 flips, 500062 states
+  FAIL L2 side by side rows -2
+side by side rows 2    side by side, shift (2, -2), open walk: by weight 3 (5-5-8) in 4 flips, 500037 states; by flips 3 (5-5-8) in 4 flips, 500014 states
+  FAIL L2 side by side rows 2
+side by side rows -2   side by side, shift (0, -2), open walk: by weight 3 (5-5-8) in 3 flips, 500002 states; by flips 3 (5-5-8) in 3 flips, 500031 states
+  FAIL L2 side by side rows -2
+side by side rows 2    side by side, shift (0, -2), open walk: by weight 3 (5-5-8) in 3 flips, 500009 states; by flips 3 (5-5-8) in 3 flips, 500004 states
+  FAIL L2 side by side rows 2
+side by side rows -2   side by side, shift (0, 2), open walk: by weight 3 (5-5-8) in 3 flips, 500000 states; by flips 3 (5-5-8) in 3 flips, 500013 states
+  FAIL L2 side by side rows -2
+side by side rows 2    side by side, shift (0, 2), open walk: by weight 3 (5-5-8) in 3 flips, 500049 states; by flips 3 (5-5-8) in 3 flips, 500013 states
+  FAIL L2 side by side rows 2
+side by side rows -2   side by side, shift (-2, 2), open walk: by weight 3 (5-5-8) in 4 flips, 500009 states; by flips 3 (5-5-8) in 4 flips, 500056 states
+  FAIL L2 side by side rows -2
+side by side rows 2    side by side, shift (-2, 2), open walk: by weight 3 (5-5-8) in 4 flips, 500024 states; by flips 3 (5-5-8) in 4 flips, 500047 states
+  FAIL L2 side by side rows 2
+head on rows 2         head on, shift (0, 0), A - F = -4: by weight 4 (5-5-7-7) in 0 flips, 500021 states; by flips 4 (5-5-7-7) in 0 flips, 500034 states
+  FAIL L3 head on rows 2
+head on rows -2        head on, shift (0, 0), A - F = -4: by weight 4 (5-5-7-7) in 0 flips, 500010 states; by flips 4 (5-5-7-7) in 0 flips, 500014 states
+  FAIL L3 head on rows -2
+side by side rows -2   side by side, shift (2, 0), open walk: by weight 3 (5-5-8) in 4 flips, 500032 states; by flips 3 (5-5-8) in 4 flips, 500062 states
+  FAIL L2 side by side rows -2
+side by side rows 2    side by side, shift (2, 0), open walk: by weight 3 (5-5-8) in 4 flips, 500012 states; by flips 3 (5-5-8) in 4 flips, 500014 states
+  FAIL L2 side by side rows 2
+side by side rows -2   side by side, shift (2, -2), open walk: by weight 3 (5-5-8) in 3 flips, 500015 states; by flips 3 (5-5-8) in 3 flips, 500041 states
+  FAIL L2 side by side rows -2
+side by side rows 2    side by side, shift (2, -2), open walk: by weight 3 (5-5-8) in 3 flips, 500031 states; by flips 3 (5-5-8) in 3 flips, 500016 states
+  FAIL L2 side by side rows 2
+side by side rows -2   side by side, shift (-2, 2), open walk: by weight 3 (5-5-8) in 3 flips, 500025 states; by flips 3 (5-5-8) in 3 flips, 500042 states
+  FAIL L2 side by side rows -2
+side by side rows 2    side by side, shift (-2, 2), open walk: by weight 3 (5-5-8) in 3 flips, 500019 states; by flips 3 (5-5-8) in 3 flips, 500010 states
+  FAIL L2 side by side rows 2
+side by side rows -2   side by side, shift (-2, 0), open walk: by weight 3 (5-5-8) in 4 flips, 500023 states; by flips 3 (5-5-8) in 4 flips, 500056 states
+  FAIL L2 side by side rows -2
+side by side rows 2    side by side, shift (-2, 0), open walk: by weight 3 (5-5-8) in 4 flips, 500025 states; by flips 3 (5-5-8) in 4 flips, 500013 states
+  FAIL L2 side by side rows 2
+head on rows 2         head on, shift (0, 0), A - F = -4: by weight 4 (5-5-7-7) in 0 flips, 500041 states; by flips 4 (5-5-7-7) in 0 flips, 500009 states
+  FAIL L3 head on rows 2
+head on rows -2        head on, shift (0, 0), A - F = -4: by weight 4 (5-5-7-7) in 0 flips, 500036 states; by flips 4 (5-5-7-7) in 0 flips, 500006 states
+  FAIL L3 head on rows -2
+side by side rows -2   side by side, shift (0, 2), open walk: by weight 3 (5-5-8) in 4 flips, 500027 states; by flips 3 (5-5-8) in 4 flips, 500016 states
+  FAIL L2 side by side rows -2
+side by side rows 2    side by side, shift (0, 2), open walk: by weight 3 (5-5-8) in 4 flips, 500044 states; by flips 3 (5-5-8) in 4 flips, 500005 states
+  FAIL L2 side by side rows 2
+side by side rows -2   side by side, shift (2, 0), open walk: by weight 3 (5-5-8) in 3 flips, 500017 states; by flips 3 (5-5-8) in 3 flips, 500067 states
+  FAIL L2 side by side rows -2
+side by side rows 2    side by side, shift (2, 0), open walk: by weight 3 (5-5-8) in 3 flips, 500018 states; by flips 3 (5-5-8) in 3 flips, 500030 states
+  FAIL L2 side by side rows 2
+side by side rows -2   side by side, shift (-2, 0), open walk: by weight 3 (5-5-8) in 3 flips, 500025 states; by flips 3 (5-5-8) in 3 flips, 500034 states
+  FAIL L2 side by side rows -2
+side by side rows 2    side by side, shift (-2, 0), open walk: by weight 3 (5-5-8) in 3 flips, 500017 states; by flips 3 (5-5-8) in 3 flips, 500004 states
+  FAIL L2 side by side rows 2
+side by side rows -2   side by side, shift (0, -2), open walk: by weight 3 (5-5-8) in 4 flips, 500022 states; by flips 3 (5-5-8) in 4 flips, 500027 states
+  FAIL L2 side by side rows -2
+side by side rows 2    side by side, shift (0, -2), open walk: by weight 3 (5-5-8) in 4 flips, 500055 states; by flips 3 (5-5-8) in 4 flips, 500045 states
+  FAIL L2 side by side rows 2
+
+Tally: {'L1': {'5-7 apart': 84, '4-8 share': 144}, 'L3': {'fewest 4': 6}, 'L2': {'fewest 3': 24}}
+
+L1: held
+L2: FAILED
+L3: FAILED
