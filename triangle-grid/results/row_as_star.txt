@@ -1,0 +1,11 @@
+W0 90 star centres in the patch (radius 9); pairs not as section 2 says: 0
+W1 one pair of stars stepping by one along row 0: 19 copies, 6 agree with the field there, 13 disagree
+W2 two stars with two variables, places as pt(block, kind, row): 90 copies on the patch, 90 field pairs; the same set: True; kinds written into the terms: [0, 1, 2]
+W3 row 0: 6 pairs, 12 stars, 6 links, 6 components, 6 trees; results 6, each + + below and - - above: True; the fused star with variables gives the same 6: True
+W4 all 90 star centres: 180 stars, 246 links, 12 components (sizes {4: 1, 6: 1, 10: 1, 12: 1, 16: 1, 18: 4, 20: 3}), independent cycles 78, pairs of stars linked twice or more 78, rays with more than one partner 0
+
+W0: held
+W1: held
+W2: held
+W3: held
+W4: held
