@@ -1,0 +1,56 @@
+Z0 solid layer: points 625, points with two up signs 0, triangles breaking the rule 0
+Z0 dotted layer: points 625, points with two up signs 0, triangles breaking the rule 0
+Z1 pieces off the finer grid 0, facing the wrong way 0; finer triangles within radius 10: 600, of which not a piece of exactly one solid and one dotted triangle: 0
+Z2 finer points within radius 10: 331, by quarter {(0, 0): 91, (0, 1): 80, (1, 0): 80, (1, 1): 80}; quarter not as predicted 0; middles not as predicted 0; horizontal middles not where two corner pieces meet 0
+  60-degree turn about a solid point: quarters not moved as predicted 0; half-turn: quarters moved 0; dotted corners turned by 60 degrees = quarter (0, 1): True
+Z3 solid triangles within radius 6 with their dotted partner: 216; pairs not as predicted 0; corners of one layer at the centre of a triangle of the other 0
+Z4 finer field of kind 0, solid corner pieces: agree / corners, by kind of point {0: (0, 384), 1: (0, 384), 2: (384, 384)}
+Z4 finer field of kind 0, dotted corner pieces: agree / corners, by kind of point {0: (0, 352), 1: (352, 352), 2: (352, 352)}
+Z4 finer field of kind 1, solid corner pieces: agree / corners, by kind of point {0: (384, 384), 1: (0, 384), 2: (0, 384)}
+Z4 finer field of kind 1, dotted corner pieces: agree / corners, by kind of point {0: (352, 352), 1: (0, 352), 2: (352, 352)}
+Z4 finer field of kind 2, solid corner pieces: agree / corners, by kind of point {0: (384, 384), 1: (384, 384), 2: (384, 384)}
+Z4 finer field of kind 2, dotted corner pieces: agree / corners, by kind of point {0: (0, 352), 1: (0, 352), 2: (0, 352)}
+Z5 solid, radius 1 (counts capped at 1): fills per centre [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+    free points [6, 5, 6, 5, 6, 5, 5, 5, 5, 5, 5, 5]; forced by one small triangle (after propagation) [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]; finer field of kind 2 a fill [True, True, True, True, True, True, True, True, True, True, True, True]
+Z5 solid, radius 2 (counts capped at 1): fills per centre [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+    free points [12, 15, 12, 15, 12, 15, 15, 15, 15, 15, 15, 15]; forced by one small triangle (after propagation) [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]; finer field of kind 2 a fill [True, True, True, True, True, True, True, True, True, True, True, True]
+Z5 solid, radius 3 (counts capped at 1): fills per centre [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+    free points [30, 27, 30, 27, 30, 27, 27, 27, 27, 27, 27, 27]; forced by one small triangle (after propagation) [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]; finer field of kind 2 a fill [True, True, True, True, True, True, True, True, True, True, True, True]
+Z5 solid, radius 4 (counts capped at 1): fills per centre [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+    free points [42, 47, 42, 47, 42, 47, 47, 47, 47, 47, 47, 47]; forced by one small triangle (after propagation) [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]; finer field of kind 2 a fill [True, True, True, True, True, True, True, True, True, True, True, True]
+Z5 solid, radius 5 (counts capped at 1): fills per centre [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+    free points [72, 67, 72, 67, 72, 67, 67, 67, 67, 67, 67, 67]; forced by one small triangle (after propagation) [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]; finer field of kind 2 a fill [True, True, True, True, True, True, True, True, True, True, True, True]
+Z5 solid, radius 6 (counts capped at 1): fills per centre [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+    free points [90, 97, 90, 97, 90, 97, 97, 97, 97, 97, 97, 97]; forced by one small triangle (after propagation) [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]; finer field of kind 2 a fill [True, True, True, True, True, True, True, True, True, True, True, True]
+Z5 same, radius 1: fills per centre [6, 4, 2, 6, 4, 2, 3, 0, 0, 3, 0, 0]
+    free points [4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3]; forced by one small triangle (after propagation) [1, 2, 3, 1, 2, 3, 0, 1, 1, 0, 1, 1]; finer field of kind 2 a fill [False, False, False, False, False, False, False, False, False, False, False, False]
+Z5 same, radius 2: fills per centre [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+    free points [8, 8, 8, 8, 8, 8, 11, 11, 11, 11, 11, 11]; forced by one small triangle (after propagation) [3, 4, 2, 3, 4, 2, 2, 3, 2, 2, 3, 2]; finer field of kind 2 a fill [False, False, False, False, False, False, False, False, False, False, False, False]
+Z5 same, radius 3: fills per centre [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+    free points [20, 20, 20, 20, 20, 20, 17, 17, 17, 17, 17, 17]; forced by one small triangle (after propagation) [3, 4, 5, 3, 4, 5, 3, 3, 2, 3, 3, 2]; finer field of kind 2 a fill [False, False, False, False, False, False, False, False, False, False, False, False]
+Z5 same, radius 4 (counts capped at 100000): fills per centre [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+    free points [28, 28, 28, 28, 28, 28, 33, 33, 33, 33, 33, 33]; forced by one small triangle (after propagation) [4, 4, 5, 4, 4, 5, 3, 4, 3, 3, 4, 3]; finer field of kind 2 a fill [False, False, False, False, False, False, False, False, False, False, False, False]
+Z5 same, radius 5 (counts capped at 1): fills per centre [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+    free points [48, 48, 48, 48, 48, 48, 43, 43, 43, 43, 43, 43]; forced by one small triangle (after propagation) [5, 5, 5, 5, 5, 5, 4, 4, 5, 4, 4, 5]; finer field of kind 2 a fill [False, False, False, False, False, False, False, False, False, False, False, False]
+Z5 same, radius 6 (counts capped at 1): fills per centre [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+    free points [60, 60, 60, 60, 60, 60, 67, 67, 67, 67, 67, 67]; forced by one small triangle (after propagation) [6, 6, 6, 6, 6, 6, 5, 5, 5, 5, 5, 5]; finer field of kind 2 a fill [False, False, False, False, False, False, False, False, False, False, False, False]
+Z5 mirrored, radius 1: fills per centre [4, 6, 9, 4, 6, 9, 4, 4, 4, 4, 4, 4]
+    free points [4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3]; forced by one small triangle (after propagation) [2, 1, 0, 2, 1, 0, 1, 0, 0, 1, 0, 0]; finer field of kind 2 a fill [True, True, True, True, True, True, True, True, True, True, True, True]
+Z5 mirrored, radius 2: fills per centre [36, 36, 12, 36, 36, 12, 144, 96, 72, 144, 96, 72]
+    free points [8, 8, 8, 8, 8, 8, 11, 11, 11, 11, 11, 11]; forced by one small triangle (after propagation) [2, 2, 3, 2, 2, 3, 3, 2, 3, 3, 2, 3]; finer field of kind 2 a fill [True, True, True, True, True, True, True, True, True, True, True, True]
+Z5 mirrored, radius 3: fills per centre [3888, 2916, 1728, 3888, 2916, 1728, 1296, 648, 864, 1296, 648, 864]
+    free points [20, 20, 20, 20, 20, 20, 17, 17, 17, 17, 17, 17]; forced by one small triangle (after propagation) [5, 6, 7, 5, 6, 7, 3, 6, 5, 3, 6, 5]; finer field of kind 2 a fill [True, True, True, True, True, True, True, True, True, True, True, True]
+Z5 mirrored, radius 4 (counts capped at 100000): fills per centre [34992, 34992, 100000, 34992, 34992, 100000, 100000, 100000, 100000, 100000, 100000, 100000]
+    free points [28, 28, 28, 28, 28, 28, 33, 33, 33, 33, 33, 33]; forced by one small triangle (after propagation) [9, 9, 8, 9, 9, 8, 10, 10, 9, 10, 10, 9]; finer field of kind 2 a fill [True, True, True, True, True, True, True, True, True, True, True, True]
+Z5 mirrored, radius 5 (counts capped at 1): fills per centre [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+    free points [48, 48, 48, 48, 48, 48, 43, 43, 43, 43, 43, 43]; forced by one small triangle (after propagation) [15, 15, 15, 15, 15, 15, 14, 12, 13, 14, 12, 13]; finer field of kind 2 a fill [True, True, True, True, True, True, True, True, True, True, True, True]
+Z5 mirrored, radius 6 (counts capped at 1): fills per centre [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+    free points [60, 60, 60, 60, 60, 60, 67, 67, 67, 67, 67, 67]; forced by one small triangle (after propagation) [19, 19, 19, 19, 19, 19, 20, 21, 21, 20, 21, 21]; finer field of kind 2 a fill [True, True, True, True, True, True, True, True, True, True, True, True]
+  centres, in order: [(0, 0), (1, 0), (2, 0), (3, 0), (4, 0), (5, 0), (0, 1), (1, 1), (2, 1), (3, 1), (4, 1), (5, 1)]
+
+Z0: held
+Z1: held
+Z2: held
+Z3: held
+Z4: held
+Z5: held
