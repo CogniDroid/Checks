@@ -1,0 +1,31 @@
+B1 solid: points with all six triangles 169, not flat 0
+B1 dotted: points with all six triangles 154, not flat 0
+B1 triangles by (layer, facing, angle sum - 180 in units of e): {('dotted', 'd', 1): 176, ('dotted', 'u', -1): 176, ('solid', 'd', -1): 192, ('solid', 'u', 1): 192}
+B1 overlapping pairs 216, bent the same way 216
+B2 bends (beyond 180, units of e') of the three sides, by (layer, facing, bends): {('dotted', 'd', (-1, 1, 1)): 96, ('dotted', 'u', (-1, -1, 1)): 96, ('solid', 'd', (-1, -1, 1)): 108, ('solid', 'u', (-1, 1, 1)): 108}
+B2 sides with both triangles in the patch 577; anything not as predicted 0
+B3 triangles with their partner's tip at the middle of their horizontal side 408; side not bent by the tip's sign 0
+B4 level 0: pieces up 1, down 0; curvature of the pieces 1 e_k (predicted 1), without sign 1 e_k (predicted 1); inner points 0, not flat 0; corners keep their signs True
+B4 level 1: pieces up 3, down 1; curvature of the pieces 2 e_k (predicted 2), without sign 4 e_k (predicted 4); inner points 0, not flat 0; corners keep their signs True
+B4 level 2: pieces up 10, down 6; curvature of the pieces 4 e_k (predicted 4), without sign 16 e_k (predicted 16); inner points 3, not flat 0; corners keep their signs True
+B4 level 3: pieces up 36, down 28; curvature of the pieces 8 e_k (predicted 8), without sign 64 e_k (predicted 64); inner points 21, not flat 0; corners keep their signs True
+B4 level 4: pieces up 136, down 120; curvature of the pieces 16 e_k (predicted 16), without sign 256 e_k (predicted 256); inner points 105, not flat 0; corners keep their signs True
+B4 level 5: pieces up 528, down 496; curvature of the pieces 32 e_k (predicted 32), without sign 1024 e_k (predicted 1024); inner points 465, not flat 0; corners keep their signs True
+B5 equal, patch around (0, 0) (kind 0): radius: fits (cycle length) ['1: False (6)', '2: False (6)', '3: False (6)', '4: False (6)', '5: False (6)', '6: False (6)']
+B5 equal, patch around (1, 0) (kind 1): radius: fits (cycle length) ['1: True', '2: False (6)', '3: False (6)', '4: False (6)', '5: False (6)', '6: False (6)']
+B5 equal, patch around (2, 0) (kind 2): radius: fits (cycle length) ['1: False (6)', '2: False (6)', '3: False (6)', '4: False (6)', '5: False (6)', '6: False (6)']
+B5 free, patch around (0, 0) (kind 0): radius: fits (cycle length) ['1: False (6)', '2: False (6)', '3: False (6)', '4: False (6)', '5: False (6)', '6: False (6)']
+B5 free, patch around (1, 0) (kind 1): radius: fits (cycle length) ['1: True', '2: False (6)', '3: False (6)', '4: False (6)', '5: False (6)', '6: False (6)']
+B5 free, patch around (2, 0) (kind 2): radius: fits (cycle length) ['1: False (6)', '2: False (6)', '3: False (6)', '4: False (6)', '5: False (6)', '6: False (6)']
+B5 zero, patch around (0, 0) (kind 0): radius: fits (cycle length) ['1: True', '2: True', '3: True', '4: True', '5: True', '6: True']
+B5 zero, patch around (1, 0) (kind 1): radius: fits (cycle length) ['1: True', '2: True', '3: True', '4: True', '5: True', '6: True']
+B5 zero, patch around (2, 0) (kind 2): radius: fits (cycle length) ['1: True', '2: True', '3: True', '4: True', '5: True', '6: True']
+B5a: held
+B5b: held
+B5c: held
+
+B1: held
+B2: held
+B3: held
+B4: held
+B5: held
