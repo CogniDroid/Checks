@@ -1,0 +1,34 @@
+T0 solid layer (radius 10): triangles breaking the rule 0; shared edges 870, not joined the attracted way 0
+T0 dotted layer (radius 10): triangles breaking the rule 0; shared edges 811, not joined the attracted way 0
+T1 solid points 841, dotted points 841, in common 0; dotted points that are midpoints of horizontal solid edges: 841 of 841
+T2/T3 turns by 60k degrees about centres on a grid of sixths (one cell) that keep both grids:
+  about (0, 0), 180 degrees: layers kept in place True; solid signs {'neither': 216}; dotted signs {'neither': 192}
+  about (0, 1/2), 180 degrees: layers kept in place True; solid signs {'flipped': 216}; dotted signs {'flipped': 192}
+  about (1/2, 0), 180 degrees: layers kept in place True; solid signs {'neither': 216}; dotted signs {'neither': 192}
+  about (1/2, 1/2), 180 degrees: layers kept in place True; solid signs {'neither': 216}; dotted signs {'neither': 192}
+T2 about a solid point: 60 and 120 degrees keep the solid grid and not the dotted one: True
+  centres found: {'solid point': 1, 'other (0, 1/2)': 1, 'dotted point': 1, 'other (1/2, 1/2)': 1}
+  of these, keeping every sign of both layers: 0; flipping every sign of both: 1
+T5/T6 half-turns over a whole period (three cells along a row) that keep both grids: 12
+  about (0, 0) [solid point]: solid signs {'neither': 216}; dotted signs {'neither': 192}
+  about (0, 1/2) [edge midpoint in both]: solid signs {'flipped': 216}; dotted signs {'flipped': 192}
+  about (1/2, 0) [dotted point]: solid signs {'neither': 216}; dotted signs {'neither': 192}
+  about (1/2, 1/2) [edge midpoint in both]: solid signs {'neither': 216}; dotted signs {'neither': 192}
+  about (1, 0) [solid point]: solid signs {'flipped': 216}; dotted signs {'flipped': 192}
+  about (1, 1/2) [edge midpoint in both]: solid signs {'neither': 216}; dotted signs {'neither': 192}
+  about (3/2, 0) [dotted point]: solid signs {'neither': 216}; dotted signs {'neither': 192}
+  about (3/2, 1/2) [edge midpoint in both]: solid signs {'flipped': 216}; dotted signs {'flipped': 192}
+  about (2, 0) [solid point]: solid signs {'neither': 216}; dotted signs {'neither': 192}
+  about (2, 1/2) [edge midpoint in both]: solid signs {'neither': 216}; dotted signs {'neither': 192}
+  about (5/2, 0) [dotted point]: solid signs {'flipped': 216}; dotted signs {'flipped': 192}
+  about (5/2, 1/2) [edge midpoint in both]: solid signs {'neither': 216}; dotted signs {'neither': 192}
+  flipping every sign of both layers: [('0', '1/2'), ('1', '0'), ('3/2', '1/2'), ('5/2', '0')]; keeping every sign: []
+  FAIL T6 
+
+T0: held
+T1: held
+T2: held
+T3: held
+T4: held
+T5: held
+T6: FAILED
