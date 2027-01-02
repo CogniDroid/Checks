@@ -1,0 +1,185 @@
+S0 the flat patch (radius 9)
+  flat: 486 stars, 6 classes; chart classes {'p': 6}; seam classes 0 (copies 1: 0; steps between copies {}); every seam star touches the glued line: True
+
+5-points
+  star centre, direction 0: 405 stars, 23 classes; chart classes {'p': 6}; seam classes 17 (copies 1: 17; steps between copies {None: 17}); every seam star touches the glued line: True
+  FAIL S1 5 star centre 0
+  star centre, direction 1: 405 stars, 23 classes; chart classes {'p': 6}; seam classes 17 (copies 1: 17; steps between copies {None: 17}); every seam star touches the glued line: True
+  FAIL S1 5 star centre 1
+  star centre, direction 2: 405 stars, 23 classes; chart classes {'p': 6}; seam classes 17 (copies 1: 17; steps between copies {None: 17}); every seam star touches the glued line: True
+  FAIL S1 5 star centre 2
+  star centre, direction 3: 405 stars, 23 classes; chart classes {'p': 6}; seam classes 17 (copies 1: 17; steps between copies {None: 17}); every seam star touches the glued line: True
+  FAIL S1 5 star centre 3
+  star centre, direction 4: 405 stars, 23 classes; chart classes {'p': 6}; seam classes 17 (copies 1: 17; steps between copies {None: 17}); every seam star touches the glued line: True
+  FAIL S1 5 star centre 4
+  star centre, direction 5: 405 stars, 23 classes; chart classes {'p': 6}; seam classes 17 (copies 1: 17; steps between copies {None: 17}); every seam star touches the glued line: True
+  FAIL S1 5 star centre 5
+  kind 0, direction 0: 405 stars, 23 classes; chart classes {'p': 6}; seam classes 17 (copies 1: 17; steps between copies {None: 17}); every seam star touches the glued line: True
+  FAIL S1 5 kind 0 0
+  kind 0, direction 1: 405 stars, 23 classes; chart classes {'p': 6}; seam classes 17 (copies 1: 17; steps between copies {None: 17}); every seam star touches the glued line: True
+  FAIL S1 5 kind 0 1
+  kind 0, direction 2: 405 stars, 23 classes; chart classes {'p': 6}; seam classes 17 (copies 1: 17; steps between copies {None: 17}); every seam star touches the glued line: True
+  FAIL S1 5 kind 0 2
+  kind 0, direction 3: 405 stars, 23 classes; chart classes {'p': 6}; seam classes 17 (copies 1: 17; steps between copies {None: 17}); every seam star touches the glued line: True
+  FAIL S1 5 kind 0 3
+  kind 0, direction 4: 405 stars, 23 classes; chart classes {'p': 6}; seam classes 17 (copies 1: 17; steps between copies {None: 17}); every seam star touches the glued line: True
+  FAIL S1 5 kind 0 4
+  kind 0, direction 5: 405 stars, 23 classes; chart classes {'p': 6}; seam classes 17 (copies 1: 17; steps between copies {None: 17}); every seam star touches the glued line: True
+  FAIL S1 5 kind 0 5
+  kind 2, direction 0: 405 stars, 23 classes; chart classes {'p': 6}; seam classes 17 (copies 1: 17; steps between copies {None: 17}); every seam star touches the glued line: True
+  FAIL S1 5 kind 2 0
+  kind 2, direction 1: 405 stars, 23 classes; chart classes {'p': 6}; seam classes 17 (copies 1: 17; steps between copies {None: 17}); every seam star touches the glued line: True
+  FAIL S1 5 kind 2 1
+  kind 2, direction 2: 405 stars, 23 classes; chart classes {'p': 6}; seam classes 17 (copies 1: 17; steps between copies {None: 17}); every seam star touches the glued line: True
+  FAIL S1 5 kind 2 2
+  kind 2, direction 3: 405 stars, 23 classes; chart classes {'p': 6}; seam classes 17 (copies 1: 17; steps between copies {None: 17}); every seam star touches the glued line: True
+  FAIL S1 5 kind 2 3
+  kind 2, direction 4: 405 stars, 23 classes; chart classes {'p': 6}; seam classes 17 (copies 1: 17; steps between copies {None: 17}); every seam star touches the glued line: True
+  FAIL S1 5 kind 2 4
+  kind 2, direction 5: 405 stars, 23 classes; chart classes {'p': 6}; seam classes 17 (copies 1: 17; steps between copies {None: 17}); every seam star touches the glued line: True
+  FAIL S1 5 kind 2 5
+  seam classes per kind: {'star centre': [17], 'kind 0': [17], 'kind 2': [17]}
+
+7-points
+  star centre, direction 0: 567 stars, 42 classes; chart classes {'p': 6, 'w': 6}; seam classes 30 (copies 1: 18; steps between copies {3: 12, None: 18}); every seam star touches the glued line: True
+  FAIL S2 7 star centre 0
+  star centre, direction 1: 567 stars, 42 classes; chart classes {'p': 6, 'w': 6}; seam classes 30 (copies 1: 18; steps between copies {3: 12, None: 18}); every seam star touches the glued line: True
+  FAIL S2 7 star centre 1
+  star centre, direction 2: 567 stars, 42 classes; chart classes {'p': 6, 'w': 6}; seam classes 30 (copies 1: 18; steps between copies {3: 12, None: 18}); every seam star touches the glued line: True
+  FAIL S2 7 star centre 2
+  star centre, direction 3: 567 stars, 42 classes; chart classes {'p': 6, 'w': 6}; seam classes 30 (copies 1: 18; steps between copies {3: 12, None: 18}); every seam star touches the glued line: True
+  FAIL S2 7 star centre 3
+  star centre, direction 4: 567 stars, 42 classes; chart classes {'p': 6, 'w': 6}; seam classes 30 (copies 1: 18; steps between copies {3: 12, None: 18}); every seam star touches the glued line: True
+  FAIL S2 7 star centre 4
+  star centre, direction 5: 567 stars, 42 classes; chart classes {'p': 6, 'w': 6}; seam classes 30 (copies 1: 18; steps between copies {3: 12, None: 18}); every seam star touches the glued line: True
+  FAIL S2 7 star centre 5
+  kind 0, direction 0: 567 stars, 42 classes; chart classes {'p': 6, 'w': 6}; seam classes 30 (copies 1: 18; steps between copies {3: 12, None: 18}); every seam star touches the glued line: True
+  FAIL S2 7 kind 0 0
+  kind 0, direction 1: 567 stars, 42 classes; chart classes {'p': 6, 'w': 6}; seam classes 30 (copies 1: 18; steps between copies {3: 12, None: 18}); every seam star touches the glued line: True
+  FAIL S2 7 kind 0 1
+  kind 0, direction 2: 567 stars, 42 classes; chart classes {'p': 6, 'w': 6}; seam classes 30 (copies 1: 18; steps between copies {3: 12, None: 18}); every seam star touches the glued line: True
+  FAIL S2 7 kind 0 2
+  kind 0, direction 3: 567 stars, 42 classes; chart classes {'p': 6, 'w': 6}; seam classes 30 (copies 1: 18; steps between copies {3: 12, None: 18}); every seam star touches the glued line: True
+  FAIL S2 7 kind 0 3
+  kind 0, direction 4: 567 stars, 42 classes; chart classes {'p': 6, 'w': 6}; seam classes 30 (copies 1: 18; steps between copies {3: 12, None: 18}); every seam star touches the glued line: True
+  FAIL S2 7 kind 0 4
+  kind 0, direction 5: 567 stars, 42 classes; chart classes {'p': 6, 'w': 6}; seam classes 30 (copies 1: 18; steps between copies {3: 12, None: 18}); every seam star touches the glued line: True
+  FAIL S2 7 kind 0 5
+  kind 2, direction 0: 567 stars, 42 classes; chart classes {'p': 6, 'w': 6}; seam classes 30 (copies 1: 18; steps between copies {3: 12, None: 18}); every seam star touches the glued line: True
+  FAIL S2 7 kind 2 0
+  kind 2, direction 1: 567 stars, 42 classes; chart classes {'p': 6, 'w': 6}; seam classes 30 (copies 1: 18; steps between copies {3: 12, None: 18}); every seam star touches the glued line: True
+  FAIL S2 7 kind 2 1
+  kind 2, direction 2: 567 stars, 42 classes; chart classes {'p': 6, 'w': 6}; seam classes 30 (copies 1: 18; steps between copies {3: 12, None: 18}); every seam star touches the glued line: True
+  FAIL S2 7 kind 2 2
+  kind 2, direction 3: 567 stars, 42 classes; chart classes {'p': 6, 'w': 6}; seam classes 30 (copies 1: 18; steps between copies {3: 12, None: 18}); every seam star touches the glued line: True
+  FAIL S2 7 kind 2 3
+  kind 2, direction 4: 567 stars, 42 classes; chart classes {'p': 6, 'w': 6}; seam classes 30 (copies 1: 18; steps between copies {3: 12, None: 18}); every seam star touches the glued line: True
+  FAIL S2 7 kind 2 4
+  kind 2, direction 5: 567 stars, 42 classes; chart classes {'p': 6, 'w': 6}; seam classes 30 (copies 1: 18; steps between copies {3: 12, None: 18}); every seam star touches the glued line: True
+  FAIL S2 7 kind 2 5
+  seam classes per kind: {'star centre': [30], 'kind 0': [30], 'kind 2': [30]}
+
+4-points
+  star centre, direction 0: 324 stars, 23 classes; chart classes {'p': 6}; seam classes 17 (copies 1: 17; steps between copies {None: 17}); every seam star touches the glued line: True
+  FAIL S4 4 star centre 0
+  star centre, direction 1: 324 stars, 23 classes; chart classes {'p': 6}; seam classes 17 (copies 1: 17; steps between copies {None: 17}); every seam star touches the glued line: True
+  FAIL S4 4 star centre 1
+  star centre, direction 2: 324 stars, 23 classes; chart classes {'p': 6}; seam classes 17 (copies 1: 17; steps between copies {None: 17}); every seam star touches the glued line: True
+  FAIL S4 4 star centre 2
+  star centre, direction 3: 324 stars, 23 classes; chart classes {'p': 6}; seam classes 17 (copies 1: 17; steps between copies {None: 17}); every seam star touches the glued line: True
+  FAIL S4 4 star centre 3
+  star centre, direction 4: 324 stars, 23 classes; chart classes {'p': 6}; seam classes 17 (copies 1: 17; steps between copies {None: 17}); every seam star touches the glued line: True
+  FAIL S4 4 star centre 4
+  star centre, direction 5: 324 stars, 23 classes; chart classes {'p': 6}; seam classes 17 (copies 1: 17; steps between copies {None: 17}); every seam star touches the glued line: True
+  FAIL S4 4 star centre 5
+  kind 0, direction 0: 324 stars, 23 classes; chart classes {'p': 6}; seam classes 17 (copies 1: 17; steps between copies {None: 17}); every seam star touches the glued line: True
+  FAIL S4 4 kind 0 0
+  kind 0, direction 1: 324 stars, 23 classes; chart classes {'p': 6}; seam classes 17 (copies 1: 17; steps between copies {None: 17}); every seam star touches the glued line: True
+  FAIL S4 4 kind 0 1
+  kind 0, direction 2: 324 stars, 23 classes; chart classes {'p': 6}; seam classes 17 (copies 1: 17; steps between copies {None: 17}); every seam star touches the glued line: True
+  FAIL S4 4 kind 0 2
+  kind 0, direction 3: 324 stars, 23 classes; chart classes {'p': 6}; seam classes 17 (copies 1: 17; steps between copies {None: 17}); every seam star touches the glued line: True
+  FAIL S4 4 kind 0 3
+  kind 0, direction 4: 324 stars, 23 classes; chart classes {'p': 6}; seam classes 17 (copies 1: 17; steps between copies {None: 17}); every seam star touches the glued line: True
+  FAIL S4 4 kind 0 4
+  kind 0, direction 5: 324 stars, 23 classes; chart classes {'p': 6}; seam classes 17 (copies 1: 17; steps between copies {None: 17}); every seam star touches the glued line: True
+  FAIL S4 4 kind 0 5
+  kind 2, direction 0: 324 stars, 23 classes; chart classes {'p': 6}; seam classes 17 (copies 1: 17; steps between copies {None: 17}); every seam star touches the glued line: True
+  FAIL S4 4 kind 2 0
+  kind 2, direction 1: 324 stars, 23 classes; chart classes {'p': 6}; seam classes 17 (copies 1: 17; steps between copies {None: 17}); every seam star touches the glued line: True
+  FAIL S4 4 kind 2 1
+  kind 2, direction 2: 324 stars, 23 classes; chart classes {'p': 6}; seam classes 17 (copies 1: 17; steps between copies {None: 17}); every seam star touches the glued line: True
+  FAIL S4 4 kind 2 2
+  kind 2, direction 3: 324 stars, 23 classes; chart classes {'p': 6}; seam classes 17 (copies 1: 17; steps between copies {None: 17}); every seam star touches the glued line: True
+  FAIL S4 4 kind 2 3
+  kind 2, direction 4: 324 stars, 23 classes; chart classes {'p': 6}; seam classes 17 (copies 1: 17; steps between copies {None: 17}); every seam star touches the glued line: True
+  FAIL S4 4 kind 2 4
+  kind 2, direction 5: 324 stars, 23 classes; chart classes {'p': 6}; seam classes 17 (copies 1: 17; steps between copies {None: 17}); every seam star touches the glued line: True
+  FAIL S4 4 kind 2 5
+  seam classes per kind: {'star centre': [17], 'kind 0': [17], 'kind 2': [17]}
+
+8-points
+  star centre, direction 0: 648 stars, 42 classes; chart classes {'p': 6, 'w': 6}; seam classes 30 (copies 1: 18; steps between copies {3: 12, None: 18}); every seam star touches the glued line: True
+  FAIL S4 8 star centre 0
+  star centre, direction 1: 648 stars, 42 classes; chart classes {'p': 6, 'w': 6}; seam classes 30 (copies 1: 18; steps between copies {3: 12, None: 18}); every seam star touches the glued line: True
+  FAIL S4 8 star centre 1
+  star centre, direction 2: 648 stars, 42 classes; chart classes {'p': 6, 'w': 6}; seam classes 30 (copies 1: 18; steps between copies {3: 12, None: 18}); every seam star touches the glued line: True
+  FAIL S4 8 star centre 2
+  star centre, direction 3: 648 stars, 42 classes; chart classes {'p': 6, 'w': 6}; seam classes 30 (copies 1: 18; steps between copies {3: 12, None: 18}); every seam star touches the glued line: True
+  FAIL S4 8 star centre 3
+  star centre, direction 4: 648 stars, 42 classes; chart classes {'p': 6, 'w': 6}; seam classes 30 (copies 1: 18; steps between copies {3: 12, None: 18}); every seam star touches the glued line: True
+  FAIL S4 8 star centre 4
+  star centre, direction 5: 648 stars, 42 classes; chart classes {'p': 6, 'w': 6}; seam classes 30 (copies 1: 18; steps between copies {3: 12, None: 18}); every seam star touches the glued line: True
+  FAIL S4 8 star centre 5
+  kind 0, direction 0: 648 stars, 42 classes; chart classes {'p': 6, 'w': 6}; seam classes 30 (copies 1: 18; steps between copies {3: 12, None: 18}); every seam star touches the glued line: True
+  FAIL S4 8 kind 0 0
+  kind 0, direction 1: 648 stars, 42 classes; chart classes {'p': 6, 'w': 6}; seam classes 30 (copies 1: 18; steps between copies {3: 12, None: 18}); every seam star touches the glued line: True
+  FAIL S4 8 kind 0 1
+  kind 0, direction 2: 648 stars, 42 classes; chart classes {'p': 6, 'w': 6}; seam classes 30 (copies 1: 18; steps between copies {3: 12, None: 18}); every seam star touches the glued line: True
+  FAIL S4 8 kind 0 2
+  kind 0, direction 3: 648 stars, 42 classes; chart classes {'p': 6, 'w': 6}; seam classes 30 (copies 1: 18; steps between copies {3: 12, None: 18}); every seam star touches the glued line: True
+  FAIL S4 8 kind 0 3
+  kind 0, direction 4: 648 stars, 42 classes; chart classes {'p': 6, 'w': 6}; seam classes 30 (copies 1: 18; steps between copies {3: 12, None: 18}); every seam star touches the glued line: True
+  FAIL S4 8 kind 0 4
+  kind 0, direction 5: 648 stars, 42 classes; chart classes {'p': 6, 'w': 6}; seam classes 30 (copies 1: 18; steps between copies {3: 12, None: 18}); every seam star touches the glued line: True
+  FAIL S4 8 kind 0 5
+  kind 2, direction 0: 648 stars, 42 classes; chart classes {'p': 6, 'w': 6}; seam classes 30 (copies 1: 18; steps between copies {3: 12, None: 18}); every seam star touches the glued line: True
+  FAIL S4 8 kind 2 0
+  kind 2, direction 1: 648 stars, 42 classes; chart classes {'p': 6, 'w': 6}; seam classes 30 (copies 1: 18; steps between copies {3: 12, None: 18}); every seam star touches the glued line: True
+  FAIL S4 8 kind 2 1
+  kind 2, direction 2: 648 stars, 42 classes; chart classes {'p': 6, 'w': 6}; seam classes 30 (copies 1: 18; steps between copies {3: 12, None: 18}); every seam star touches the glued line: True
+  FAIL S4 8 kind 2 2
+  kind 2, direction 3: 648 stars, 42 classes; chart classes {'p': 6, 'w': 6}; seam classes 30 (copies 1: 18; steps between copies {3: 12, None: 18}); every seam star touches the glued line: True
+  FAIL S4 8 kind 2 3
+  kind 2, direction 4: 648 stars, 42 classes; chart classes {'p': 6, 'w': 6}; seam classes 30 (copies 1: 18; steps between copies {3: 12, None: 18}); every seam star touches the glued line: True
+  FAIL S4 8 kind 2 4
+  kind 2, direction 5: 648 stars, 42 classes; chart classes {'p': 6, 'w': 6}; seam classes 30 (copies 1: 18; steps between copies {3: 12, None: 18}); every seam star touches the glued line: True
+  FAIL S4 8 kind 2 5
+  seam classes per kind: {'star centre': [30], 'kind 0': [30], 'kind 2': [30]}
+
+S5 a 5-point and a 7-point three rows apart, rays parallel
+  star centre, direction 0 (counts 5, 7): 726 stars, 61 classes; chart classes {'p': 6, 'w': 6}; seam classes 49 (copies 1: 37; steps between copies {3: 12, None: 37}); every seam star touches the glued line: True
+  star centre, direction 1 (counts 5, 7): 723 stars, 65 classes; chart classes {'p': 6, 'w': 6}; seam classes 53 (copies 1: 41; steps between copies {3: 12, None: 41}); every seam star touches the glued line: True
+  star centre, direction 2 (counts 5, 7): 723 stars, 65 classes; chart classes {'p': 6, 'w': 6}; seam classes 53 (copies 1: 41; steps between copies {3: 12, None: 41}); every seam star touches the glued line: True
+  star centre, direction 3 (counts 5, 7): 726 stars, 67 classes; chart classes {'p': 6, 'w': 6}; seam classes 55 (copies 1: 43; steps between copies {3: 12, None: 43}); every seam star touches the glued line: True
+  star centre, direction 4 (counts 5, 7): 729 stars, 63 classes; chart classes {'p': 6, 'w': 6}; seam classes 51 (copies 1: 39; steps between copies {3: 12, None: 39}); every seam star touches the glued line: True
+  star centre, direction 5 (counts 5, 7): 729 stars, 63 classes; chart classes {'p': 6, 'w': 6}; seam classes 51 (copies 1: 39; steps between copies {3: 12, None: 39}); every seam star touches the glued line: True
+  kind 0, direction 0 (counts 5, 7): 726 stars, 61 classes; chart classes {'p': 6, 'w': 6}; seam classes 49 (copies 1: 37; steps between copies {3: 12, None: 37}); every seam star touches the glued line: True
+  kind 0, direction 1 (counts 5, 7): 723 stars, 65 classes; chart classes {'p': 6, 'w': 6}; seam classes 53 (copies 1: 41; steps between copies {3: 12, None: 41}); every seam star touches the glued line: True
+  kind 0, direction 2 (counts 5, 7): 723 stars, 65 classes; chart classes {'p': 6, 'w': 6}; seam classes 53 (copies 1: 41; steps between copies {3: 12, None: 41}); every seam star touches the glued line: True
+  kind 0, direction 3 (counts 5, 7): 726 stars, 67 classes; chart classes {'p': 6, 'w': 6}; seam classes 55 (copies 1: 43; steps between copies {3: 12, None: 43}); every seam star touches the glued line: True
+  kind 0, direction 4 (counts 5, 7): 729 stars, 63 classes; chart classes {'p': 6, 'w': 6}; seam classes 51 (copies 1: 39; steps between copies {3: 12, None: 39}); every seam star touches the glued line: True
+  kind 0, direction 5 (counts 5, 7): 729 stars, 63 classes; chart classes {'p': 6, 'w': 6}; seam classes 51 (copies 1: 39; steps between copies {3: 12, None: 39}); every seam star touches the glued line: True
+  kind 2, direction 0 (counts 5, 7): 726 stars, 61 classes; chart classes {'p': 6, 'w': 6}; seam classes 49 (copies 1: 37; steps between copies {3: 12, None: 37}); every seam star touches the glued line: True
+  kind 2, direction 1 (counts 5, 7): 723 stars, 65 classes; chart classes {'p': 6, 'w': 6}; seam classes 53 (copies 1: 41; steps between copies {3: 12, None: 41}); every seam star touches the glued line: True
+  kind 2, direction 2 (counts 5, 7): 723 stars, 65 classes; chart classes {'p': 6, 'w': 6}; seam classes 53 (copies 1: 41; steps between copies {3: 12, None: 41}); every seam star touches the glued line: True
+  kind 2, direction 3 (counts 5, 7): 726 stars, 67 classes; chart classes {'p': 6, 'w': 6}; seam classes 55 (copies 1: 43; steps between copies {3: 12, None: 43}); every seam star touches the glued line: True
+  kind 2, direction 4 (counts 5, 7): 729 stars, 63 classes; chart classes {'p': 6, 'w': 6}; seam classes 51 (copies 1: 39; steps between copies {3: 12, None: 39}); every seam star touches the glued line: True
+  kind 2, direction 5 (counts 5, 7): 729 stars, 63 classes; chart classes {'p': 6, 'w': 6}; seam classes 51 (copies 1: 39; steps between copies {3: 12, None: 39}); every seam star touches the glued line: True
+
+S0: held
+S1: FAILED
+S2: FAILED
+S3: held
+S4: FAILED
+S5: held
