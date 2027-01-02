@@ -1,0 +1,151 @@
+Dotted layer by rule 1
+  C = (0, 0) (solid kind 0), n = 5: solid whole {'kept': 18, 'neither': 36}; dotted breaks
+  C = (0, 0) (solid kind 0), n = 4: solid whole {'kept': 54}; dotted breaks
+  C = (0, 0) (solid kind 0), n = 3: solid whole {'kept': 18, 'neither': 36}; dotted whole {'kept': 4, 'neither': 12}
+  C = (0, 0) (solid kind 0), n = 7: solid whole {'kept': 18, 'neither': 36}; dotted breaks
+  C = (0, 0) (solid kind 0), n = 8: solid whole {'kept': 54}; dotted breaks
+  C = (0, 0) (solid kind 0), n = 9: solid whole {'kept': 18, 'neither': 36}; dotted whole {'kept': 4, 'neither': 12}
+  C = (1, 0) (dotted kind 0), n = 5: solid breaks; dotted whole {'kept': 18, 'neither': 36}
+  C = (1, 0) (dotted kind 0), n = 4: solid breaks; dotted whole {'kept': 54}
+  C = (1, 0) (dotted kind 0), n = 3: solid whole {'kept': 4, 'neither': 12}; dotted whole {'kept': 18, 'neither': 36}
+  C = (1, 0) (dotted kind 0), n = 7: solid breaks; dotted whole {'kept': 18, 'neither': 36}
+  C = (1, 0) (dotted kind 0), n = 8: solid breaks; dotted whole {'kept': 54}
+  C = (1, 0) (dotted kind 0), n = 9: solid whole {'kept': 4, 'neither': 12}; dotted whole {'kept': 18, 'neither': 36}
+  C = (2, 0) (solid kind 1), n = 5: solid whole {'turned over': 54}; dotted breaks
+  C = (2, 0) (solid kind 1), n = 4: solid whole {'kept': 54}; dotted breaks
+  C = (2, 0) (solid kind 1), n = 3: solid whole {'turned over': 54}; dotted whole {'turned over': 16}
+  C = (2, 0) (solid kind 1), n = 7: solid whole {'turned over': 54}; dotted breaks
+  C = (2, 0) (solid kind 1), n = 8: solid whole {'kept': 54}; dotted breaks
+  C = (2, 0) (solid kind 1), n = 9: solid whole {'turned over': 54}; dotted whole {'turned over': 16}
+  C = (3, 0) (dotted kind 1), n = 5: solid breaks; dotted whole {'kept': 18, 'neither': 36}
+  C = (3, 0) (dotted kind 1), n = 4: solid breaks; dotted whole {'kept': 54}
+  C = (3, 0) (dotted kind 1), n = 3: solid whole {'kept': 4, 'neither': 12}; dotted whole {'kept': 18, 'neither': 36}
+  C = (3, 0) (dotted kind 1), n = 7: solid breaks; dotted whole {'kept': 18, 'neither': 36}
+  C = (3, 0) (dotted kind 1), n = 8: solid breaks; dotted whole {'kept': 54}
+  C = (3, 0) (dotted kind 1), n = 9: solid whole {'kept': 4, 'neither': 12}; dotted whole {'kept': 18, 'neither': 36}
+  C = (4, 0) (solid kind 2), n = 5: solid whole {'kept': 18, 'neither': 36}; dotted breaks
+  C = (4, 0) (solid kind 2), n = 4: solid whole {'kept': 54}; dotted breaks
+  C = (4, 0) (solid kind 2), n = 3: solid whole {'kept': 18, 'neither': 36}; dotted whole {'kept': 4, 'neither': 12}
+  C = (4, 0) (solid kind 2), n = 7: solid whole {'kept': 18, 'neither': 36}; dotted breaks
+  C = (4, 0) (solid kind 2), n = 8: solid whole {'kept': 54}; dotted breaks
+  C = (4, 0) (solid kind 2), n = 9: solid whole {'kept': 18, 'neither': 36}; dotted whole {'kept': 4, 'neither': 12}
+  C = (5, 0) (dotted kind 2), n = 5: solid breaks; dotted whole {'turned over': 54}
+  C = (5, 0) (dotted kind 2), n = 4: solid breaks; dotted whole {'kept': 54}
+  C = (5, 0) (dotted kind 2), n = 3: solid whole {'turned over': 16}; dotted whole {'turned over': 54}
+  C = (5, 0) (dotted kind 2), n = 7: solid breaks; dotted whole {'turned over': 54}
+  C = (5, 0) (dotted kind 2), n = 8: solid breaks; dotted whole {'kept': 54}
+  C = (5, 0) (dotted kind 2), n = 9: solid whole {'turned over': 16}; dotted whole {'turned over': 54}
+  C = (0, 1) (crossing), n = 5: solid breaks; dotted breaks
+  C = (0, 1) (crossing), n = 4: solid breaks; dotted breaks
+  C = (0, 1) (crossing), n = 3: solid whole {'turned over': 16}; dotted whole {'turned over': 16}
+  C = (0, 1) (crossing), n = 7: solid breaks; dotted breaks
+  C = (0, 1) (crossing), n = 8: solid breaks; dotted breaks
+  C = (0, 1) (crossing), n = 9: solid whole {'turned over': 16}; dotted whole {'turned over': 16}
+  C = (1, 1) (crossing), n = 5: solid breaks; dotted breaks
+  C = (1, 1) (crossing), n = 4: solid breaks; dotted breaks
+  C = (1, 1) (crossing), n = 3: solid whole {'kept': 4, 'neither': 12}; dotted whole {'kept': 4, 'neither': 12}
+  C = (1, 1) (crossing), n = 7: solid breaks; dotted breaks
+  C = (1, 1) (crossing), n = 8: solid breaks; dotted breaks
+  C = (1, 1) (crossing), n = 9: solid whole {'kept': 4, 'neither': 12}; dotted whole {'kept': 4, 'neither': 12}
+  C = (2, 1) (crossing), n = 5: solid breaks; dotted breaks
+  C = (2, 1) (crossing), n = 4: solid breaks; dotted breaks
+  C = (2, 1) (crossing), n = 3: solid whole {'kept': 4, 'neither': 12}; dotted whole {'kept': 4, 'neither': 12}
+  C = (2, 1) (crossing), n = 7: solid breaks; dotted breaks
+  C = (2, 1) (crossing), n = 8: solid breaks; dotted breaks
+  C = (2, 1) (crossing), n = 9: solid whole {'kept': 4, 'neither': 12}; dotted whole {'kept': 4, 'neither': 12}
+  C = (3, 1) (crossing), n = 5: solid breaks; dotted breaks
+  C = (3, 1) (crossing), n = 4: solid breaks; dotted breaks
+  C = (3, 1) (crossing), n = 3: solid whole {'turned over': 16}; dotted whole {'turned over': 16}
+  C = (3, 1) (crossing), n = 7: solid breaks; dotted breaks
+  C = (3, 1) (crossing), n = 8: solid breaks; dotted breaks
+  C = (3, 1) (crossing), n = 9: solid whole {'turned over': 16}; dotted whole {'turned over': 16}
+  C = (4, 1) (crossing), n = 5: solid breaks; dotted breaks
+  C = (4, 1) (crossing), n = 4: solid breaks; dotted breaks
+  C = (4, 1) (crossing), n = 3: solid whole {'kept': 4, 'neither': 12}; dotted whole {'kept': 4, 'neither': 12}
+  C = (4, 1) (crossing), n = 7: solid breaks; dotted breaks
+  C = (4, 1) (crossing), n = 8: solid breaks; dotted breaks
+  C = (4, 1) (crossing), n = 9: solid whole {'kept': 4, 'neither': 12}; dotted whole {'kept': 4, 'neither': 12}
+  C = (5, 1) (crossing), n = 5: solid breaks; dotted breaks
+  C = (5, 1) (crossing), n = 4: solid breaks; dotted breaks
+  C = (5, 1) (crossing), n = 3: solid whole {'kept': 4, 'neither': 12}; dotted whole {'kept': 4, 'neither': 12}
+  C = (5, 1) (crossing), n = 7: solid breaks; dotted breaks
+  C = (5, 1) (crossing), n = 8: solid breaks; dotted breaks
+  C = (5, 1) (crossing), n = 9: solid whole {'kept': 4, 'neither': 12}; dotted whole {'kept': 4, 'neither': 12}
+Dotted layer by rule 5
+  C = (0, 0) (solid kind 0), n = 5: solid whole {'kept': 18, 'neither': 36}; dotted breaks
+  C = (0, 0) (solid kind 0), n = 4: solid whole {'kept': 54}; dotted breaks
+  C = (0, 0) (solid kind 0), n = 3: solid whole {'kept': 18, 'neither': 36}; dotted whole {'kept': 4, 'neither': 12}
+  C = (0, 0) (solid kind 0), n = 7: solid whole {'kept': 18, 'neither': 36}; dotted breaks
+  C = (0, 0) (solid kind 0), n = 8: solid whole {'kept': 54}; dotted breaks
+  C = (0, 0) (solid kind 0), n = 9: solid whole {'kept': 18, 'neither': 36}; dotted whole {'kept': 4, 'neither': 12}
+  C = (1, 0) (dotted kind 0), n = 5: solid breaks; dotted whole {'kept': 18, 'neither': 36}
+  C = (1, 0) (dotted kind 0), n = 4: solid breaks; dotted whole {'kept': 54}
+  C = (1, 0) (dotted kind 0), n = 3: solid whole {'kept': 4, 'neither': 12}; dotted whole {'kept': 18, 'neither': 36}
+  C = (1, 0) (dotted kind 0), n = 7: solid breaks; dotted whole {'kept': 18, 'neither': 36}
+  C = (1, 0) (dotted kind 0), n = 8: solid breaks; dotted whole {'kept': 54}
+  C = (1, 0) (dotted kind 0), n = 9: solid whole {'kept': 4, 'neither': 12}; dotted whole {'kept': 18, 'neither': 36}
+  C = (2, 0) (solid kind 1), n = 5: solid whole {'turned over': 54}; dotted breaks
+  C = (2, 0) (solid kind 1), n = 4: solid whole {'kept': 54}; dotted breaks
+  C = (2, 0) (solid kind 1), n = 3: solid whole {'turned over': 54}; dotted whole {'turned over': 16}
+  C = (2, 0) (solid kind 1), n = 7: solid whole {'turned over': 54}; dotted breaks
+  C = (2, 0) (solid kind 1), n = 8: solid whole {'kept': 54}; dotted breaks
+  C = (2, 0) (solid kind 1), n = 9: solid whole {'turned over': 54}; dotted whole {'turned over': 16}
+  C = (3, 0) (dotted kind 1), n = 5: solid breaks; dotted whole {'kept': 18, 'neither': 36}
+  C = (3, 0) (dotted kind 1), n = 4: solid breaks; dotted whole {'kept': 54}
+  C = (3, 0) (dotted kind 1), n = 3: solid whole {'kept': 4, 'neither': 12}; dotted whole {'kept': 18, 'neither': 36}
+  C = (3, 0) (dotted kind 1), n = 7: solid breaks; dotted whole {'kept': 18, 'neither': 36}
+  C = (3, 0) (dotted kind 1), n = 8: solid breaks; dotted whole {'kept': 54}
+  C = (3, 0) (dotted kind 1), n = 9: solid whole {'kept': 4, 'neither': 12}; dotted whole {'kept': 18, 'neither': 36}
+  C = (4, 0) (solid kind 2), n = 5: solid whole {'kept': 18, 'neither': 36}; dotted breaks
+  C = (4, 0) (solid kind 2), n = 4: solid whole {'kept': 54}; dotted breaks
+  C = (4, 0) (solid kind 2), n = 3: solid whole {'kept': 18, 'neither': 36}; dotted whole {'kept': 4, 'neither': 12}
+  C = (4, 0) (solid kind 2), n = 7: solid whole {'kept': 18, 'neither': 36}; dotted breaks
+  C = (4, 0) (solid kind 2), n = 8: solid whole {'kept': 54}; dotted breaks
+  C = (4, 0) (solid kind 2), n = 9: solid whole {'kept': 18, 'neither': 36}; dotted whole {'kept': 4, 'neither': 12}
+  C = (5, 0) (dotted kind 2), n = 5: solid breaks; dotted whole {'turned over': 54}
+  C = (5, 0) (dotted kind 2), n = 4: solid breaks; dotted whole {'kept': 54}
+  C = (5, 0) (dotted kind 2), n = 3: solid whole {'turned over': 16}; dotted whole {'turned over': 54}
+  C = (5, 0) (dotted kind 2), n = 7: solid breaks; dotted whole {'turned over': 54}
+  C = (5, 0) (dotted kind 2), n = 8: solid breaks; dotted whole {'kept': 54}
+  C = (5, 0) (dotted kind 2), n = 9: solid whole {'turned over': 16}; dotted whole {'turned over': 54}
+  C = (0, 1) (crossing), n = 5: solid breaks; dotted breaks
+  C = (0, 1) (crossing), n = 4: solid breaks; dotted breaks
+  C = (0, 1) (crossing), n = 3: solid whole {'turned over': 16}; dotted whole {'turned over': 16}
+  C = (0, 1) (crossing), n = 7: solid breaks; dotted breaks
+  C = (0, 1) (crossing), n = 8: solid breaks; dotted breaks
+  C = (0, 1) (crossing), n = 9: solid whole {'turned over': 16}; dotted whole {'turned over': 16}
+  C = (1, 1) (crossing), n = 5: solid breaks; dotted breaks
+  C = (1, 1) (crossing), n = 4: solid breaks; dotted breaks
+  C = (1, 1) (crossing), n = 3: solid whole {'kept': 4, 'neither': 12}; dotted whole {'kept': 4, 'neither': 12}
+  C = (1, 1) (crossing), n = 7: solid breaks; dotted breaks
+  C = (1, 1) (crossing), n = 8: solid breaks; dotted breaks
+  C = (1, 1) (crossing), n = 9: solid whole {'kept': 4, 'neither': 12}; dotted whole {'kept': 4, 'neither': 12}
+  C = (2, 1) (crossing), n = 5: solid breaks; dotted breaks
+  C = (2, 1) (crossing), n = 4: solid breaks; dotted breaks
+  C = (2, 1) (crossing), n = 3: solid whole {'kept': 4, 'neither': 12}; dotted whole {'kept': 4, 'neither': 12}
+  C = (2, 1) (crossing), n = 7: solid breaks; dotted breaks
+  C = (2, 1) (crossing), n = 8: solid breaks; dotted breaks
+  C = (2, 1) (crossing), n = 9: solid whole {'kept': 4, 'neither': 12}; dotted whole {'kept': 4, 'neither': 12}
+  C = (3, 1) (crossing), n = 5: solid breaks; dotted breaks
+  C = (3, 1) (crossing), n = 4: solid breaks; dotted breaks
+  C = (3, 1) (crossing), n = 3: solid whole {'turned over': 16}; dotted whole {'turned over': 16}
+  C = (3, 1) (crossing), n = 7: solid breaks; dotted breaks
+  C = (3, 1) (crossing), n = 8: solid breaks; dotted breaks
+  C = (3, 1) (crossing), n = 9: solid whole {'turned over': 16}; dotted whole {'turned over': 16}
+  C = (4, 1) (crossing), n = 5: solid breaks; dotted breaks
+  C = (4, 1) (crossing), n = 4: solid breaks; dotted breaks
+  C = (4, 1) (crossing), n = 3: solid whole {'kept': 4, 'neither': 12}; dotted whole {'kept': 4, 'neither': 12}
+  C = (4, 1) (crossing), n = 7: solid breaks; dotted breaks
+  C = (4, 1) (crossing), n = 8: solid breaks; dotted breaks
+  C = (4, 1) (crossing), n = 9: solid whole {'kept': 4, 'neither': 12}; dotted whole {'kept': 4, 'neither': 12}
+  C = (5, 1) (crossing), n = 5: solid breaks; dotted breaks
+  C = (5, 1) (crossing), n = 4: solid breaks; dotted breaks
+  C = (5, 1) (crossing), n = 3: solid whole {'kept': 4, 'neither': 12}; dotted whole {'kept': 4, 'neither': 12}
+  C = (5, 1) (crossing), n = 7: solid breaks; dotted breaks
+  C = (5, 1) (crossing), n = 8: solid breaks; dotted breaks
+  C = (5, 1) (crossing), n = 9: solid whole {'kept': 4, 'neither': 12}; dotted whole {'kept': 4, 'neither': 12}
+C1 grids not as predicted 0; C2 signs at corners not as predicted 0; C3 half-turn signs not as predicted 0
+
+C1: held
+C2: held
+C3: held
