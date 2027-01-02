@@ -1,0 +1,25 @@
+D0 rule 1 within radius 8: 352 dotted triangles, the figure 352, the same: True
+D1 rule 1: dotted triangles 294, with three equal signs 0 (partner's odd sign on the axis 98); dotted points 114, with no single up sign 0
+D2 rule 1: solid sign patterns present 6; pairs by (solid bend, dotted bend): {(-1, -1): 147, (1, 1): 147}
+D3 rule 1: dotted corner pieces against the solid finer field: {('axis', 'opposite'): 294, ('off', 'opposite'): 588}
+D1 rule 3: dotted triangles 294, with three equal signs 98 (partner's odd sign on the axis 98); dotted points 114, with no single up sign 114
+D2 rule 3: solid sign patterns present 6; pairs by (solid bend, dotted bend): {(-1, -1): 98, (-1, 3): 49, (1, -3): 49, (1, 1): 98}
+D3 rule 3: dotted corner pieces against the solid finer field: {('axis', 'opposite'): 294, ('off', 'same'): 588}
+D1 rule 5: dotted triangles 294, with three equal signs 0 (partner's odd sign on the axis 98); dotted points 114, with no single up sign 0
+D2 rule 5: solid sign patterns present 6; pairs by (solid bend, dotted bend): {(-1, 1): 147, (1, -1): 147}
+D3 rule 5: dotted corner pieces against the solid finer field: {('axis', 'same'): 294, ('off', 'same'): 588}
+D1 rule 7: dotted triangles 294, with three equal signs 98 (partner's odd sign on the axis 98); dotted points 114, with no single up sign 114
+D2 rule 7: solid sign patterns present 6; pairs by (solid bend, dotted bend): {(-1, -3): 49, (-1, 1): 98, (1, -1): 98, (1, 3): 49}
+D3 rule 7: dotted corner pieces against the solid finer field: {('axis', 'same'): 294, ('off', 'opposite'): 588}
+D4 rule 1: fields of the six that fit every dotted corner one level in: [(-1, 2)]
+D4 rule 1, levels 1-3: small triangles by (rule, level, solid reading, dotted reading): {(1, 1, -1, 1): 256, (1, 1, 1, -1): 256, (1, 2, -1, 1): 1024, (1, 2, 1, -1): 1024, (1, 3, -1, 1): 4096, (1, 3, 1, -1): 4096}; not as predicted 0
+D4 rule 3: fields of the six that fit every dotted corner one level in: []
+D4 rule 5: fields of the six that fit every dotted corner one level in: [(1, 2)]
+D4 rule 5, levels 1-3: small triangles by (rule, level, solid reading, dotted reading): {(5, 1, -1, -1): 256, (5, 1, 1, 1): 256, (5, 2, -1, -1): 1024, (5, 2, 1, 1): 1024, (5, 3, -1, -1): 4096, (5, 3, 1, 1): 4096}; not as predicted 0
+D4 rule 7: fields of the six that fit every dotted corner one level in: []
+
+D0: held
+D1: held
+D2: held
+D3: held
+D4: held
