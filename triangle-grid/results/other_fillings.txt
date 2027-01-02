@@ -1,0 +1,16 @@
+F1 torus 3 x 3: level-1 fillings 5832; triangles whose reading did not change by exactly 1: 0
+F2 torus 3 x 3: values of R_1 over all triangles and fillings {-2: 23328, 0: 58320, 2: 23328}; fillings by (o_T R_1: how many T) {((0, 2), (2, 16)): 18, ((0, 4), (2, 14)): 135, ((0, 6), (2, 12)): 546, ((0, 8), (2, 10)): 1287, ((0, 10), (2, 8)): 1782, ((0, 12), (2, 6)): 1389, ((0, 14), (2, 4)): 558, ((0, 16), (2, 2)): 108, ((0, 18),): 8, ((2, 18),): 1}
+F2 torus 3 x 3: a level-1 filling with R_1 = 0 for every triangle: True
+    check: readings [0]
+F3 torus 3 x 3: with the field at level 1, a level-2 filling with R_2 = R_1: True; readings level 1 [('d', -2), ('u', 2)], level 2 [('d', -2), ('u', 2)]
+    a two-level filling with R_1 = R_2 = 0: True; readings level 1 [0], level 2 [0]
+F1 torus 6 x 3: level-1 fillings 20000 (capped); triangles whose reading did not change by exactly 1: 0
+F2 torus 6 x 3: values of R_1 over all triangles and fillings {-2: 161945, 0: 396110, 2: 161945}; fillings by (o_T R_1: how many T) {((0, 6), (2, 30)): 7, ((0, 8), (2, 28)): 41, ((0, 10), (2, 26)): 174, ((0, 12), (2, 24)): 508, ((0, 14), (2, 22)): 1265, ((0, 16), (2, 20)): 2438, ((0, 18), (2, 18)): 3657, ((0, 20), (2, 16)): 4330, ((0, 22), (2, 14)): 3694, ((0, 24), (2, 12)): 2343, ((0, 26), (2, 10)): 1084, ((0, 28), (2, 8)): 363, ((0, 30), (2, 6)): 83, ((0, 32), (2, 4)): 11, ((0, 34), (2, 2)): 1, ((0, 36),): 1}
+F2 torus 6 x 3: a level-1 filling with R_1 = 0 for every triangle: True
+    check: readings [0]
+F3 torus 6 x 3: with the field at level 1, a level-2 filling with R_2 = R_1: True; readings level 1 [('d', -2), ('u', 2)], level 2 [('d', -2), ('u', 2)]
+    a two-level filling with R_1 = R_2 = 0: True; readings level 1 [0], level 2 [0]
+
+F1: held
+F2: held
+F3: held
