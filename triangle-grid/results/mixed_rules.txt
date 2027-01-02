@@ -1,0 +1,16 @@
+M1 torus 3 x 3: pairs 18, rows of dotted points 3; choices keeping the joining 8 (2^rows = 8); each a factor per row True; distinct row factors 8
+M2 torus 3 x 3: pairs by (odd sign on the axis, rules keeping the triangle rule): {(False, 4): 12, (True, 2): 6}; choices 2^6 x 4^12
+M3 torus 3 x 3: choices keeping both 2; rules used in them [(1,), (5,)]
+M1 torus 6 x 3: pairs 36, rows of dotted points 3; choices keeping the joining 8 (2^rows = 8); each a factor per row True; distinct row factors 8
+M2 torus 6 x 3: pairs by (odd sign on the axis, rules keeping the triangle rule): {(False, 4): 24, (True, 2): 12}; choices 2^12 x 4^24
+M3 torus 6 x 3: choices keeping both 2; rules used in them [(1,), (5,)]
+M1 torus 6 x 4: pairs 48, rows of dotted points 4; choices keeping the joining 16 (2^rows = 16); each a factor per row True; distinct row factors 16
+M2 torus 6 x 4: pairs by (odd sign on the axis, rules keeping the triangle rule): {(False, 4): 32, (True, 2): 16}; choices 2^16 x 4^32
+M3 torus 6 x 4: choices keeping both 2; rules used in them [(1,), (5,)]
+M1 torus 9 x 5: pairs 90, rows of dotted points 5; choices keeping the joining 32 (2^rows = 32); each a factor per row True; distinct row factors 32
+M2 torus 9 x 5: pairs by (odd sign on the axis, rules keeping the triangle rule): {(False, 4): 60, (True, 2): 30}; choices 2^30 x 4^60
+M3 torus 9 x 5: choices keeping both 2; rules used in them [(1,), (5,)]
+
+M1: held
+M2: held
+M3: held
